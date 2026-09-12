@@ -39,7 +39,15 @@ export async function getCharacterById(req, res) {
       return res.status(404).json({ error: "Character not found" });
     }
 
-    res.json(character);
+    // If this character is a civilian/base identity, other personas point
+    // back at it via alterEgoOf. Surface those so the frontend can render
+    // the persona dropdown (Robin -> Nightwing -> Batman -> Agent 37, etc.)
+    const personas = await prisma.character.findMany({
+      where: { alterEgoOf: character.id },
+      orderBy: { name: "asc" },
+    });
+
+    res.json({ ...character, personas });
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: error.message });
@@ -328,6 +336,179 @@ export async function getCharacterStoryArcs(req, res) {
     });
 
     res.json(arcs);
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ error: error.message });
+  }
+}
+
+// Given a civilian/base identity (e.g. "dick-grayson"), returns:
+//  - roadmap: every persona tied to this character (Robin, Nightwing,
+//    Batman, Agent 37, ...) ordered by when each one first appeared,
+//    plus which persona is "current" (most recent issue appearance)
+//  - issues: every issue featuring ANY of those personas, combined and
+//    sorted chronologically, so the civilian page shows one continuous
+//    timeline regardless of which identity was worn at the time
+//
+// A persona's own page should keep using GET /characters/:id/issues
+// instead, since that already scopes to a single characterId.
+export async function getCharacterRoadmap(req, res) {
+  try {
+    const civilianId = req.params.id;
+
+    const civilian = await prisma.character.findUnique({
+      where: { id: civilianId },
+    });
+
+    if (!civilian) {
+      return res.status(404).json({ error: "Character not found" });
+    }
+
+    const personas = await prisma.character.findMany({
+      where: { alterEgoOf: civilianId },
+    });
+
+    const allIds = [civilianId, ...personas.map((p) => p.id)];
+
+    const links = await prisma.issueCharacter.findMany({
+      where: { characterId: { in: allIds } },
+      include: {
+        character: true,
+        issue: {
+          include: {
+            series: true,
+            creatorLinks: { include: { creator: true } },
+          },
+        },
+      },
+      orderBy: {
+        issue: { releaseDate: "asc" },
+      },
+    });
+
+    // Track each persona's earliest and latest issue date so we can both
+    // order the roadmap (earliest = when they became that identity) and
+    // determine the current persona (latest = most recent appearance).
+    const firstSeen = new Map();
+    const lastSeen = new Map();
+
+    for (const link of links) {
+      const id = link.characterId;
+      const date = link.issue?.releaseDate;
+      if (!date) continue;
+
+      if (!firstSeen.has(id) || date < firstSeen.get(id)) {
+        firstSeen.set(id, date);
+      }
+      if (!lastSeen.has(id) || date > lastSeen.get(id)) {
+        lastSeen.set(id, date);
+      }
+    }
+
+    const roadmapEntries = [civilian, ...personas].map((character) => ({
+      ...character,
+      firstAppearanceDate: firstSeen.get(character.id) || null,
+      lastAppearanceDate: lastSeen.get(character.id) || null,
+    }));
+
+    roadmapEntries.sort((a, b) => {
+      if (!a.firstAppearanceDate) return 1;
+      if (!b.firstAppearanceDate) return -1;
+      return new Date(a.firstAppearanceDate) - new Date(b.firstAppearanceDate);
+    });
+
+    const currentPersona = roadmapEntries.reduce((latest, entry) => {
+      if (!entry.lastAppearanceDate) return latest;
+      if (!latest || entry.lastAppearanceDate > latest.lastAppearanceDate) {
+        return entry;
+      }
+      return latest;
+    }, null);
+
+    res.json({
+      civilian,
+      roadmap: roadmapEntries,
+      currentPersonaId: currentPersona?.id ?? null,
+      issues: links,
+    });
+  } catch (error) {
+    console.error(error);
+    res.status(500).json({ error: error.message });
+  }
+}
+
+// Builds the data for the timeline feature: given a character (civilian
+// or persona), resolves the full alterEgo group, then finds every
+// StoryArc that touches ANY issue any of those personas appeared in.
+// Each arc becomes one "event" dot on the timeline, positioned by its
+// earliest issue's releaseDate.
+//
+// Clicking a dot on the frontend should hit GET /story-arcs/:id, which
+// already returns the ordered issue list for that arc -- that's the
+// "comic bin" panel that opens on click. This endpoint only supplies
+// the dots themselves.
+export async function getCharacterTimeline(req, res) {
+  try {
+    const requestedId = req.params.id;
+
+    const requested = await prisma.character.findUnique({
+      where: { id: requestedId },
+    });
+
+    if (!requested) {
+      return res.status(404).json({ error: "Character not found" });
+    }
+
+    // Resolve the group: if this character is itself a persona
+    // (has alterEgoOf set), the civilian anchor is whatever it points
+    // to; otherwise this character IS the civilian anchor.
+    const civilianId = requested.alterEgoOf ?? requested.id;
+
+    const personas = await prisma.character.findMany({
+      where: { alterEgoOf: civilianId },
+    });
+
+    const allIds = [civilianId, ...personas.map((p) => p.id)];
+
+    const characterLinks = await prisma.issueCharacter.findMany({
+      where: { characterId: { in: allIds } },
+      select: { issueId: true },
+    });
+    const issueIds = [...new Set(characterLinks.map((l) => l.issueId))];
+
+    if (issueIds.length === 0) {
+      return res.json({ civilianId, events: [] });
+    }
+
+    const arcLinks = await prisma.storyArcIssue.findMany({
+      where: { issueId: { in: issueIds } },
+      include: {
+        storyArc: true,
+        issue: { select: { releaseDate: true } },
+      },
+    });
+
+    // Group by storyArc, tracking the earliest touching issue's date
+    // and how many of this character's issues fall inside the arc.
+    const arcMap = new Map();
+    for (const link of arcLinks) {
+      const arc = link.storyArc;
+      const date = link.issue?.releaseDate;
+      if (!arcMap.has(arc.id)) {
+        arcMap.set(arc.id, { ...arc, earliestDate: date, issueCount: 0 });
+      }
+      const entry = arcMap.get(arc.id);
+      entry.issueCount += 1;
+      if (date && (!entry.earliestDate || date < entry.earliestDate)) {
+        entry.earliestDate = date;
+      }
+    }
+
+    const events = [...arcMap.values()].sort(
+      (a, b) => new Date(a.earliestDate) - new Date(b.earliestDate)
+    );
+
+    res.json({ civilianId, events });
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: error.message });

@@ -2,7 +2,7 @@
     {
         "id": "batman-first-app",
         "title": "Batman's First Appearance",
-        "description": "Detective Comics #27 \u2014 The Case of the Chemical Syndicate. Batman's debut in May 1939, written by Bill Finger and drawn by Bob Kane.",
+        "description": "Detective Comics #27 The Case of the Chemical Syndicate. Batman's debut in May 1939, written by Bill Finger and drawn by Bob Kane.",
         "publisherId": "dc"
     },
     {
@@ -12,21 +12,21 @@
         "publisherId": "dc"
     },
     {
+        "id": "batman-dark-knight-returns",
+        "title": "Batman: The Dark Knight Returns",
+        "description": "Frank Miller's icon story of an older Batman that comes out of retirement to bring order back to Gotham. This was the seminal comic that completely redefined and changed the character of Batman into the Dark Knight that we know today. Originally published as a four part limited series in 1986.",
+        "publisherId": "dc"
+    },
+    {
         "id": "batman-year-one-arc",
         "title": "Batman: Year One",
-        "description": "Frank Miller and David Mazzucchelli's reimagining of Batman's first year \u2014 gritty, realistic, and definitively modern. Batman #404-407 (1987).",
+        "description": "Frank Miller and David Mazzucchelli's reimagining of Batman's first year as a gritty, realistic, and definitively modern. Batman #404-407 (1987).",
         "publisherId": "dc"
     },
     {
         "id": "batman-year-three",
         "title": "Batman: Year Three",
-        "description": "Jim Aparo and Marv Wolfman's retelling of Dick Grayson's origin as Robin \u2014 the murder of his parents by Tony Zucco, Bruce taking him in, and the events that shaped their partnership. Bridges directly into A Lonely Place of Dying.",
-        "publisherId": "dc"
-    },
-    {
-        "id": "jason-becomes-robin",
-        "title": "Jason Todd Becomes Robin",
-        "description": "Jason Todd's first adventures in the Robin costume alongside Batman, establishing the new Dynamic Duo after Dick Grayson's departure. Batman #366-368.",
+        "description": "Jim Aparo and Marv Wolfman's retelling of Dick Grayson's origin as Robin, the murder of his parents by Tony Zucco, Bruce taking him in, and the events that shaped their partnership. Bridges directly into A Lonely Place of Dying.",
         "publisherId": "dc"
     },
     {
@@ -38,7 +38,7 @@
     {
         "id": "the-killing-joke",
         "title": "The Killing Joke",
-        "description": "Alan Moore and Brian Bolland's landmark one-shot \u2014 the Joker shoots Barbara Gordon through the spine, paralyzing her, then abducts and tortures Commissioner Gordon to prove that one bad day can drive anyone insane. Barbara's paralysis becomes the catalyst for her reinvention as Oracle.",
+        "description": "Alan Moore and Brian Bolland's landmark one-shot where the Joker shoots Barbara Gordon through the spine, paralyzing her, then abducts and tortures Commissioner Gordon to prove that one bad day can drive anyone insane. Barbara's paralysis becomes the catalyst for her reinvention as Oracle.",
         "publisherId": "dc"
     },
     {
@@ -84,9 +84,45 @@
         "publisherId": "dc"
     },
     {
+        "id": "cataclysm",
+        "title": "Cataclysm",
+        "description": "A magnitude 7.6 earthquake devastates Gotham City, destroying Wayne Manor and the Batcave and leaving Batman among the missing. The Bat-family scrambles through rescue efforts as the city descends into chaos. Detective Comics #719, Batman #553-554, Detective Comics #720-721, and tie-ins across Shadow of the Bat, Nightwing, Catwoman, Robin, Azrael, and three one-shots (1998).",
+        "publisherId": "dc"
+    },
+    {
+        "id": "aftershock",
+        "title": "Aftershock",
+        "description": "In the earthquake's wake, Gotham's infrastructure collapses further as the government debates the city's fate. Introduces the Mr. Wayne Goes to Washington and Fight or Flight threads that lead directly into No Man's Land. Batman #560-562, Detective Comics #727-729, Shadow of the Bat #80-82, Azrael #47-49, and connective tie-ins (September-December 1998).",
+        "publisherId": "dc"
+    },
+    {
         "id": "no-mans-land",
         "title": "No Man's Land",
-        "description": "After a catastrophic earthquake, the US government abandons Gotham. Batman must reclaim his city one block at a time across an entire year of comics (1999).",
+        "description": "With Gotham officially abandoned by the U.S. government after the earthquake, Batman and the Bat-family fight to reclaim the city block by block from warring criminal factions over the course of a year. The core crossover across Batman, Detective Comics, Shadow of the Bat, Legends of the Dark Knight, Azrael, and tie-ins throughout the Bat-family line (January 1999-January 2000).",
+        "publisherId": "dc"
+    },
+    {
+        "id": "no-mans-land-conclusion",
+        "title": "No Man's Land: Conclusion",
+        "description": "The closing epilogue of No Man's Land as Gotham is officially reopened and rebuilding begins, setting the stage for the post-NML status quo across the Bat-family titles. Azrael: Agent of the Bat #61 and Batman: No Man's Land #0 (early 2000).",
+        "publisherId": "dc"
+    },
+    {
+        "id": "officer-down",
+        "title": "Officer Down",
+        "description": "A sniper shoots Commissioner Gordon, and the Bat-family races to find the shooter while GCPD turns against Gotham's vigilantes in the wake of No Man's Land. Batman #587, Robin #86, Birds of Prey #27, Catwoman #90, Nightwing #53, Detective Comics #754, and Batman: Gotham Knights #13 (2001).",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bruce-wayne-murderer",
+        "title": "Bruce Wayne: Murderer?",
+        "description": "Bruce Wayne is framed for the murder of his on-again, off-again girlfriend Vesper Fairchild and arrested, forcing the entire Bat-family to investigate a case with Bruce himself as the prime suspect. Batman #599-600, Detective Comics #766-767, and tie-ins across Nightwing, Batgirl, Robin, Birds of Prey, and Gotham Knights (2002).",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bruce-wayne-fugitive",
+        "title": "Bruce Wayne: Fugitive",
+        "description": "Bruce Wayne escapes custody and goes on the run to clear his name and find the real killer, while the Bat-family fractures over how far to trust him. Batman #601-607, Detective Comics #768-775, and tie-ins across Nightwing, Batgirl, Robin, Birds of Prey, and Gotham Knights (2002).",
         "publisherId": "dc"
     },
     {
@@ -96,15 +132,27 @@
         "publisherId": "dc"
     },
     {
-        "id": "under-the-red-hood",
-        "title": "Under the Hood",
+        "id": "war-games-stephanie-brown",
+        "title": "War Games: Stephanie Brown",
+        "description": "A curated path through Stephanie Brown's arc during War Games — from Batman firing her as Robin, through her capture and torture by Black Mask, to her apparent death. Robin #128-131, Catwoman #35-36, Batman #633-634 (2004-2005).",
+        "publisherId": "dc"
+    },
+    {
+        "id": "face-the-face",
+        "title": "Face the Face",
+        "description": "James Robinson and Don Kramer's Detective Comics/Batman crossover reveals Hush had been impersonating a rehabilitated Two-Face, and follows Batman's re-investigation of Gotham's status quo after a one-year timeskip. Detective Comics #817-820, Batman #651-654 (2006).",
+        "publisherId": "dc"
+    },
+    {
+        "id": "under-the-hood",
+        "title": "Under the Red Hood",
         "description": "A mysterious new Red Hood emerges in Gotham \u2014 a brutal vigilante who kills criminals and knows Batman's secrets. Batman #635-641. The definitive Jason Todd return story culminating in his unmasking in #638.",
         "publisherId": "dc"
     },
     {
-        "id": "war-games",
-        "title": "War Games",
-        "description": "A gang war engulfs Gotham. Stephanie Brown briefly becomes Robin before being captured and killed by Black Mask. Tim's tenure as Robin effectively ends here. Batman #631-633.",
+        "id": "resurrection-ras-al-ghul",
+        "title": "The Resurrection of Ra's al Ghul",
+        "description": "A crossover event spanning the Bat-family titles as Ra's al Ghul's followers seek to resurrect him using a Lazarus Pit, introducing Damian Wayne's existence into Batman's world for the first time. Batman Annual #26, Robin Annual #7, Robin #168-169, Nightwing #138-139, Detective Comics #838-840, and Batman #670-671 (2007-2008).",
         "publisherId": "dc"
     },
     {
@@ -129,6 +177,18 @@
         "id": "batman-reborn",
         "title": "Batman Reborn",
         "description": "Dick Grayson's debut as Batman alongside Damian Wayne as Robin. Their first case against Professor Pyg's Circus of Strange establishes the new dynamic duo's inverted dynamic \u2014 a lighter Batman and a darker Robin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batwoman-elegy",
+        "title": "Elegy",
+        "description": "Greg Rucka and J.H. Williams III's acclaimed Detective Comics run reintroducing Kate Kane as Batwoman, told in parallel with the Rucka/Williams Question backup, tracing her military discharge and rise as Gotham's newest vigilante. Detective Comics #854-860 (2009).",
+        "publisherId": "dc"
+    },
+    {
+        "id": "heart-of-hush",
+        "title": "Batman R.I.P.: Heart of Hush",
+        "description": "Running parallel to Batman R.I.P. in the main Batman title, Paul Dini's Detective Comics arc has Hush return to menace Gotham's elite families while manipulating Catwoman, tying directly into the Hush and R.I.P. storylines. Detective Comics #846-850 (2008).",
         "publisherId": "dc"
     },
     {
@@ -158,9 +218,10 @@
     {
         "id": "batman-black-mirror",
         "title": "The Black Mirror",
-        "description": "Scott Snyder's pre-New 52 Detective Comics run with Dick Grayson as Batman facing Commissioner Gordon's son James Jr. as a psychopath. Detective Comics #871-881 (2011).",
+        "description": "Scott Snyder's acclaimed pre-New 52 Detective Comics run, an 11-issue continuous story with Dick Grayson as Batman facing off against Commissioner Gordon's estranged son James Jr., a psychopath posing as a victim of the Dollmaker. Detective Comics #871-881 (November 2010-September 2011).",
         "publisherId": "dc"
     },
+
     {
         "id": "det-faces-death",
         "title": "Faces of Death",
@@ -204,6 +265,36 @@
         "publisherId": "dc"
     },
     {
+        "id": "bnr2-born-to-kill",
+        "title": "Born to Kill",
+        "description": "Peter Tomasi and Patrick Gleason's New 52 debut — Bruce and Damian struggle to find common ground as father and son while a villain from Batman's past called NoBody tries to turn Damian against his father. Batman and Robin Vol 2 #1-7.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bnr2-requiem",
+        "title": "Requiem for Damian",
+        "description": "Following Damian's death in Batman Inc, Bruce Wayne grieves his son. Issue #18 is told entirely without dialogue — Batman's wordless grief. Then Batman teams with each member of the Bat-family as he processes his loss. Batman and Robin Vol 2 #18-22.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bnr2-big-burn",
+        "title": "The Big Burn",
+        "description": "Batman and Two-Face team up to investigate a case tied to Harvey Dent's past. Batman and Robin Vol 2 #24-28.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bnr2-hunt-for-robin",
+        "title": "The Hunt for Robin",
+        "description": "Batman discovers Damian's body has been stolen by Ra's al Ghul, who plans to resurrect his grandson. Batman and Robin Vol 2 #29-34.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bnr2-robin-rises",
+        "title": "Robin Rises",
+        "description": "Batman travels to Apokolips to retrieve Damian's body and resurrect him. Damian returns to life with enhanced powers. Batman and Robin Vol 2 #35-40.",
+        "publisherId": "dc"
+    },
+    {
         "id": "batman-endgame",
         "title": "Endgame",
         "description": "The Joker returns with a biological weapon claiming to be ancient and immortal. Batman and Joker apparently kill each other beneath Gotham. Batman (Vol 2) #35-40 (2014-2015).",
@@ -215,6 +306,14 @@
         "description": "With Bruce Wayne amnesiac and happy, Jim Gordon dons a Batman suit to protect Gotham. A bold status quo change exploring what Batman means without Bruce Wayne. Batman (Vol 2) #41-50 (2015-2016).",
         "publisherId": "dc"
     },
+    {
+        "id": "batman-eternal-arc",
+        "title": "Batman Eternal",
+        "description": "A year-long weekly series exploring the Bat-family and Gotham's criminal underworld. Batman (Vol 2) #41-52, Detective Comics #18-23, and tie-ins across Batgirl, Nightwing, and Gotham Academy (2014-2015).",
+        "publisherId": "dc"
+    },
+
+
     {
         "id": "det-rise-batmen",
         "title": "Rise of the Batmen",

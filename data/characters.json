@@ -61,8 +61,8 @@
     },
     {
         "id": "ben-reilly",
-        "name": "Ben Reilly",
-        "description": "The Scarlet Spider and clone of Peter Parker, debuting in Web of Spider-Man #118 as the Spider-Clone returns to New York during the Clone Saga. He later takes on the mantle of Spider-Man",
+        "name": "Scarlet Spider",
+        "description": "Ben Reilly is the clone of Peter Parker, debuting in Web of Spider-Man #118 as the Spider-Clone returns to New York during the Clone Saga. He later takes on the mantle of Spider-Man",
         "publisherId": "marvel"
     },
     {
@@ -146,6 +146,7 @@
     {
         "id": "eddie-brock",
         "name": "Eddie Brock",
+        "alterEgoOf": "venom", 
         "description": "A disgraced journalist who bonds with the alien symbiote to become Venom, one of Spider-Man's greatest foes",
         "publisherId": "marvel"
     },
@@ -248,6 +249,7 @@
     {
         "id": "scorpion",
         "name": "Scorpion",
+        "alterEgoOf": "venom",
         "description": "Mac Gargan, a private investigator transformed into the Scorpion by J. Jonah Jameson. An iconic Spider-Man villain and later becomes the third Venom",
         "publisherId": "marvel"
     },
@@ -1267,7 +1269,34 @@
     {
         "id": "batman",
         "name": "Batman",
+        "alterEgoOf": "bruce-wayne",
         "description": "Bruce Wayne, the Dark Knight of Gotham",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bruce-wayne",
+        "name": "Bruce Wayne",
+        "description": "The billionare playboy persona of the Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bruce-wayne-31",
+        "name": "Bruce Wayne (Earth 31)",
+        "description": "Old and retired Bruce Wayne from The Dark Knight Returns.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batman-31",
+        "name": "Batman (Earth-31)",
+        "alterEgoOf": "bruce-wayne-31",
+        "description": "The aging Bruce Wayne of Frank Miller's Dark Knight universe, who comes out of a decade of retirement at 55 to reclaim Gotham from the Mutants, the Joker, and Superman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "matches-malone",
+        "name": "Matches Malone",
+        "alterEgoOf": "bruce-wayne",
+        "description": "A criminal alter ego that Bruce Wayne/Batman uses to gain intel on the Gotham Underworld.",
         "publisherId": "dc"
     },
     {
@@ -1277,94 +1306,306 @@
         "publisherId": "dc"
     },
     {
+        "id": "alfred-31",
+        "name": "Alfred Pennyworth (Earth-31)",
+        "description": "Bruce Wayne's elderly butler on Earth-31. Loyal to the end, he dies of a stroke as Wayne Manor burns during the events of The Dark Knight Returns.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "martha-wayne",
+        "name": "Martha Wayne",
+        "description": "The mother of Bruce Wayne. Famously killed alongside her husband in Crime Alley, an event that defines Bruce's path to becoming Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "thomas-wayne",
+        "name": "Thomas Wayne",
+        "description": "The father of Bruce Wayne. Famously killed alongside his wife in Crime Alley, an event that defines Bruce's path to becoming Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "penny-2",
+        "name": "Julia Pennyworth",
+        "description": "Alfred's long lost daugther, eventually becomes an ally to both Alfred and Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dick-grayson",
+        "name": "Dick Grayson",
+        "description": "A circus acrobat whose parents were murdered by Tony Zucco, is adopted by Bruce Wayne and becomes the first Robin. Eventually outgrows the role to become Nightwing, and later briefly becomes Batman himself.",
+        "publisherId": "dc"
+    },
+    {
         "id": "robin-dick",
-        "name": "Dick Grayson / Robin",
-        "description": "The first Robin, a circus acrobat whose parents were murdered. Eventually outgrows the role to become Nightwing, and later briefly becomes Batman himself.",
+        "name": "Robin (Dick Grayson)",
+        "alterEgoOf": "dick-grayson",
+        "description": "The first Robin, one of the founding members of the Teen Titans and an important figure in the Batfamily.",
         "publisherId": "dc"
     },
     {
         "id": "nightwing",
-        "name": "Nightwing / Dick Grayson",
-        "alterEgoOf": "robin-dick",
+        "name": "Nightwing",
+        "alterEgoOf": "dick-grayson",
         "description": "Dick Grayson's evolution beyond Robin — Nightwing is Blüdhaven's protector and one of DC's most beloved heroes in his own right.",
         "publisherId": "dc"
     },
     {
+        "id": "agent-37",
+        "name": "Agent 37",
+        "alterEgoOf": "dick-grayson",
+        "description": "After Dick Grayson's identity was revealed. Batman effectively faked his death and had him work undercover as a spy for Spyral, taking the codename Agent 37.",
+        "publisherId": "dc"
+    },
+    {
         "id": "batman-dick",
-        "name": "Batman / Dick Grayson",
-        "alterEgoOf": "nightwing",
+        "name": "Batman (Dick Grayson)",
+        "alterEgoOf": "dick-grayson",
         "description": "Dick Grayson's tenure as Batman during Grant Morrison's run while Bruce Wayne was lost in time. Partnered with Damian Wayne as Robin.",
         "publisherId": "dc"
     },
     {
+        "id": "john-grayson",
+        "name": "John Grayson",
+        "description": "Dick Grayson's Father and member of the Flying Graysons.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mary-grayson",
+        "name": "Mary Grayson",
+        "description": "Dick Grayson's Mother and member of the Flying Graysons.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mr-haley",
+        "name": "Mr. Haley",
+        "description": "The proprietor of Haley's Circus.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jason-todd",
+        "name": "Jason Todd",
+        "description": "Delinquent street kid who is caught stealing the wheels off the Batmobile. Ends up becoming the second Robin and later Red Hood.",
+        "publisherId": "dc"
+    },
+    {
         "id": "robin-jason",
-        "name": "Jason Todd / Robin",
+        "name": "Robin (Jason Todd)",
+        "alterEgoOf": "jason-todd",
         "description": "The second Robin, whose death at the Joker's hands in A Death in the Family defined Batman for a generation. Returns as the anti-hero Red Hood.",
         "publisherId": "dc"
     },
     {
         "id": "red-hood-jason",
-        "name": "Red Hood / Jason Todd",
-        "alterEgoOf": "robin-jason",
+        "name": "Red Hood",
+        "alterEgoOf": "jason-todd",
         "description": "Jason Todd reborn after his resurrection via the Lazarus Pit. Operates as a violent anti-hero who kills his enemies, fundamentally at odds with Batman's code.",
         "publisherId": "dc"
     },
     {
+        "id": "batman-jason",
+        "name": "Batman (Jason Todd)",
+        "alterEgoOf": "jason-todd",
+        "description": "Jason Todd's tenure as a brutal murderous Batman during Battle for the Cowl.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sheila-haywood",
+        "name": "Sheila Haywood",
+        "description": "The birth mother of Jason Todd, ends up working for the Joker and is responsible for her son's capture and is killed alongside him in 'Death in the Family'.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "catherine-todd",
+        "name": "Catherine Todd",
+        "description": "Step mother of Jason Todd who raised Jason until her death. Jason did not know that she was not his birth mother.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "willis-todd",
+        "name": "Willis Todd",
+        "description": "Father of Jason Todd, a small time crook who worked for and was murdered by Two-Face.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tim-drake",
+        "name": "Tim Drake",
+        "description": "Young kid who deduces Batman and Dick Grayson Robin's identities, and presuades Batman to let him be Robin after the death of Jason.",
+        "publisherId": "dc"
+    },
+    {
         "id": "robin-tim",
-        "name": "Tim Drake / Robin",
-        "description": "The third Robin, who deduced Batman's identity on his own. The most detective-minded Robin, later becoming Red Robin and then Drake.",
+        "name": "Robin (Tim Drake)",
+        "alterEgoOf": "tim-drake",
+        "description": "The third Robin, the most detective-minded Robin, and later becomes Red Robin and then Drake (We don't talk about Drake).",
         "publisherId": "dc"
     },
     {
         "id": "red-robin",
-        "name": "Red Robin / Tim Drake",
-        "alterEgoOf": "robin-tim",
+        "name": "Red Robin",
+        "alterEgoOf": "tim-drake",
         "description": "Tim Drake's identity after graduating from Robin. One of the most skilled detectives in the Batman family.",
         "publisherId": "dc"
     },
     {
-        "id": "robin-damian",
-        "name": "Damian Wayne / Robin",
-        "description": "Bruce Wayne's son with Talia al Ghul, the fifth Robin. Raised by the League of Assassins before joining his father, brash and deadly.",
+        "id": "batman-tim",
+        "name": "Batman (Tim Drake)",
+        "alterEgoOf": "tim-drake",
+        "description": "A future version of Tim Drake that takes up the mantle of Batman in the 'Titans of Tommorrow'. Becomes the main antagonist during the Lonely Place of Living arc in Detective Comics Rebirth.",
         "publisherId": "dc"
     },
     {
-        "id": "batgirl",
-        "name": "Batgirl",
-        "description": "Commissioner Gordon's daughter who becomes Batgirl, later paralyzed by the Joker and reborn as Oracle — the information hub of the DC hero community.",
+        "id": "jack-drake",
+        "name": "Jack Drake",
+        "description": "Tim Drake's father.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "janet-drake",
+        "name": "Janet Drake",
+        "description": "Tim Drake's mother.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ariana-dzerchenko",
+        "name": "Ariana Dzerchenko",
+        "description": "Tim Drake's girlfriend during his early days as Robin, breaks up with him.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sebastian-ives",
+        "name": "Sebastian Ives",
+        "description": "A high school friend of Tim Drake.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "damian-wayne",
+        "name": "Damian Wayne",
+        "description": "Bruce Wayne and Talia al Ghul's son. Raised by the League of Assassins before joining his father, as the fifth Robin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "robin-damian",
+        "name": "Robin (Damian Wayne)",
+        "alterEgoOf": "damian-wayne",
+        "description": "Takes up the mantle of Robin after learning to appreciate and respect his father's ideals.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batman-damian",
+        "name": "Batman (Damian Wayne)",
+        "alterEgoOf": "damian-wayne",
+        "description": "Damian Wayne in the 'Damian: Son of Batman' story. An alternate future where Damian takes the mantle of Batman after the death of Dick Grayson and hospitalization of Bruce. Is alluded to being in the same timeline as 'Titans of Tomorrow' in Rebirth",
+        "publisherId": "dc"
+    },
+    {
+        "id": "carrie-kelley",
+        "name": "Carrie Kelley",
+        "description": "New 52 version of the character that is introduced in the New 52 Batman and Robin arc.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "robin-carrie-31",
+        "name": "Robin (Carrie Kelley (Earth-31))",
+        "description": "A thirteen-year-old Gotham schoolgirl who buys her own Robin costume and earns her place at the Dark Knight's side during his return from retirement.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "barbara-gordon",
+        "name": "Barbara Gordon",
+        "description": "Commissioner Gordon's daughter who becomes Batgirl.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batgirl-barbara",
+        "name": "Batgirl (Barbara Gordon",
+        "alterEgoOf": "barbara-gordon",
+        "description": "The first Batgirl and daugther of Comissioner Gordon, later paralyzed by the Joker and reborn as Oracle, also the on-again off-again love interest of Dick Grayson Nightwing.",
         "publisherId": "dc"
     },
     {
         "id": "oracle",
         "name": "Oracle",
-        "alterEgoOf": "batgirl",
+        "alterEgoOf": "barbara-gordon",
         "description": "Barbara Gordon after being paralyzed by the Joker in The Killing Joke. Reinvents herself as Oracle, the information hub of the DC hero community.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "titus",
+        "name": "Titus the Batdog",
+        "description": "Titus the Batdog.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "stephanie-brown",
+        "name": "Stephanie Brown",
+        "description": "The daughter of the criminal Cluemaster. She becomes the vigilante Spoiler, then Robin briefly, then Batgirl. A frequent ally and ex-girlfriend of Tim Drake",
         "publisherId": "dc"
     },
     {
         "id": "spoiler",
         "name": "Spoiler",
-        "description": "Stephanie Brown, daughter of the Cluemaster who became Spoiler, then Robin briefly, then Batgirl. A key member of Tynion's Gotham Knights.",
+        "alterEgoOf": "stephanie-brown",
+        "description": "After realizing her father's nefarious actions as the Cluemaster, she sets out to atone for her father's crimes. Beginning her career under the guise of Spoiler.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "robin-steph",
+        "name": "Robin (Stephanie Brown)",
+        "alterEgoOf": "stephanie-brown",
+        "description": "After Tim Drake's retirement of the role, she briefly takes the mantle of Robin. But is eventually fired by Batman for disobeying order.",
         "publisherId": "dc"
     },
     {
         "id": "batgirl-steph",
-        "name": "Batgirl / Stephanie Brown",
-        "alterEgoOf": "spoiler",
+        "name": "Batgirl (Stephanie Brown)",
+        "alterEgoOf": "stephanie-brown",
         "description": "Stephanie Brown's tenure as Batgirl after Barbara Gordon passed on the mantle. Balances college life with crime-fighting in Gotham.",
         "publisherId": "dc"
     },
     {
+        "id": "cass-cain",
+        "name": "Cassandra Cain",
+        "description": "The daughter of assasssins Lady Shiva and David Caine. and was trained to be the perfect killer.",
+        "publisherId": "dc"
+    },
+    {
         "id": "batgirl-cass",
-        "name": "Batgirl / Cassandra Cain",
-        "alterEgoOf": "orphan",
-        "description": "Cassandra Cain's identity as Batgirl before taking on the Orphan mantle. One of the most skilled fighters in the Batman family.",
+        "name": "Batgirl (Cassandra Cain)",
+        "alterEgoOf": "cass-cain",
+        "description": "After being trained her whole life, she decides to defy both her parents wishes and ends up becoming the second Batgirl during 'No Man's Land'.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "black-bat",
+        "name": "Black Bat (Cassandra Cain)",
+        "alterEgoOf": "cass-cain",
+        "description": "An new identity Cassandra uses during 'Batman Incorporated' Vol. 1 when she is operating out of Hong Kong.",
         "publisherId": "dc"
     },
     {
         "id": "orphan",
-        "name": "Orphan",
-        "description": "Cassandra Cain, the daughter of Lady Shiva, raised to be the perfect killer. Becomes one of Batman's most lethal and loyal allies as Orphan.",
+        "name": "Orphan (Cassandra Cain)",
+        "alterEgoOf": "cass-cain",
+        "description": "During New 52 and Rebirth, Cassandra used the alias which was previously used by her father.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "leslie-thompkins",
+        "name": "Leslie Thompkins",
+        "description": "A Gotham medical professional in Gotham City that has acted as a close ally to Batman and his family.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "duke-thomas",
+        "name": "Duke Thomas",
+        "description": "A Gotham teenager who first crosses paths with Batman during Zero Year. Later becomes a central figure in the We Are Robin movement..",
+        "publisherId": "dc"
+    },
+    {
+        "id": "signal",
+        "name": "Signal",
+        "alterEgoOf": "duke-thomas",
+        "description": "After the We Are Robin movement, Duke discovers a new found power and becomes the hero known as The Signal.",
         "publisherId": "dc"
     },
     {
@@ -1375,28 +1616,90 @@
     },
     {
         "id": "batwoman",
-        "name": "Batwoman / Kate Kane",
+        "name": "Batwoman (Kate Kane)",
         "description": "Bruce Wayne's cousin who becomes Batwoman. Co-leads the Gotham Knights with Batman in James Tynion's Detective Comics Rebirth run.",
         "publisherId": "dc"
     },
     {
+        "id": "helena-bertinelli",
+        "name": "Helena Bertinelli",
+        "description": "Soley survivor of the Bertinelli Crime family after a mafia hit claims her entire family.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "huntress",
+        "name": "Huntress (Helena Bertinelli)",
+        "alterEgoOf": "helena-bertinelli",
+        "description": "After the death of her family she sets a personal vendetta against the mob under the name Huntress. A skilled fighter and tracker who becomes a key member of the Batfamily, Birds of Prey, and the Justice League.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batgirl-helena",
+        "name": "Batgirl (Helena Bertinelli)",
+        "alterEgoOf": "helena-bertinelli",
+        "description": "During No Man's Land, Helena becomes Batgirl or the 'Bat' during Batman's absence.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jean-paul-valley",
+        "name": "Jean-Paul Valley",
+        "description": "A brainwashed disciple and later assassin trained by the Order of St. Dumas.",
+        "publisherId": "dc"
+    },
+    {
         "id": "azrael",
-        "name": "Azrael / Jean-Paul Valley",
-        "description": "A brainwashed assassin trained by the Order of St. Dumas who temporarily replaces Bruce Wayne as Batman during Knightquest, becoming increasingly violent and unstable.",
+        "name": "Azrael (Jean-Paul Valley)",
+        "alterEgoOf": "jean-paul-valley",
+        "description": "After being trained by Order of St. Dumas, he becomes the assassin/vigilante Azrael. He temporarily replaces Bruce Wayne as Batman during Knightquest, becoming increasingly violent and unstable.",
         "publisherId": "dc"
     },
     {
         "id": "azrael-batman",
-        "name": "Batman / Azrael",
+        "name": "Batman (Azrael)",
+        "alterEgoOf": "jean-paul-valley",
         "description": "Jean-Paul Valley's violent tenure as Batman during Knightquest. Created an increasingly armored and brutal Batman suit before being defeated by the returning Bruce Wayne.",
-        "publisherId": "dc",
-        "alterEgoOf": "azrael"
+        "publisherId": "dc"
     },
-    
+    {
+        "id": "order-of-st-dumas",
+        "name": "Order of St. Dumas",
+        "description": "A radical military subdivision of the Knights Templar.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kirigi",
+        "name": "Kirigi",
+        "description": "A master of Martial Arts that trained Bruce Wayne sometime before he became Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sons-of-batman-31",
+        "name": "Sons of Batman",
+        "description": "A faction of the Mutants gang from the Dark Knight Returns. After witnessing Batman defeat their leader, are trained by Batman to help him protect Gotham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "harper-row",
+        "name": "Blue Bird",
+        "description": "A skilled electrical engineer from Gotham's Narrows who becomes obsessed with Batman after he saves her brother. Eventually suits up as the hero Bluebird.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cullen-row",
+        "name": "Cullen Row",
+        "description": "Harper Row's younger brother, whose bullying at school first draws Batman into the siblings' lives. A quiet, resilient presence in the Narrows whose safety drives much of Harper's motivation.",
+        "publisherId": "dc"
+    },
     {
         "id": "gordon",
         "name": "Commissioner Gordon",
         "description": "Gotham's most honest cop and Batman's greatest ally in law enforcement. Their relationship is the cornerstone of the Bat-mythology.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gordon-31",
+        "name": "Commissioner Gordon (Earth-31)",
+        "description": "The Earth-31 James Gordon, on the verge of retirement at 70 when Batman returns. One of the few officials who still believes in the Dark Knight.",
         "publisherId": "dc"
     },
     {
@@ -1407,9 +1710,154 @@
         "alterEgoOf": "gordon"
     },
     {
+        "id": "barbara-eileen-gordon",
+        "name": "Barbara Eillen Gordon",
+        "description": "Wife to Jim Gordon and mother of Barbara and James Jr. Leaves Gotham with their son after discovering her husband's affair.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "harlod-allnut",
+        "name": "Harlod Allnut",
+        "description": "One of the designer and engineers of Batman's equipment including his gadgets and vehicles. Despite his physical handicaps, he remained to create insane artillery for Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gcpd",
+        "name": "Gotham City Police Department",
+        "description": "The Police Department of Gotham City, traditionally ran by Comissioner Gordon. Has a lengthy history of being a corrupt department from time to time.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "loeb",
+        "name": "Commissioner Loeb",
+        "description": "Former corrupt GCPD Comissioner in the beginning of Batman's career. Is eventually replaced by Jim Gordon.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bullock",
+        "name": "Harvey Bullock",
+        "description": "GCPD Detective, one of the only good cops and Gordon's truest ally/partner.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "flass",
+        "name": "Arnold Flass",
+        "description": "Corrupt GCPD Detective, who takes Gordon under his wing during 'Year One'.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sarah-essen",
+        "name": "Sarah Essen",
+        "description": "GCPD Detective, who becomes Comissioner Gordon's second wife after having an affair with him in 'Year One'. She is eventually killed by the Joker during No Man's Land.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "renee-montoya",
+        "name": "Renee Montoya",
+        "description": "GCPD Detective, who was the protege of Comissioner Gordon. Eventually becomes the second Question after Vic Sage's death.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "stan-kitch",
+        "name": "Stan Kitch",
+        "description": "GCPD lieutenant, who earned Comissioner Gordon's trust.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "will-sarge",
+        "name": "William 'Sarge' Riley",
+        "description": "Random Gotham Citizen and former WWII veteran.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "shotgun-smith",
+        "name": "Shotgun Smith",
+        "description": "A GCPD detective known for his extreme methods.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ellen-yindel-31",
+        "name": "Ellen Yindel",
+        "description": "GCPD captain and later new Comissioner after Gordon's retirement in the Dark Knight Returns. Has a vendetta against vigilantes and vows to take Batman into custody after he comes out of retirement.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "geri-powers",
+        "name": "Geri Powers",
+        "description": "CEO of Powers International, a powerful and successful company in Gotham City. Created the Batsuit for Jim Gordon .",
+        "publisherId": "dc"
+    },
+    {
+        "id": "selina-kyle",
+        "name": "Selina Kyle",
+        "description": "Secret identity of Catwoman, daughter of Carmine Falcone.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "holly-robinson",
+        "name": "Holly Robinson",
+        "description": "A former runaway kid and prostitute who is taken in by Selina Kyle in 'Year One'. She becomes Selina/Catwoman's friend and eventually takes on the mantle Catwoman.",
+        "publisherId": "dc"
+    },
+    {
         "id": "catwoman",
         "name": "Catwoman",
+        "alterEgoOf": "selina-kyle",
         "description": "Gotham's greatest thief and Batman's most enduring romantic interest. Morally complex, she walks the line between villain and hero throughout Batman's history.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "selina-kyle-31",
+        "name": "Selina Kyle (Earth-31)",
+        "description": "The Earth-31 Selina Kyle, long retired from costumed life and running an escort agency in Gotham. Brutalized by the Joker during his final rampage.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "talia-al-ghul",
+        "name": "Talia al Ghul",
+        "description": "Ra's al Ghul's daughter, Batman's former lover, and the mother of Damian Wayne. Originally torn between her father's mission and her feelings for Bruce, she eventually swears her allegiance to the League of Assassins.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "silver-st",
+        "name": "Silver St. Cloud",
+        "description": "A Gotham City socialite who begins a relationship with Bruce Wayne and begins to gain suspicions that he is Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "vicki-vale",
+        "name": "Vicki Vale",
+        "description": "Report for the Gotham Gazzette, and occasional love interest to Bruce Wayne.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "shondra-kinsolving",
+        "name": "Shondra Kinsolving",
+        "description": "A physiotherapist who treated Bruce Wayne after his back was broken. The two briefly dated.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "vesper-fairchild",
+        "name": "Vesper Fairchild",
+        "description": "Gotham City Radio Talk Show Host who becomes a love interest for Bruce Wayne, eventually gets Fridged in the 10 Cent Adventures.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jolene-relazzo",
+        "name": "Jolene Relazzo",
+        "description": "Gotham City Seismologist who works for Wayne Enterprises, only shows up during the Cataclysm and Aftershock events.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "philip-kane",
+        "name": "Philip Kane",
+        "description": "Bruce Wayne's Uncle. Prominent role in Zero Year.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "joe-chill",
+        "name": "Joe Chill",
+        "description": "The criminal who killed Thomas and Martha Wayne.",
         "publisherId": "dc"
     },
     {
@@ -1418,10 +1866,72 @@
         "description": "Batman's greatest nemesis. The Clown Prince of Crime is chaos incarnate — no definitive origin, no rules, and an obsession with Batman that borders on love.",
         "publisherId": "dc"
     },
+     {
+        "id": "joker-31",
+        "name": "The Joker (Earth-31)",
+        "description": "The Earth-31 Joker, catatonic for a decade until Batman's return reawakens him. Kills hundreds in his final rampage before dying at the fairgrounds to frame Batman for murder.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "red-hood-one",
+        "name": "Red Hood One",
+        "description": "Leader of the Red Hood Gang during New 52 Zero Year Arc. Alluded to be the Joker before his transformation.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "eric-border",
+        "name": "Eric Border",
+        "description": "An alias used by Joker during the New 52 Endgame story.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "harleen-quinzel",
+        "name": "Harleen Quinzel",
+        "description": "The Joker's psychiatrist who ends up being manipulated into loving him, becoming the iconic Harley Quinn.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "harley-quinn",
+        "name": "Harley Quinn",
+        "alterEgoOf": "harleen-quinzel",
+        "description": "The Joker's former psychiatrist turned devoted sidekick/love interest. Has evolved from villain to anti-hero after leaving the Joker.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jeannie",
+        "name": "Jeannie",
+        "description": "The pregnant wife of Joker in the Killing Joke, supposedly died in a freak electrical accident.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "abner-31",
+        "name": "Abner",
+        "description": "Joker's mentally ill henchman in the Dark Knight Returns.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "harvey-dent",
+        "name": "Harvey Dent",
+        "description": "Gotham's well respected DA before his tragic accident and turn into the gangster Two-Face.",
+        "publisherId": "dc"
+    },
     {
         "id": "two-face",
         "name": "Two-Face",
-        "description": "Gotham's DA turned villain after acid scars half his face. Driven by duality and chance, he was once Batman's greatest ally.",
+        "alterEgoOf": "harvey-dent",
+        "description": "Gotham DA turned villain after acid scars half his face. Driven by duality and chance, he was once Batman's greatest ally.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "two-face-31",
+        "name": "Two-Face (Earth-31)",
+        "description": "The Earth-31 Harvey Dent, given reconstructive surgery and declared cured — only to reveal that both sides of his face now belong to Two-Face.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gilda-dent",
+        "name": "Gilda Dent",
+        "description": "The wife of Harvey Dent. SPOILER: After Harvey's transformation into Two-Face, she becomes the Holiday Killer in the 'Long Halloween'.",
         "publisherId": "dc"
     },
     {
@@ -1443,51 +1953,162 @@
         "publisherId": "dc"
     },
     {
+        "id": "bird",
+        "name": "Bird",
+        "description": "A member of Bane's gang and is instrumental in Bane's takeover during Knightfall. ",
+        "publisherId": "dc"
+    },
+    {
+        "id": "talon-the-hawk",
+        "name": "Talon the Hawk",
+        "description": "A falcon that belonged to the Gotham criminal Bird.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "trogg",
+        "name": "Trogg",
+        "description": "A member of Bane's gang and is instrumental in Bane's takeover during Knightfall. ",
+        "publisherId": "dc"
+    },
+    {
+        "id": "zombie",
+        "name": "Zombie",
+        "description": "A member of Bane's gang and is instrumental in Bane's takeover during Knightfall. ",
+        "publisherId": "dc"
+    },
+    {
         "id": "ra-al-ghul",
         "name": "Ra's al Ghul",
         "description": "The Demon's Head. Centuries-old eco-terrorist who seeks to purge the world and sees Batman as his perfect heir. Father of Talia.",
         "publisherId": "dc"
     },
     {
-        "id": "talia-al-ghul",
-        "name": "Talia al Ghul",
-        "description": "Ra's al Ghul's daughter and Batman's great love, mother of Damian Wayne. Torn between her father's mission and her feelings for Bruce.",
+        "id": "league-of-assassins",
+        "name": "League of Assassins",
+        "description": "An ancient organization of highly trained assassins led by Ra's al Ghul.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "david-cain",
+        "name": "David Cain",
+        "description": "A skilled assassin for hire who trained a young Bruce Wayne during his early years. Later becomes the father of Cassandra Cain and trains her to be the perfect killer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lady-shiva",
+        "name": "Lady Shiva",
+        "description": "The world's greatest martial artist who trains Bruce Wayne to reclaim the Batman mantle in KnightsEnd. A morally complex figure who tests Batman's limits.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "seven-disciples",
+        "name": "Seven Disciples of Armless Master",
+        "description": "Seven legendary masters of the martial arts all trained under the Armless Master.",
         "publisherId": "dc"
     },
     {
         "id": "hush",
-        "name": "Hush / Thomas Elliot",
-        "description": "Bruce Wayne's childhood friend who murdered his own parents for their inheritance, driven by jealousy into becoming Batman's enemy.",
+        "name": "Hush",
+        "description": "Thomas Elliot, Bruce Wayne's childhood friend who murdered his own parents for their inheritance, driven by jealousy into becoming Batman's enemy.",
         "publisherId": "dc"
     },
     {
         "id": "poison-ivy",
-        "name": "Poison Ivy / Pamela Isley",
-        "description": "An eco-terrorist with control over plants and immunity to toxins. One of Gotham's most dangerous villains and occasional anti-hero.",
+        "name": "Poison Ivy",
+        "description": "Pamela Isley was an eco-terrorist with control over plants and immunity to toxins. One of Gotham's most dangerous villains and occasional anti-hero.",
         "publisherId": "dc"
     },
     {
         "id": "scarecrow",
-        "name": "Scarecrow / Jonathan Crane",
-        "description": "Master of fear who weaponizes his fear toxin against Gotham. His attacks are psychological rather than physical.",
+        "name": "Scarecrow",
+        "description": "Jonathan Crane, the master of fear who weaponizes his fear toxin against Gotham. His attacks are psychological rather than physical.",
         "publisherId": "dc"
     },
     {
         "id": "mr-freeze",
-        "name": "Mr. Freeze / Victor Fries",
-        "description": "A cryogenics expert whose wife Nora is kept in cryogenic suspension. One of Batman's most tragic villains.",
+        "name": "Mr. Freeze",
+        "description": "Victor Fries, a cryogenics expert whose wife Nora is kept in cryogenic suspension. One of Batman's most tragic villains.",
         "publisherId": "dc"
     },
     {
         "id": "killer-croc",
-        "name": "Killer Croc / Waylon Jones",
-        "description": "Afflicted with a genetic disorder that gives him reptilian appearance and strength, Croc operates in Gotham's sewers.",
+        "name": "Killer Croc",
+        "description": "Waylon Jones was afflicted with a genetic disorder that gives him reptilian appearance and strength, Croc operates in Gotham's sewers.",
         "publisherId": "dc"
     },
     {
-        "id": "harley-quinn",
-        "name": "Harley Quinn / Harleen Quinzel",
-        "description": "The Joker's former psychiatrist turned devoted sidekick. Has evolved from villain to anti-hero with her own loyal fanbase.",
+        "id": "man-bat",
+        "name": "Man-Bat",
+        "description": "Dr. Kirk Langstrom, a scientist who transforms into a bat-like creature due to a experimental serum.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "francine-langstrom",
+        "name": "Francine Langstrom",
+        "description": "Dr. Kirk Langstrom's wife.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "aaron-langstrom",
+        "name": "Aaron Langstrom",
+        "description": "Dr. Kirk Langstrom's son.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "rebecca-langstrom",
+        "name": "Rebecca Langstrom",
+        "description": "Dr. Kirk Langstrom's daughter.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mad-hatter",
+        "name": "Mad Hatter",
+        "description": "Jervis Tetch is a Gotham City schizophrenic criminal known for his obsession with Alice in Wonderland.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "arnold-wesker",
+        "name": "Arnold Wesker",
+        "description": "A shy individual who developed a split personality in the form of his ventriloquist dummy Scarface.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ventriloquist",
+        "name": "Ventriloquist",
+        "alterEgoOf": "arnold-wesker",
+        "description": "The villainous alter ego of Arnold Wesker.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scarface",
+        "name": "Scarface",
+        "alterEgoOf": "arnold-wesker",
+        "description": "The villainous ventriloquist dummy attached toArnold Wesker.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "quakemaster",
+        "name": "Quakemaster",
+        "alterEgoOf": "ventriloquist",
+        "description": "Another puppet personality made by Arnold Wesker during the Cataclysm and No Man's Land events.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "victor-zsasz",
+        "name": "Victor Zsasz",
+        "description": "A serial killer who carves his own body with marks of every kill.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tweedledee",
+        "name": "Tweedledee",
+        "description": "One half of twins and criminal duo.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tweedledum",
+        "name": "Tweedledum",
+        "description": "The other half of the twin criminal duo.",
         "publisherId": "dc"
     },
     {
@@ -1497,9 +2118,210 @@
         "publisherId": "dc"
     },
     {
+        "id": "monster-men",
+        "name": "Monster Men",
+        "description": "A group of monstrous beings who serve as Hugo Strange's henchmen.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "blackgaters",
+        "name": "The Blackgaters",
+        "description": "A mob of hardened criminals who escape Blackgate Penitentiary en masse after the Gotham earthquake floods the prison, going on a rampage across the city during Cataclysm.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "king-snake",
+        "name": "King Snake",
+        "description": "Edmund Dorrance, a master martial artist and mercenary who is secretly Bane's biological father, unbeknownst to Bane himself.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "black-spider",
+        "name": "Black Spider",
+        "description": "Eric Needham, an assassin-for-hire and one of Batman's recurring enemies, later associated with the Suicide Squad.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "catman",
+        "name": "Catman",
+        "description": "Thomas Blake, a world-famous big-game hunter turned costumed criminal who models his methods after Catwoman, a longtime Batman antagonist later reinvented as an anti-hero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "monsoon",
+        "name": "Monsoon",
+        "description": "A brutal enforcer among the criminals who escape Blackgate Penitentiary during Cataclysm, known for his sheer physical strength.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "carmine-falcone",
+        "name": "Carmine Falcone",
+        "description": "The Roman — Gotham's original crime boss who is a prominent figure in Batman stories from 'Year One' to 'Long Hallowen' to 'Batman: Eternal'",
+        "publisherId": "dc"
+    },
+    {
+        "id": "falcone-family",
+        "name": "Falcone Crime Family",
+        "description": "The family of infamous Gotham gangster Carmine Falcone.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gotham-organized-crime",
+        "name": "Gotham Organized Crime",
+        "description": "A collection of Gotham crime families including the Italians, Russians, Chinese, and Japanese.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tony-zucco",
+        "name": "Tony Zucco",
+        "description": "The mob boss who murdered Dick Grayson's parents John and Mary by sabotaging their trapeze act at Haly's Circus, setting in motion Dick's path to becoming Robin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batman-rogues-gallery",
+        "name": "Batman's Rogues Gallery",
+        "description": "A collection of Batman's most notorious and dangerous enemies, including the Joker, Penguin, Riddler, and many others.",
+        "publisherId": "dc"
+    },
+    {
         "id": "black-mask",
-        "name": "Black Mask / Roman Sionis",
+        "name": "Black Mask",
+        "alterEgoOf": "roman-sionis",
+        "description": "Roman Sionis, Gotham crime boss who wore a mask fused to his face. Ruthlessly violent and obsessed with power.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "roman-sionis",
+        "name": "Roman Sionis",
         "description": "Gotham crime boss who wore a mask fused to his face. Ruthlessly violent and obsessed with power.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "charles-sionis",
+        "name": "Charles Sionis",
+        "description": "The father of Roman Sionis.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mrs-sionis",
+        "name": "Mrs. Sionis",
+        "description": "The mother of Roman Sionis.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "false-face-society",
+        "name": "False Face Society",
+        "description": "A criminal organization led by Roman Sionis/Black Mask.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "clayface",
+        "name": "Clayface (Basil Karlo)",
+        "description": "A shape-shifting villain who seeks redemption as a member of Batman's Gotham Knights in Tynion's Detective Comics run.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "clayface-III",
+        "name": "Clayface (Preston Payne)",
+        "description": "A shape-shifting villain who seeks redemption as a member of Batman's Gotham Knights in Tynion's Detective Comics run.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ladyclay",
+        "name": "Lady Clay",
+        "description": "Sondra Fuller became a clay shape-changer who agreed to undergo a similar procedure as Clayface, because she hated her own face.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cassius-payne",
+        "name": "Cassius Payne",
+        "description": "The son of Preston Payne (Clayface III) and Sondra Fuller (Lady Clay).",
+        "publisherId": "dc"
+    },
+    {
+        "id": "clayface-V",
+        "name": "Clayface (Cassius Payne)",
+        "alterEgoOf": "cassius-payne",
+        "description": "Develops his mother's powers and ends up becoming the fifth Clayface.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "firefly",
+        "name": "Firefly",
+        "description": "An expert arsonist supervillain in Batman's rogues gallery.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "killer-moth",
+        "name": "Killer Moth",
+        "description": "Drury Walker, moth themed supervillain in Batman's rogues gallery.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "professor-pyg",
+        "name": "Professor Pyg",
+        "description": "Lazlo Valentin, a deranged former Spyral agent who uses surgical mutilation to create Dollotrons. Introduced in Batman and Robin #1 as Dick Grayson's first villain as Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "anarky",
+        "name": "Anarky",
+        "description": "A anarchist vigilante who targets corrupt officials and criminals.",
+        "publisherId": "dc"
+    },
+    {
+    
+        "id": "blockbuster",
+        "name": "Blockbuster",
+        "description": "Criminal mob boss that uses strength enhancing steroids.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jeremiah-arkham",
+        "name": "Jeremiah Arkham",
+        "description": " the director of Arkham Asylum, which was founded by his great-uncle Amadeus. He spent years trying to cure Arkham's inmates.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kgbeast",
+        "name": "KGBeast",
+        "description": "Anatoli Knyazev, a cybernetically enhanced Soviet super-assassin trained by a rogue KGB cell. Cut off his own hand to escape Batman and replaced it with a gun during Ten Nights of the Beast.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-hammer",
+        "name": "The Hammer",
+        "description": "A KGB covert op group in the Soviet Union.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dark-rider",
+        "name": "Cossack the Dark Rider",
+        "description": "A former KGB agent turned rogue in an attempt to destory the United States.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-mime",
+        "name": "The Mime",
+        "description": "Camilla Cameo, a noise-hating performance artist turned silent criminal. A minor Gotham villain introduced during Jason Todd's early days as Robin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tim-conrad",
+        "name": "Tim Conrad",
+        "description": "A one off Gotham Sniper that dies at the hands of Batman, shortly after the death of Jason Todd.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "fredrick-stone",
+        "name": "Fredrick Stone",
+        "description": "A random villain.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cluemaster",
+        "name": "Cluemaster / Arthur Brown",
+        "description": "A C-list villain who orchestrated the entire Batman Eternal conspiracy, manipulating Gotham's rogues gallery and framing Commissioner Gordon as a smokescreen for his true agenda.",
         "publisherId": "dc"
     },
     {
@@ -1515,21 +2337,70 @@
         "publisherId": "dc"
     },
     {
-        "id": "clayface",
-        "name": "Clayface / Basil Karlo",
-        "description": "A shape-shifting villain who seeks redemption as a member of Batman's Gotham Knights in Tynion's Detective Comics run.",
+        "id": "william-cobb",
+        "name": "William Cobb",
+        "description": "Dick Grayson's great-grandfather, the primary Talon sent after Batman in the Court of Owls story.",
         "publisherId": "dc"
     },
     {
-        "id": "professor-pyg",
-        "name": "Professor Pyg",
-        "description": "Lazlo Valentin, a deranged former Spyral agent who uses surgical mutilation to create Dollotrons. Introduced in Batman and Robin #1 as Dick Grayson's first villain as Batman.",
+        "id": "talon",
+        "name": "Talon / William Cobb",
+        "alterEgoOf": "william-cobb",
+        "description": "Dick Grayson's great-grandfather, the primary Talon sent after Batman in the Court of Owls story.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "marcus-row",
+        "name": "Marcus Row",
+        "description": "Harper and Cullen Row's criminal father.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "red-hood-gang",
+        "name": "Red Hood Gang",
+        "description": "A gang of criminals formed in Batman's first year. Led by Red Hood One, believed to be the Joker.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doctor-death",
+        "name": "Doctor Death",
+        "description": "Doctor Karl Helfern an early enemy of the Batman enhanced by his own bone growth formula into a powerful beast.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doctor-phosphorus",
+        "name": "Doctor Phosphorus",
+        "description": "A villain who uses a serum that enhances his physical abilities at the cost of his sanity.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mr-bloom",
+        "name": "Mr Bloom",
+        "description": "The main villain during the New 52 Superheavy arc. Basically is Batman (Jim Gordon) arch villain.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "daryl-gutierrez",
+        "name": "Daryl Gutierrez",
+        "description": "Created the seeds for Mr. Bloom and the Jim Gordon Batsuit.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "whisper-gang",
+        "name": "Whisper Gang",
+        "description": "A Ukrainian mob faction in Gotham City.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "white-shark",
+        "name": "Great White Shark",
+        "description": "A Gotham City Crime Lord.",
         "publisherId": "dc"
     },
     {
         "id": "doctor-hurt",
-        "name": "Doctor Hurt / Simon Hurt",
-        "description": "The main villain of Batman RIP, a centuries-old member of the Black Glove who claims to be Thomas Wayne. Returns in Batman and Robin as the ultimate enemy of the Batman legacy.",
+        "name": "Doctor Hurt",
+        "description": "Simon Hurt, the main villain of Batman RIP. A centuries-old member of the Black Glove who claims to be Thomas Wayne. Returns in Batman and Robin as the ultimate enemy of the Batman legacy.",
         "publisherId": "dc"
     },
     {
@@ -1545,9 +2416,231 @@
         "publisherId": "dc"
     },
     {
-        "id": "lady-shiva",
-        "name": "Lady Shiva",
-        "description": "The world's greatest martial artist who trains Bruce Wayne to reclaim the Batman mantle in KnightsEnd. A morally complex figure who tests Batman's limits.",
+        "id": "bruno-nazi-31",
+        "name": "Bruno",
+        "description": "A Neo Nazi who is the leader of a gang in the Dark Knight Returns.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mutant-leader-31",
+        "name": "Mutant Leader",
+        "description": "The main leader of the Mutants gang in the Dark Knight Returns. Is eventually beaten by Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mutants-31",
+        "name": "Mutants",
+        "description": "A gang of thugs that go by the names Mutants in the Dark Knight Returns who have been terrorizing Gotham while Batman was in retirement.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "nobody",
+        "name": "NoBody",
+        "description": "A renowned assassin that becomes a villain to both Batman and Robin during the New 52 Batman and Robin Vol 2.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "henri-ducard",
+        "name": "Henri Ducard",
+        "description": "The father of NoBody.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "terminus",
+        "name": "Terminus",
+        "description": "A mysterious villain who rallied criminals hurt by Batman in an attempt to kill him and free Gotham City.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ma-gunn",
+        "name": "Ma Gunn",
+        "description": "",
+        "publisherId": "dc"
+    },
+    {
+        "id": "harold-allnut",
+        "name": "Harold Allnut",
+        "description": "",
+        "publisherId": "dc"
+    },
+    {
+        "id": "street-demonz",
+        "name": "Street Demonz",
+        "description": "",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ratcatcher-I",
+        "name": "Ratcatcher I",
+        "description": "Former ratcatcher turned extremist who believes rats are the superior race.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "biis",
+        "name": "Biis",
+        "description": "Former Acolyte of the Order of St. Dumas who eventually became an adversary of Azrael.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cypher",
+        "name": "Cypher",
+        "description": "A musical engineer who could hypnotize people with subliminal commands.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "metal-head",
+        "name": "Metal Head",
+        "description": "Gotham assassin for hire.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "head-hunter",
+        "name": "Head Hunter",
+        "description": "Gotham assassin for hire.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ulysses-hadrian-armstrong",
+        "name": "Ulysses Hadrian Armstrong",
+        "description": "A former military officer turned Gotham gang leader.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "amygdala",
+        "name": "Amygdala",
+        "description": "A Gotham city homicidal strong man.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tony-bressi",
+        "name": "Tony Bressi",
+        "description": "A Gotham city crime boss.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "electrocutioner-II",
+        "name": "Electrocutioner II",
+        "description":"Lester Buchinsky, a vigilante turned criminal avenging the death of his older brother Electrocutioner I.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "corrosive-man",
+        "name": "The Corrosive Man",
+        "description":"A Gotham hitman for hire, who after a freak chemical accident became the Corrosive Man.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "joe-public",
+        "name": "Joe Public",
+        "description":"A Gotham gym teacher turned vigilante.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "penn-selkirk",
+        "name": "Penn Selkirk",
+        "description":"A Gotham corrupt buisnessman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ballistic",
+        "name": "Ballistic",
+        "description":"Member of Blood Pack.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "malevolent-maniaxe",
+        "name": "Malevolent Maniaxe",
+        "description":"A Gotham Post Punk trio turned criminals.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "speedboyz",
+        "name": "Speedboyz",
+        "description": "A gang of grand theft auto enthusiasts.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tally-man",
+        "name": "Tally Man",
+        "description": "A Gotham city hitman who collects debt for the mob.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "trigger-twins-II",
+        "name": "Trigger Twins",
+        "description": "A pair of Gotham City twin villains.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "steeljacket",
+        "name": "Steel Jacket",
+        "description": "Former bioengineer turned supervillain, was an enemy to Tim Drake Robin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-hood-dc",
+        "name": "The Hood",
+        "description": "English Vigilante that operates in Gotham City, models himself after Robin Hood.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "benedict-asp",
+        "name": "Benedict Asp",
+        "description": "A mercenary and psionic consultant.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mekros",
+        "name": "Mekros",
+        "description": "A villain of the Azrael Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gunbunny",
+        "name": "Gunbunny",
+        "description": "Gotham Mercenary and partner to Gunhawk.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gunhawk",
+        "name": "Gunhawk",
+        "description": "Gotham Mercenary and partner to Gunbunny.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "abattoir",
+        "name": "Abattoir",
+        "description": "Gotham Serial Killer who was obssessed with life force.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "nicholas-scratch",
+        "name": "Nicholas Scratch",
+        "description": "one of Azrael's villains, a former cult leader and satanic rock star.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bat-head",
+        "name": "Bat Head",
+        "description": "A thug working for Terminus.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "boot-face",
+        "name": "Boot Face",
+        "description": "A thug working for Terminus.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scallop",
+        "name": "Scallop",
+        "description": "A thug working for Terminus.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "smush",
+        "name": "Smush",
+        "description": "A thug working for Terminus.",
         "publisherId": "dc"
     },
     {
@@ -1563,9 +2656,302 @@
         "publisherId": "dc"
     },
     {
-        "id": "tony-zucco",
-        "name": "Tony Zucco",
-        "description": "The mob boss who murdered Dick Grayson's parents John and Mary by sabotaging their trapeze act at Haly's Circus, setting in motion Dick's path to becoming Robin.",
+        "id": "erin-mckillen",
+        "name": "Erin Mckillen",
+        "description": "Head of the McKillen Crime Family, a faction of the Irish Mob in Gotham City.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "stan-pimp",
+        "name": "Stan the Pimp",
+        "description": "A pimp in Gotham City who used to control Selina Kyle and Holly Robinson.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "skeevers",
+        "name": "Jefferson Skeevers",
+        "description": "A pimp and drug dealer operating out of Gotham, runs into Batman during 'Year One'.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "alfred-stryker",
+        "name": "Alfred Stryker",
+        "description": "First ever villain in a Batman comic. Who is promptly killed by Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dc-fbi",
+        "name": "FBI",
+        "description": "The Federal Bureau of Investigation.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dc-us-navy",
+        "name": "U.S. Navy",
+        "description": "The naval branch of the United States Armed Forces in the DC Universe.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dc-nypd",
+        "name": "NYPD",
+        "description": "The New York Police Department in the DC Universe.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gotham-coast-guard",
+        "name": "Gotham City Coast Guard",
+        "description": "The coast guard branch of the Gotham City Police Department.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "superman",
+        "name": "Superman",
+        "description": "Kal El. Clark Kent. The Man of Tomorrow. After the destruction of his home planet Krypton, he is sent to Earth and raised to become greatest hero of the DC Universe.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "superman-31",
+        "name": "Superman (Earth-31)",
+        "description": "The Earth-31 Man of Steel, now a covert instrument of the U.S. government. Sent to bring Batman down, leading to their legendary final battle in Crime Alley.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lex-luthor",
+        "name": "Lex Luthor",
+        "description": "Superman's greatest villain and biggest hater.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mercy-graves",
+        "name": "Mercy Graves",
+        "description": "A bodyguard for Lex Luthor during his term as President of the United States.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "darkseid",
+        "name": "Darkseid",
+        "description": "The ruler of the planet Apokolips and antagonist of Superman/Justice League.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "steppenwolf",
+        "name": "Steppenwolf",
+        "description": "A New God and general of Darkseid's army. Seeks to conquer Earth and other worlds for his master.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kalibak",
+        "name": "Kalibak",
+        "description": "The son of Darkseid.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "glorious-godfrey",
+        "name": "Glorious Godfrey",
+        "description": "A New God and member of Darkseid's order. Has an alias of G. Gordon Godfrey as a talk show host on Earth.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "parademons",
+        "name": "Parademons",
+        "description": "Genetically modified servants and troops of Darkseid.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "justifiers",
+        "name": "Justifiers",
+        "description": "Military force of Apokolips.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "wonder-woman",
+        "name": "Wonder Woman",
+        "alterEgoOf": "diana-prince",
+        "description": "Kal-El NO.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "diana-prince",
+        "name": "Diana Prince",
+        "description": "The daughter of Queen Hippolyta, princess of Themyscira.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "amazons",
+        "name": "Amazons",
+        "description": "The female warriors of Themyscira.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "hippolyta",
+        "name": "Hippolyta",
+        "description": "Queen of the Amazons and mother of Wonder Woman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "steve-trevor",
+        "name": "Steve Trevor",
+        "description": "A U.S. Air Force officer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "donna-troy",
+        "name": "Donna Troy",
+        "description": "Formely Wonder Girl. Donna Troy is a founding member of the Teen Titans and has been through numerous iterations of the team.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "flash",
+        "name": "Flash",
+        "description": "His name is Barry Allen, and he's the fastest man alive.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "captain-cold",
+        "name": "Captain Cold",
+        "description": "Leonard Snart, leader of the Rogues and one of the Flash's main villains.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "green-arrow",
+        "name": "Green Arrow",
+        "description": "Oliver Queen.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "green-arrow-31",
+        "name": "Green Arrow (Earth-31)",
+        "description": "The Earth-31 Oliver Queen, a one-armed anti-government revolutionary who aids Batman in his battle against Superman with a kryptonite arrow.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "aquaman",
+        "name": "Aquaman",
+        "description": "Arthur Curry, half Human / half Atlantian. After reconciling his Atlanian heritage, he becomes the King of Atlantis.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "hal-jordan",
+        "name": "Hal Jordan",
+        "description": "Ferris Air test pilot hot head, Hal Jordan. One night he is chosen by the dying alien Abin Sur of the Green Lantern Corps.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lantern-jordan",
+        "name": "Green Lantern (Hal Jordan)",
+        "alterEgoOf": "hal-jordan",
+        "description": "After his encounter with Abin Sur, he becomes part of the Green Lantern Corps. He becomes the new protector of Earth Section 2814.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "john-stewart",
+        "name": "John Stewart",
+        "description": "US Marine and Architect John Stewart, who was being watched by the Guardians his whole life.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lantern-stewart",
+        "name": "Green Lantern (John Stewart)",
+        "alterEgoOf": "john-stewart",
+        "description": "Former Marine John Stewart.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kyle-rayner",
+        "name": "Kyle Rayner",
+        "alterEgoOf": "lantern-kyle",
+        "description": "Struggling artist Kyle Rayner, who after the annihilation of most of the Green Lantern Corps and Guardians, was found by the last Guardian Ganthet and chosen to be the new Green Lantern.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lantern-kyle",
+        "name": "Green Lantern (Kyle Rayner)",
+        "description": "After being chosen by Ganthet, Rayner takes up the mantle of the Green Lantern and becomes a superhero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "guy-gardner",
+        "name": "Guy Gardner",
+        "alterEgoOf": "lantern-guy",
+        "description": ".",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lantern-guy",
+        "name": "Green Lantern (Guy Gardner)",
+        "description": ".",
+        "publisherId": "dc"
+    },
+    {
+        "id": "martian-manhunter",
+        "name": "Martian Manhunter",
+        "description": "A member of the Martian race, possessing various powers including shape-shifting and telepathy.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "shazam",
+        "name": "Shazam",
+        "description": "Billy Batson, a young boy who can transform into the powerful adult hero Shazam.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "black-adam",
+        "name": "Black Adam",
+        "description": "Teth Adam, a former champion of the wizard Shazam who becomes corrupted by his power and seeks to conquer the world.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gypsy",
+        "name": "Gypsy",
+        "description": "Illusion caster Cindy Reynolds, a member of the Justice League and Birds of Prey.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bronze-tiger",
+        "name": "Bronze Tiger",
+        "description": "Ben Turner, an expert martial artist and killer for the League of Assassins. Eventually turned superhero and worked for the likes of the Justice League and Suicide Squad.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "starfire",
+        "name": "Starfire",
+        "description": "Koriand'r, a Tamaranean princess and member of the Teen Titans.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cyborg",
+        "name": "Cyborg",
+        "description": "Victor Stone; a half-human, half-robot superhero. Member of the Teen Titans and Justice League.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "raven",
+        "name": "Raven",
+        "description": "Rachel Roth, a half-demon and member of the Teen Titans. Daughter of Trigon, she struggles to control her demonic powers.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "trigon",
+        "name": "Trigon",
+        "description": "A powerful interdimensional demon and the father of Raven. Seeks to conquer Earth and other dimensions.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "demons",
+        "name": "Demons",
+        "description": "Malevolent entities that inhabit the dimension of Hell.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sons-of-trigon",
+        "name": "Sons of Trigon",
+        "description": "A group of demonic beings that serve under the command of Trigon.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "frankenstein",
+        "name": "Frankenstein",
+        "description": "DC comics version of Frankenstein's Monster. Is an Agent of S.H.A.D.E.",
         "publisherId": "dc"
     },
     {

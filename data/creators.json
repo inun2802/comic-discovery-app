@@ -622,5 +622,11 @@
         "name": "Jim Starlin",
         "nationality": "American",
         "birthYear": 1949
+    },
+    {
+        "id": "patrick-gleason",
+        "name": "Patrick Gleason",
+        "nationality": "American",
+        "birthYear": 1972
     }
 ]

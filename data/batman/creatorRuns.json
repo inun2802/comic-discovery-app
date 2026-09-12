@@ -530,5 +530,19 @@
         "fromIssue": "635",
         "toIssue": "641",
         "role": "penciler"
+    },
+    {
+        "creatorId": "peter-tomasi",
+        "seriesId": "batman-and-robin-vol2",
+        "fromIssue": "1",
+        "toIssue": "40",
+        "role": "writer"
+    },
+    {
+        "creatorId": "patrick-gleason",
+        "seriesId": "batman-and-robin-vol2",
+        "fromIssue": "1",
+        "toIssue": "40",
+        "role": "penciler"
     }
 ]

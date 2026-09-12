@@ -10,6 +10,26 @@
         "order": 1
     },
     {
+        "storyArcId": "batman-dark-knight-returns",
+        "issueId": "dark-knight-returns-1",
+        "order": 1
+    },
+    {
+        "storyArcId": "batman-dark-knight-returns",
+        "issueId": "dark-knight-returns-2",
+        "order": 2
+    },
+    {
+        "storyArcId": "batman-dark-knight-returns",
+        "issueId": "dark-knight-returns-3",
+        "order": 3
+    },
+    {
+        "storyArcId": "batman-dark-knight-returns",
+        "issueId": "dark-knight-returns-4",
+        "order": 4
+    },
+    {
         "storyArcId": "batman-year-one-arc",
         "issueId": "bat1-404",
         "order": 1
@@ -48,21 +68,6 @@
         "storyArcId": "batman-year-three",
         "issueId": "bat1-439",
         "order": 4
-    },
-    {
-        "storyArcId": "jason-becomes-robin",
-        "issueId": "bat1-366",
-        "order": 1
-    },
-    {
-        "storyArcId": "jason-becomes-robin",
-        "issueId": "bat1-367",
-        "order": 2
-    },
-    {
-        "storyArcId": "jason-becomes-robin",
-        "issueId": "bat1-368",
-        "order": 3
     },
     {
         "storyArcId": "batman-letting-go",
@@ -341,213 +346,858 @@
     },
     {
         "storyArcId": "knightsend-arc",
-        "issueId": "bat1-511",
-        "order": 5
-    },
-    {
-        "storyArcId": "knightsend-arc",
         "issueId": "bat1-512",
-        "order": 6
+        "order": 5
     },
     {
         "storyArcId": "knightsend-arc",
         "issueId": "dc-681",
-        "order": 7
+        "order": 6
     },
     {
         "storyArcId": "knightsend-arc",
         "issueId": "bat1-513",
-        "order": 8
+        "order": 7
     },
     {
         "storyArcId": "knightsend-arc",
         "issueId": "bat1-514",
-        "order": 9
+        "order": 8
     },
     {
         "storyArcId": "knightsend-arc",
         "issueId": "bat1-515",
-        "order": 10
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-563",
-        "order": 1
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-83",
-        "order": 2
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-730",
-        "order": 3
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-564",
-        "order": 4
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-84",
-        "order": 5
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-731",
-        "order": 6
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-565",
-        "order": 7
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-85",
-        "order": 8
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-732",
         "order": 9
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-566",
+      "storyArcId": "cataclysm",
+      "issueId": "dc-719",
+      "order": 1
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "sotb-73",
+      "order": 2
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "nightwing2-19",
+      "order": 3
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "bat1-553",
+      "order": 4
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "azrael-40",
+      "order": 5
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "dc-720",
+      "order": 6
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "catwoman2-56",
+      "order": 7
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "robin2-52",
+      "order": 8
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "blackgate-1",
+      "order": 9
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "sotb-74",
+      "order": 10
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "batman-chronicles-12",
+      "order": 11
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "nightwing2-20",
+      "order": 12
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "bat1-554",
+      "order": 13
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "huntress-spoiler-1",
+      "order": 14
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "dc-721",
+      "order": 15
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "catwoman2-57",
+      "order": 16
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "arkham-tales-of-madness-1",
+      "order": 17
+    },
+    {
+      "storyArcId": "cataclysm",
+      "issueId": "robin2-53",
+      "order": 18
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "azrael-47",
+      "order": 1
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "bat1-560",
+      "order": 2
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "azrael-48",
+      "order": 3
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "dc-727",
+      "order": 4
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "sotb-80",
+      "order": 5
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "bat1-561",
+      "order": 6
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "batman-chronicles-15",
+      "order": 7
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "nml-secret-files-1",
+      "order": 8
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "dc-728",
+      "order": 9
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "sotb-81",
+      "order": 10
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "sotb-82",
+      "order": 11
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "dc-729",
+      "order": 12
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "azrael-49",
+      "order": 13
+    },
+    {
+      "storyArcId": "aftershock",
+      "issueId": "bat1-562",
+      "order": 14
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "nml-1",
+      "order": 1
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-50",
+      "order": 2
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-83",
+      "order": 3
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-563",
+      "order": 4
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-730",
+      "order": 5
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-116",
+      "order": 6
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-51",
+      "order": 7
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-84",
+      "order": 8
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-564",
+      "order": 9
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "batman-chronicles-16",
+      "order": 10
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-731",
+      "order": 11
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-117",
+      "order": 12
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-85",
+      "order": 13
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-52",
+      "order": 14
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-565",
+      "order": 15
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-732",
+      "order": 16
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-118",
+      "order": 17
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-86",
+      "order": 18
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-53",
+      "order": 19
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-733",
+      "order": 20
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-119",
+      "order": 21
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-54",
+      "order": 22
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-566",
+      "order": 23
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "catwoman2-72",
+      "order": 24
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "nightwing2-35",
+      "order": 25
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-55",
+      "order": 26
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-87",
+      "order": 27
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-567",
+      "order": 28
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-734",
+      "order": 29
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "catwoman2-73",
+      "order": 30
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "nightwing2-36",
+      "order": 31
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "robin2-67",
+      "order": 32
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "young-justice-nml-1",
+      "order": 33
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-120",
+      "order": 34
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-56",
+      "order": 35
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-88",
+      "order": 36
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-568",
+      "order": 37
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-735",
+      "order": 38
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "catwoman2-74",
+      "order": 39
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "nightwing2-37",
+      "order": 40
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "batman-chronicles-17",
+      "order": 41
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-57",
+      "order": 42
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "robin2-68",
+      "order": 43
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-569",
+      "order": 44
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-89",
+      "order": 45
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-736",
+      "order": 46
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "catwoman2-75",
+      "order": 47
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "nml-gallery-1",
+      "order": 48
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "robin2-69",
+      "order": 49
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-121",
+      "order": 50
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-58",
+      "order": 51
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-570",
+      "order": 52
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-90",
+      "order": 53
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-737",
+      "order": 54
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "catwoman2-76",
+      "order": 55
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "nightwing2-38",
+      "order": 56
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "robin2-70",
+      "order": 57
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-122",
+      "order": 58
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "harley-quinn-1",
+      "order": 59
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-571",
+      "order": 60
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-91",
+      "order": 61
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-738",
+      "order": 62
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "catwoman2-77",
+      "order": 63
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "nightwing2-39",
+      "order": 64
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "batman-chronicles-18",
+      "order": 65
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "robin2-71",
+      "order": 66
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-123",
+      "order": 67
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-572",
+      "order": 68
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-92",
+      "order": 69
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-739",
+      "order": 70
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "robin2-72",
+      "order": 71
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-124",
+      "order": 72
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-59",
+      "order": 73
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-573",
+      "order": 74
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-93",
+      "order": 75
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-740",
+      "order": 76
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "robin2-73",
+      "order": 77
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-125",
+      "order": 78
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "azrael-60",
+      "order": 79
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "bat1-574",
+      "order": 80
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "sotb-94",
+      "order": 81
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "dc-741",
+      "order": 82
+    },
+    {
+      "storyArcId": "no-mans-land",
+      "issueId": "lotdk-126",
+      "order": 83
+    },
+    {
+      "storyArcId": "no-mans-land-conclusion",
+      "issueId": "azrael-61",
+      "order": 1
+    },
+    {
+      "storyArcId": "no-mans-land-conclusion",
+      "issueId": "nml-0",
+      "order": 2
+    },
+    {
+        "storyArcId": "officer-down",
+        "issueId": "bat1-587",
+        "order": 1
+    },
+    {
+        "storyArcId": "officer-down",
+        "issueId": "robin2-86",
+        "order": 2
+    },
+    {
+        "storyArcId": "officer-down",
+        "issueId": "birds-of-prey-27",
+        "order": 3
+    },
+    {
+        "storyArcId": "officer-down",
+        "issueId": "catwoman2-90",
+        "order": 4
+    },
+    {
+        "storyArcId": "officer-down",
+        "issueId": "nightwing2-53",
+        "order": 5
+    },
+    {
+        "storyArcId": "officer-down",
+        "issueId": "dc-754",
+        "order": 6
+    },
+    {
+        "storyArcId": "officer-down",
+        "issueId": "gotham-knights-13",
+        "order": 7
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "tenc-adventure-1",
+        "order": 1
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "dc-766",
+        "order": 2
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "nightwing2-65",
+        "order": 3
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "batgirl-24",
+        "order": 4
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "gotham-knights-25",
+        "order": 5
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "birds-of-prey-39",
+        "order": 6
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "robin2-98",
+        "order": 7
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "bat1-599",
+        "order": 8
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "nightwing2-66",
+        "order": 9
+    },
+    {
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "dc-767",
         "order": 10
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-86",
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "gotham-knights-26",
         "order": 11
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-733",
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "birds-of-prey-40",
         "order": 12
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-87",
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "robin2-99",
         "order": 13
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-567",
+        "storyArcId": "bruce-wayne-murderer",
+        "issueId": "bat1-600",
         "order": 14
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-734",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "birds-of-prey-41",
+        "order": 1
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "dc-768",
+        "order": 2
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "gotham-knights-27",
+        "order": 3
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "bat1-601",
+        "order": 4
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "batgirl-27",
+        "order": 5
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "nightwing2-68",
+        "order": 6
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "dc-769",
+        "order": 7
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "gotham-knights-28",
+        "order": 8
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "bat1-602",
+        "order": 9
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "nightwing2-69",
+        "order": 10
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "dc-770",
+        "order": 11
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "gotham-knights-29",
+        "order": 12
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "birds-of-prey-43",
+        "order": 13
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "bat1-603",
+        "order": 14
+    },
+    {
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "dc-771",
         "order": 15
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-88",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "batgirl-29",
         "order": 16
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-568",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "gotham-knights-30",
         "order": 17
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-735",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "bat1-604",
         "order": 18
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-569",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "dc-772",
         "order": 19
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-89",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "gotham-knights-31",
         "order": 20
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-736",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "bat1-605",
         "order": 21
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-570",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "dc-773",
         "order": 22
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-90",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "gotham-knights-32",
         "order": 23
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-737",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "bat1-606",
         "order": 24
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-571",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "dc-774",
         "order": 25
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-91",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "bat1-607",
         "order": 26
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-738",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "dc-775",
         "order": 27
     },
     {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-572",
+        "storyArcId": "bruce-wayne-fugitive",
+        "issueId": "batgirl-33",
         "order": 28
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-92",
-        "order": 29
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-739",
-        "order": 30
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-573",
-        "order": 31
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-93",
-        "order": 32
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-740",
-        "order": 33
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "bat1-574",
-        "order": 34
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "sotb-94",
-        "order": 35
-    },
-    {
-        "storyArcId": "no-mans-land",
-        "issueId": "dc-741",
-        "order": 36
     },
     {
         "storyArcId": "batman-hush",
@@ -610,54 +1260,154 @@
         "order": 12
     },
     {
-        "storyArcId": "war-games",
-        "issueId": "bat1-631",
+        "storyArcId": "war-games-stephanie-brown",
+        "issueId": "robin2-128",
         "order": 1
     },
     {
-        "storyArcId": "war-games",
-        "issueId": "bat1-632",
+        "storyArcId": "war-games-stephanie-brown",
+        "issueId": "robin2-129",
         "order": 2
     },
     {
-        "storyArcId": "war-games",
-        "issueId": "bat1-633",
+        "storyArcId": "war-games-stephanie-brown",
+        "issueId": "robin2-130",
         "order": 3
     },
     {
-        "storyArcId": "under-the-red-hood",
+        "storyArcId": "war-games-stephanie-brown",
+        "issueId": "catwoman3-35",
+        "order": 4
+    },
+    {
+        "storyArcId": "war-games-stephanie-brown",
+        "issueId": "robin2-131",
+        "order": 5
+    },
+    {
+        "storyArcId": "war-games-stephanie-brown",
+        "issueId": "catwoman3-36",
+        "order": 6
+    },
+    {
+        "storyArcId": "war-games-stephanie-brown",
+        "issueId": "bat1-633",
+        "order": 7
+    },
+    {
+        "storyArcId": "war-games-stephanie-brown",
+        "issueId": "bat1-634",
+        "order": 8
+    },
+    {
+        "storyArcId": "under-the-hood",
         "issueId": "bat1-635",
         "order": 1
     },
     {
-        "storyArcId": "under-the-red-hood",
+        "storyArcId": "under-the-hood",
         "issueId": "bat1-636",
         "order": 2
     },
     {
-        "storyArcId": "under-the-red-hood",
+        "storyArcId": "under-the-hood",
         "issueId": "bat1-637",
         "order": 3
     },
     {
-        "storyArcId": "under-the-red-hood",
+        "storyArcId": "under-the-hood",
         "issueId": "bat1-638",
         "order": 4
     },
     {
-        "storyArcId": "under-the-red-hood",
+        "storyArcId": "under-the-hood",
         "issueId": "bat1-639",
         "order": 5
     },
     {
-        "storyArcId": "under-the-red-hood",
+        "storyArcId": "under-the-hood",
         "issueId": "bat1-640",
         "order": 6
     },
     {
-        "storyArcId": "under-the-red-hood",
+        "storyArcId": "under-the-hood",
         "issueId": "bat1-641",
         "order": 7
+    },
+    {
+        "storyArcId": "under-the-hood",
+        "issueId": "bat1-645",
+        "order": 8
+    },
+    {
+        "storyArcId": "under-the-hood",
+        "issueId": "bat1-646",
+        "order": 9
+    },
+    {
+        "storyArcId": "under-the-hood",
+        "issueId": "bat1-647",
+        "order": 10
+    },
+    {
+        "storyArcId": "under-the-hood",
+        "issueId": "bat1-648",
+        "order": 11
+    },
+    {
+        "storyArcId": "under-the-hood",
+        "issueId": "bat1-649",
+        "order": 12
+    },
+    {
+        "storyArcId": "under-the-hood",
+        "issueId": "bat1-650",
+        "order": 13
+    },
+    {
+        "storyArcId": "under-the-hood",
+        "issueId": "bat1-annual-25",
+        "order": 14
+    },
+    {
+        "storyArcId": "face-the-face",
+        "issueId": "dc-817",
+        "order": 1
+    },
+    {
+        "storyArcId": "face-the-face",
+        "issueId": "bat1-651",
+        "order": 2
+    },
+    {
+        "storyArcId": "face-the-face",
+        "issueId": "dc-818",
+        "order": 3
+    },
+    {
+        "storyArcId": "face-the-face",
+        "issueId": "bat1-652",
+        "order": 4
+    },
+    {
+        "storyArcId": "face-the-face",
+        "issueId": "dc-819",
+        "order": 5
+    },
+    {
+        "storyArcId": "face-the-face",
+        "issueId": "bat1-653",
+        "order": 6
+    },
+    {
+        "storyArcId": "face-the-face",
+        "issueId": "dc-820",
+        "order": 7
+    },
+    {
+        "storyArcId": "face-the-face",
+        "issueId": "bat1-654",
+        "order": 8
     },
     {
         "storyArcId": "batman-morrison-son",
@@ -678,6 +1428,61 @@
         "storyArcId": "batman-morrison-son",
         "issueId": "bat1-658",
         "order": 4
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "bat1-annual-26",
+        "order": 1
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "robin2-annual-7",
+        "order": 2
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "bat1-670",
+        "order": 3
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "robin2-168",
+        "order": 4
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "nightwing2-138",
+        "order": 5
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "dc-838",
+        "order": 6
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "bat1-671",
+        "order": 7
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "robin2-169",
+        "order": 8
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "nightwing2-139",
+        "order": 9
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "dc-839",
+        "order": 10
+    },
+    {
+        "storyArcId": "resurrection-ras-al-ghul",
+        "issueId": "dc-840",
+        "order": 11
     },
     {
         "storyArcId": "batman-rip",
@@ -773,6 +1578,66 @@
         "storyArcId": "batman-robin-must-die",
         "issueId": "bandr-16",
         "order": 4
+    },
+    {
+        "storyArcId": "batwoman-elegy",
+        "issueId": "dc-854",
+        "order": 1
+    },
+    {
+        "storyArcId": "batwoman-elegy",
+        "issueId": "dc-855",
+        "order": 2
+    },
+    {
+        "storyArcId": "batwoman-elegy",
+        "issueId": "dc-856",
+        "order": 3
+    },
+    {
+        "storyArcId": "batwoman-elegy",
+        "issueId": "dc-857",
+        "order": 4
+    },
+    {
+        "storyArcId": "batwoman-elegy",
+        "issueId": "dc-858",
+        "order": 5
+    },
+    {
+        "storyArcId": "batwoman-elegy",
+        "issueId": "dc-859",
+        "order": 6
+    },
+    {
+        "storyArcId": "batwoman-elegy",
+        "issueId": "dc-860",
+        "order": 7
+    },
+    {
+        "storyArcId": "heart-of-hush",
+        "issueId": "dc-846",
+        "order": 1
+    },
+    {
+        "storyArcId": "heart-of-hush",
+        "issueId": "dc-847",
+        "order": 2
+    },
+    {
+        "storyArcId": "heart-of-hush",
+        "issueId": "dc-848",
+        "order": 3
+    },
+    {
+        "storyArcId": "heart-of-hush",
+        "issueId": "dc-849",
+        "order": 4
+    },
+    {
+        "storyArcId": "heart-of-hush",
+        "issueId": "dc-850",
+        "order": 5
     },
     {
         "storyArcId": "return-bruce-wayne-arc",
@@ -911,13 +1776,23 @@
     },
     {
         "storyArcId": "batman-black-mirror",
-        "issueId": "dc-880",
+        "issueId": "dc-878",
         "order": 8
     },
     {
         "storyArcId": "batman-black-mirror",
-        "issueId": "dc-881",
+        "issueId": "dc-879",
         "order": 9
+    },
+    {
+        "storyArcId": "batman-black-mirror",
+        "issueId": "dc-880",
+        "order": 10
+    },
+    {
+        "storyArcId": "batman-black-mirror",
+        "issueId": "dc-881",
+        "order": 11
     },
     {
         "storyArcId": "det-faces-death",
@@ -1163,6 +2038,221 @@
         "storyArcId": "zero-year",
         "issueId": "bat2-33",
         "order": 13
+    },
+    {
+        "storyArcId": "bnr2-born-to-kill",
+        "issueId": "bnr2-1",
+        "order": 1
+    },
+    {
+        "storyArcId": "bnr2-born-to-kill",
+        "issueId": "bnr2-2",
+        "order": 2
+    },
+    {
+        "storyArcId": "bnr2-born-to-kill",
+        "issueId": "bnr2-3",
+        "order": 3
+    },
+    {
+        "storyArcId": "bnr2-born-to-kill",
+        "issueId": "bnr2-4",
+        "order": 4
+    },
+    {
+        "storyArcId": "bnr2-born-to-kill",
+        "issueId": "bnr2-5",
+        "order": 5
+    },
+    {
+        "storyArcId": "bnr2-born-to-kill",
+        "issueId": "bnr2-6",
+        "order": 6
+    },
+    {
+        "storyArcId": "bnr2-born-to-kill",
+        "issueId": "bnr2-7",
+        "order": 7
+    },
+    {
+        "storyArcId": "bnr2-requiem",
+        "issueId": "bnr2-18",
+        "order": 1
+    },
+    {
+        "storyArcId": "bnr2-requiem",
+        "issueId": "bnr2-19",
+        "order": 2
+    },
+    {
+        "storyArcId": "bnr2-requiem",
+        "issueId": "bnr2-20",
+        "order": 3
+    },
+    {
+        "storyArcId": "bnr2-requiem",
+        "issueId": "bnr2-21",
+        "order": 4
+    },
+    {
+        "storyArcId": "bnr2-requiem",
+        "issueId": "bnr2-22",
+        "order": 5
+    },
+    {
+        "storyArcId": "bnr2-big-burn",
+        "issueId": "bnr2-24",
+        "order": 1
+    },
+    {
+        "storyArcId": "bnr2-big-burn",
+        "issueId": "bnr2-25",
+        "order": 2
+    },
+    {
+        "storyArcId": "bnr2-big-burn",
+        "issueId": "bnr2-26",
+        "order": 3
+    },
+    {
+        "storyArcId": "bnr2-big-burn",
+        "issueId": "bnr2-27",
+        "order": 4
+    },
+    {
+        "storyArcId": "bnr2-big-burn",
+        "issueId": "bnr2-28",
+        "order": 5
+    },
+    {
+        "storyArcId": "bnr2-hunt-for-robin",
+        "issueId": "bnr2-29",
+        "order": 1
+    },
+    {
+        "storyArcId": "bnr2-hunt-for-robin",
+        "issueId": "bnr2-30",
+        "order": 2
+    },
+    {
+        "storyArcId": "bnr2-hunt-for-robin",
+        "issueId": "bnr2-31",
+        "order": 3
+    },
+    {
+        "storyArcId": "bnr2-hunt-for-robin",
+        "issueId": "bnr2-32",
+        "order": 4
+    },
+    {
+        "storyArcId": "bnr2-hunt-for-robin",
+        "issueId": "bnr2-33",
+        "order": 5
+    },
+    {
+        "storyArcId": "bnr2-hunt-for-robin",
+        "issueId": "bnr2-34",
+        "order": 6
+    },
+    {
+        "storyArcId": "bnr2-robin-rises",
+        "issueId": "bnr2-35",
+        "order": 1
+    },
+    {
+        "storyArcId": "bnr2-robin-rises",
+        "issueId": "bnr2-36",
+        "order": 2
+    },
+    {
+        "storyArcId": "bnr2-robin-rises",
+        "issueId": "bnr2-37",
+        "order": 3
+    },
+    {
+        "storyArcId": "bnr2-robin-rises",
+        "issueId": "bnr2-38",
+        "order": 4
+    },
+    {
+        "storyArcId": "bnr2-robin-rises",
+        "issueId": "bnr2-39",
+        "order": 5
+    },
+    {
+        "storyArcId": "bnr2-robin-rises",
+        "issueId": "bnr2-40",
+        "order": 6
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-1",
+        "order": 1
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-2",
+        "order": 2
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-3",
+        "order": 3
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-7",
+        "order": 4
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-14",
+        "order": 5
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-20",
+        "order": 6
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-24",
+        "order": 7
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-28",
+        "order": 8
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-34",
+        "order": 9
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-42",
+        "order": 10
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-46",
+        "order": 11
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-50",
+        "order": 12
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-51",
+        "order": 13
+    },
+    {
+        "storyArcId": "batman-eternal-arc",
+        "issueId": "bet-52",
+        "order": 14
     },
     {
         "storyArcId": "batman-endgame",

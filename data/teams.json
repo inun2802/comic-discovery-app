@@ -4,5 +4,29 @@
         "name": "Fantastic Four",
         "description": "Marvel's First Family of superheroes",
         "publisherId": "marvel"
+    },
+    {
+        "id": "x-men",
+        "name": "X-Men",
+        "description": "A team of mutant superheroes",
+        "publisherId": "marvel"
+    },
+    {
+        "id": "Avengers",
+        "name": "Avengers",
+        "description": "A team of powerful superheroes",
+        "publisherId": "marvel"
+    },
+    {
+        "id": "justice-league",
+        "name": "Justice League",
+        "description": "The world's greatest heroes",
+        "publisherId": "dc"
+    },
+    {
+        "id": "teen-titans",
+        "name": "Teen Titans",
+        "description": "A team made up of young superheroe sidekicks that eventually grow to become something more than their mentors.",
+        "publisherId": "dc"
     }
 ]

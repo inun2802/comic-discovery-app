@@ -279,6 +279,16 @@
         "universe": "Prime Earth",
         "description": "Anthology series featuring self-contained Batman stories set across different periods of his career."
     },
+     {
+        "id": "bat-sword-azrael",
+        "title": "Batman: Sword of Azrael",
+        "publisherId": "dc",
+        "startYear": 1992,
+        "endYear": 1992,
+        "issueCount": 4,
+        "universe": "Prime Earth",
+        "description": "A mini series introducing the character of Azrael and his quest to end Batman."
+    },
     {
         "id": "batman-shadow",
         "title": "Batman: Shadow of the Bat",
@@ -288,6 +298,16 @@
         "issueCount": 94,
         "universe": "Prime Earth",
         "description": "An ongoing Batman series that played a key role in the Knightfall and No Man's Land crossovers."
+    },
+    {
+        "id": "batman-vengeance-of-bane",
+        "title": "Batman: Vengeance of Bane",
+        "publisherId": "dc",
+        "startYear": 1992,
+        "endYear": 1995,
+        "issueCount": 2,
+        "universe": "Prime Earth",
+        "description": "A mini series introducing the character of Bane and his quest to end Batman."
     },
     {
         "id": "batman-eternal",
@@ -317,7 +337,7 @@
         "endYear": 1986,
         "issueCount": 4,
         "universe": "Earth 31",
-        "description": "Frank Miller and David Mazzucchelli's definitive Batman origin story, originally published in Batman #404-407."
+        "description": "Frank Miller's icon story of an older Batman that comes out of retirement to bring order back to Gotham. This was the seminal comic that completely redefined and changed the character of Batman into the Dark Knight that we know today. Originally published as a four part limited series in 1986."
     },
     {
         "id": "batman-and-robin",
@@ -328,6 +348,16 @@
         "issueCount": 26,
         "universe": "Prime Earth",
         "description": "Grant Morrison and Frank Quitely's series following Dick Grayson as Batman and Damian Wayne as Robin. Features Professor Pyg, the Red Hood, and the return of Doctor Hurt."
+    },
+    {
+        "id": "batman-and-robin-vol2",
+        "title": "Batman and Robin (2013)",
+        "publisherId": "dc",
+        "startYear": 2013,
+        "endYear": 2015,
+        "issueCount": 52,
+        "universe": "New 52",
+        "description": "Peter J. Tomasi and Patrick Gleason's story centered around Bruce and his son Damian. Takes place in the New 52."
     },
     {
         "id": "batman-inc-vol1",
@@ -346,7 +376,7 @@
         "startYear": 2012,
         "endYear": 2013,
         "issueCount": 13,
-        "universe": "Prime Earth",
+        "universe": "New 52",
         "description": "Morrison's New 52 conclusion to his Batman saga — Talia al Ghul's Leviathan wages all-out war on Batman Incorporated, culminating in Damian Wayne's death."
     },
     {
@@ -356,7 +386,297 @@
         "startYear": 1988,
         "endYear": 1988,
         "issueCount": 1,
-        "universe": "New Earth",
+        "universe": "Prime Earth",
         "description": "Alan Moore and Brian Bolland's prestige one-shot. The Joker shoots and paralyzes Barbara Gordon, then tortures Commissioner Gordon to prove anyone can be driven insane by one bad day. The pivotal issue for Barbara's transition from Batgirl to Oracle."
+    },
+    {
+        "id": "showcase-93",
+        "title": "Showcase '93",
+        "publisherId": "dc",
+        "startYear": 1993,
+        "endYear": 1993,
+        "issueCount": 12,
+        "universe": "Prime Earth",
+        "description": "A 12-issue monthly anthology series generally starring a Batman family member in the lead story with two backup features. Carried numbered Knightfall chapters (issues #7-8) as part of the main crossover narrative."
+    },
+    {
+        "id": "showcase-94",
+        "title": "Showcase '94",
+        "publisherId": "dc",
+        "startYear": 1994,
+        "endYear": 1994,
+        "issueCount": 12,
+        "universe": "Prime Earth",
+        "description": "The 1994 successor to Showcase '93, continuing the 12-issue monthly anthology format. Carried Knightquest and KnightsEnd tie-in chapters (issues #7 and #10) as part of the main crossover narrative."
+    },
+    {
+        "id": "robin-vol2",
+        "title": "Robin",
+        "publisherId": "dc",
+        "startYear": 1993,
+        "endYear": 2009,
+        "issueCount": 185,
+        "universe": "Prime Earth",
+        "description": "Tim Drake's ongoing solo series as the third Robin, launched after three prior miniseries. The first ongoing series to spotlight the character, running from November 1993 to early 2009."
+    },
+    {
+        "id": "catwoman-vol2",
+        "title": "Catwoman",
+        "publisherId": "dc",
+        "startYear": 1993,
+        "endYear": 2001,
+        "issueCount": 94,
+        "universe": "Prime Earth",
+        "description": "Selina Kyle's ongoing solo series, running from August 1993 to July 2001 across 94 issues, with early runs by Jo Duffy and Doug Moench."
+    },
+    {
+        "id": "justice-league-task-force",
+        "title": "Justice League Task Force",
+        "publisherId": "dc",
+        "startYear": 1993,
+        "endYear": 1996,
+        "issueCount": 37,
+        "universe": "Prime Earth",
+        "description": "A Justice League spinoff team book led by Martian Manhunter, running June 1993 to August 1996. Issues #5-6 tie directly into Batman: Knightquest: The Search."
+    },
+    {
+        "id": "nightwing-alfreds-return",
+        "title": "Nightwing: Alfred's Return",
+        "publisherId": "dc",
+        "startYear": 1995,
+        "endYear": 1995,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A one-shot published July 1995 serving as an epilogue to Knightquest: The Search and a lead-in to Batman: Prodigal."
+    },
+    {
+        "id": "nightwing-vol2",
+        "title": "Nightwing",
+        "publisherId": "dc",
+        "startYear": 1996,
+        "endYear": 2009,
+        "issueCount": 153,
+        "universe": "Prime Earth",
+        "description": "Dick Grayson's first ongoing solo series, running October 1996 to April 2009. Written initially by Chuck Dixon, it follows Nightwing setting up in Blüdhaven and building his own rogues gallery, later tying into No Man's Land, Bruce Wayne: Murderer?/Fugitive, and War Games."
+    },
+    {
+        "id": "batgirl-vol1",
+        "title": "Batgirl",
+        "publisherId": "dc",
+        "startYear": 2000,
+        "endYear": 2006,
+        "issueCount": 73,
+        "universe": "Prime Earth",
+        "description": "The first ongoing series to star any Batgirl, launched in the wake of No Man's Land. Follows Cassandra Cain's development from a mute, deadly assassin into a full Bat-family member under Barbara Gordon's mentorship, running April 2000 to April 2006."
+    },
+    {
+        "id": "birds-of-prey",
+        "title": "Birds of Prey",
+        "publisherId": "dc",
+        "startYear": 1999,
+        "endYear": 2009,
+        "issueCount": 127,
+        "universe": "Prime Earth",
+        "description": "The first ongoing series for the all-female hero team led by Barbara Gordon as Oracle, running January 1999 to April 2009. Created by Chuck Dixon, it ties into Officer Down, Bruce Wayne: Murderer?/Fugitive, and War Games."
+    },
+    {
+        "id": "catwoman-vol3",
+        "title": "Catwoman",
+        "publisherId": "dc",
+        "startYear": 2002,
+        "endYear": 2008,
+        "issueCount": 82,
+        "universe": "Prime Earth",
+        "description": "The second Catwoman ongoing, launched by Ed Brubaker and Darwyn Cooke with a full costume redesign, running 2002 to 2008. Ties into Hush and War Games; Will Pfeifer took over as writer from issue #44."
+    },
+    {
+        "id": "batman-gotham-knights",
+        "title": "Batman: Gotham Knights",
+        "publisherId": "dc",
+        "startYear": 2000,
+        "endYear": 2006,
+        "issueCount": 74,
+        "universe": "Prime Earth",
+        "description": "Launched in the wake of No Man's Land as Devin Grayson became the first woman to create and write an ongoing Batman title, running March 2000 to April 2006. Ties into Bruce Wayne: Murderer?/Fugitive and War Games."
+    },
+    {
+        "id": "azrael-agent-of-the-bat",
+        "title": "Azrael: Agent of the Bat",
+        "publisherId": "dc",
+        "startYear": 1995,
+        "endYear": 2003,
+        "issueCount": 100,
+        "universe": "Prime Earth",
+        "description": "Jean-Paul Valley's ongoing series following KnightsEnd, running February 1995 to May 2003. Retitled from 'Azrael' to 'Azrael: Agent of the Bat' with issue #47 (December 1998) to tie into the Batman family line, then played a major role in No Man's Land."
+    },
+    {
+        "id": "batman-chronicles",
+        "title": "The Batman Chronicles",
+        "publisherId": "dc",
+        "startYear": 1995,
+        "endYear": 2001,
+        "issueCount": 23,
+        "universe": "Prime Earth",
+        "description": "A quarterly Batman anthology running July 1995 to 2001, each issue containing multiple short stories. Its extra-length quarterly schedule let DC publish a Batman comic every week of the year, and several issues tied into Cataclysm and No Man's Land."
+    },
+    {
+        "id": "solo",
+        "title": "Solo",
+        "publisherId": "dc",
+        "startYear": 2004,
+        "endYear": 2006,
+        "issueCount": 12,
+        "universe": "Prime Earth",
+        "description": "A bimonthly anthology series running October 2004 to 2006, spotlighting the work of a different comic book artist each issue with no ongoing continuity. Issue #10, by Damion Scott, features a standalone Stephanie Brown/Spoiler story set during War Games."
+    },
+    {
+        "id": "batman-no-mans-land",
+        "title": "Batman: No Man's Land",
+        "publisherId": "dc",
+        "startYear": 1999,
+        "endYear": 1999,
+        "issueCount": 2,
+        "universe": "Prime Earth",
+        "description": "The self-titled core issues of the No Man's Land crossover: #1 (January 6, 1999) kicking off the event, and #0 (October 13, 1999) serving as a retrospective/scene-setter released partway through the event's run."
+    },
+    {
+        "id": "batman-blackgate-isle-of-men",
+        "title": "Batman: Blackgate - Isle of Men",
+        "publisherId": "dc",
+        "startYear": 1998,
+        "endYear": 1998,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A one-shot released as part of the Road to No Man's Land, focusing on the mass breakout at Blackgate Penitentiary and the criminals it releases into a collapsing Gotham."
+    },
+    {
+        "id": "batman-huntress-spoiler",
+        "title": "Batman: Huntress/Spoiler - Blunt Trauma",
+        "publisherId": "dc",
+        "startYear": 1998,
+        "endYear": 1998,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A one-shot released during the Road to No Man's Land, pairing Huntress and Stephanie Brown's Spoiler in the earthquake-ravaged city."
+    },
+    {
+        "id": "batman-arkham-asylum-tales-of-madness",
+        "title": "Batman: Arkham Asylum - Tales of Madness",
+        "publisherId": "dc",
+        "startYear": 1998,
+        "endYear": 1998,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A one-shot anthology of Arkham Asylum inmate stories, released during the Road to No Man's Land as Gotham's criminals scatter following the earthquake and Blackgate breakout."
+    },
+    {
+        "id": "batman-no-mans-land-gallery",
+        "title": "Batman: No Man's Land Gallery",
+        "publisherId": "dc",
+        "startYear": 1999,
+        "endYear": 1999,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A pinup gallery one-shot released during No Man's Land, featuring artwork from the event's various creative teams."
+    },
+    {
+        "id": "batman-no-mans-land-secret-files",
+        "title": "Batman: No Man's Land Secret Files and Origins",
+        "publisherId": "dc",
+        "startYear": 1999,
+        "endYear": 1999,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A Secret Files and Origins one-shot released alongside the Road to No Man's Land material, providing background and scene-setting for the event despite its own cover date landing later in 1999."
+    },
+    {
+        "id": "young-justice-special",
+        "title": "Young Justice in No Man's Land",
+        "publisherId": "dc",
+        "startYear": 1999,
+        "endYear": 1999,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A one-shot special tying the Young Justice team into the No Man's Land crossover, released in 1999."
+    },
+    {
+        "id": "batman-harley-quinn",
+        "title": "Batman: Harley Quinn",
+        "publisherId": "dc",
+        "startYear": 1999,
+        "endYear": 1999,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A one-shot released during No Man's Land marking Harley Quinn's introduction to DC's main comics continuity, following her debut in Batman: The Animated Series."
+    },
+    {
+        "id": "batman-10-cent-adventure",
+        "title": "Batman: The 10-Cent Adventure",
+        "publisherId": "dc",
+        "startYear": 2002,
+        "endYear": 2002,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A promotional ten-cent one-shot serving as a prologue to Bruce Wayne: Murderer?, released January 2002."
+    },
+    {
+        "id": "batman-12-cent-adventure",
+        "title": "Batman: The 12-Cent Adventure",
+        "publisherId": "dc",
+        "startYear": 2004,
+        "endYear": 2004,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A promotional twelve-cent one-shot serving as the prelude to War Games, released August 2004."
+    },
+    {
+        "id": "batman-allies-secret-files",
+        "title": "Batman Allies: Secret Files and Origins 2005",
+        "publisherId": "dc",
+        "startYear": 2005,
+        "endYear": 2005,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A Secret Files one-shot released as the direct epilogue to War Games, following Batman working without his shattered Bat-family and Cassandra Cain/Tim Drake coping with Stephanie Brown's death."
+    },
+    {
+        "id": "batman-villains-secret-files",
+        "title": "Batman Villains: Secret Files and Origins 2005",
+        "publisherId": "dc",
+        "startYear": 2005,
+        "endYear": 2005,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A Secret Files one-shot released alongside Batman Allies Secret Files 2005, featuring villain profiles and a story centered on Black Mask in the aftermath of War Games."
+    },
+    {
+        "id": "gotham-gazette",
+        "title": "Gotham Gazette: Batman Dead?",
+        "publisherId": "dc",
+        "startYear": 2009,
+        "endYear": 2009,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "An in-universe newspaper-format one-shot released following Batman R.I.P., framing Bruce Wayne's apparent death as breaking news ahead of Battle for the Cowl."
+    },
+    {
+        "id": "gotham-gazette-batman2",
+        "title": "Gotham Gazette: Batman Alive?",
+        "publisherId": "dc",
+        "startYear": 2009,
+        "endYear": 2009,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "The follow-up in-universe newspaper one-shot released after Battle for the Cowl, addressing rumors of Bruce Wayne's survival as Dick Grayson takes up the Batman mantle."
+    },
+    {
+        "id": "dc-universe",
+        "title": "DC Universe",
+        "publisherId": "dc",
+        "startYear": 2008,
+        "endYear": 2008,
+        "issueCount": 1,
+        "universe": "Prime Earth",
+        "description": "A one-shot prelude issue (DC Universe #0) released ahead of Batman R.I.P., offering a preview and framing device for DC's summer 2008 event line."
     }
 ]

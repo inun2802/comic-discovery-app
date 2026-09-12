@@ -103,11 +103,13 @@ async function main() {
 
   for (const character of characters) {
     await prisma.character.upsert({
-      where: { publisherId_name: { publisherId: character.publisherId, name: character.name } },
-      update: { 
-        description: character.description ?? null, 
+      where: { id: character.id },
+      update: {
+        name: character.name,
+        description: character.description ?? null,
         alterEgoOf: character.alterEgoOf ?? null,
-        updatedAt: now 
+        publisherId: character.publisherId,
+        updatedAt: now
       },
       create: {
         id: character.id,
@@ -121,39 +123,69 @@ async function main() {
   }
 
   for (const item of series) {
-    await prisma.series.upsert({
-      where: { publisherId_title: { publisherId: item.publisherId, title: item.title } },
-      update: { updatedAt: now },
-      create: { id: item.id, title: item.title, publisherId: item.publisherId, updatedAt: now },
-    });
+    try {
+      await prisma.series.upsert({
+        where: { id: item.id },
+        update: {
+          title: item.title,
+          publisherId: item.publisherId,
+          startYear: item.startYear ?? null,
+          endYear: item.endYear ?? null,
+          issueCount: item.issueCount ?? null,
+          universe: item.universe ?? null,
+          description: item.description ?? null,
+          updatedAt: now,
+        },
+        create: {
+          id: item.id,
+          title: item.title,
+          publisherId: item.publisherId,
+          startYear: item.startYear ?? null,
+          endYear: item.endYear ?? null,
+          issueCount: item.issueCount ?? null,
+          universe: item.universe ?? null,
+          description: item.description ?? null,
+          updatedAt: now,
+        },
+      });
+    } catch (err) {
+      console.error(`Failed on series id="${item.id}" title="${item.title}":`, err.message);
+      throw err;
+    }
   }
 
   for (const issue of issues) {
-    await prisma.issue.upsert({
-      where: { id: issue.id },
-      update: {
-        issueNumber: issue.issueNumber ?? null,
-        title: issue.title ?? null,
-        releaseDate: issue.releaseDate ? new Date(issue.releaseDate) : null,
-        universe: issue.universe ?? "main",
-        isFirstAppearance: issue.isFirstAppearance ?? false,
-        isMajorCrossover: issue.isMajorCrossover ?? false,
-        isKeyIssue: issue.isKeyIssue ?? false,
-        updatedAt: now,
-      },
-      create: {
-        id: issue.id,
-        seriesId: issue.seriesId,
-        issueNumber: issue.issueNumber ?? null,
-        title: issue.title ?? null,
-        releaseDate: issue.releaseDate ? new Date(issue.releaseDate) : null,
-        universe: issue.universe ?? "main",
-        isFirstAppearance: issue.isFirstAppearance ?? false,
-        isMajorCrossover: issue.isMajorCrossover ?? false,
-        isKeyIssue: issue.isKeyIssue ?? false,
-        updatedAt: now,
-      },
-    });
+    try {
+      await prisma.issue.upsert({
+        where: { id: issue.id },
+        update: {
+          seriesId: issue.seriesId,
+          issueNumber: issue.issueNumber ?? null,
+          title: issue.title ?? null,
+          releaseDate: issue.releaseDate ? new Date(issue.releaseDate) : null,
+          universe: issue.universe ?? "main",
+          isFirstAppearance: issue.isFirstAppearance ?? false,
+          isMajorCrossover: issue.isMajorCrossover ?? false,
+          isKeyIssue: issue.isKeyIssue ?? false,
+          updatedAt: now,
+        },
+        create: {
+          id: issue.id,
+          seriesId: issue.seriesId,
+          issueNumber: issue.issueNumber ?? null,
+          title: issue.title ?? null,
+          releaseDate: issue.releaseDate ? new Date(issue.releaseDate) : null,
+          universe: issue.universe ?? "main",
+          isFirstAppearance: issue.isFirstAppearance ?? false,
+          isMajorCrossover: issue.isMajorCrossover ?? false,
+          isKeyIssue: issue.isKeyIssue ?? false,
+          updatedAt: now,
+        },
+      });
+    } catch (err) {
+      console.error(`Failed on issue id="${issue.id}" seriesId="${issue.seriesId}":`, err.message);
+      throw err;
+    }
   }
 
   for (const point of jumpingOffPoints) {

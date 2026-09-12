@@ -1,3 +1,11 @@
 [
-    { "issueId": "asm-1", "teamId": "fantastic-four", "role": "guest" }
+    { "issueId": "asm-1", "teamId": "fantastic-four", "role": "guest" },
+
+    { "issueId": "bat1-416", "teamId": "teen-titans", "role": "guest" },
+    { "issueId": "bat1-440", "teamId": "teen-titans", "role": "guest" },
+
+    { "issueId": "bat2-35", "teamId": "justice-league", "role": "villain" },
+    { "issueId": "bnr2-33", "teamId": "justice-league", "role": "supporting" },
+    { "issueId": "bnr2-34", "teamId": "justice-league", "role": "supporting" },
+    { "issueId": "bnr2-40", "teamId": "justice-league", "role": "supporting" }
 ]
