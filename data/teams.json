@@ -28,5 +28,23 @@
         "name": "Teen Titans",
         "description": "A team made up of young superheroe sidekicks that eventually grow to become something more than their mentors.",
         "publisherId": "dc"
+    },
+    {
+        "id": "young-justice",
+        "name": "Young Justice",
+        "description": "A team made up of young superheroes sidekicks that eventually grow to become something more than their mentors.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bat-family",
+        "name": "Bat-Family",
+        "description": "A team of superheroes and sidekicks associated with Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "birds-prey",
+        "name": "Birds of Prey",
+        "description": "A group of female superheroes led by Oracle, who operate as a spec ops team out of Gotham.",
+        "publisherId": "dc"
     }
 ]

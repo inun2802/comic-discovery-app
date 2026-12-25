@@ -2,6 +2,7 @@ import fs from "fs/promises";
 import path from "path";
 import { fileURLToPath } from "url";
 import { prisma } from "../src/prisma.js";
+import { planArcs, importArcs } from "./importArcs.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -33,7 +34,9 @@ async function readJsonFromDirs(filename) {
   try {
     const root = await readJson(filename);
     results = results.concat(root);
-  } catch {}
+  } catch (err) {
+    if (err.code !== "ENOENT") throw new Error(`${filename}: ${err.message}`);
+  }
 
   // then read from each character/series subdirectory
   for (const dir of dirs) {
@@ -42,10 +45,20 @@ async function readJsonFromDirs(filename) {
       const raw = await fs.readFile(filePath, "utf-8");
       const data = JSON.parse(raw);
       results = results.concat(data);
-    } catch {}
+    } catch (err) {
+      // A missing file is fine. A broken one should stop the import.
+      if (err.code !== "ENOENT") throw new Error(`${dir}/${filename}: ${err.message}`);
+    }
   }
 
   return results;
+}
+
+// Root files win: a subfolder can add new ids but never override existing ones.
+function uniqueById(rows) {
+  const byId = new Map();
+  for (const row of rows) if (!byId.has(row.id)) byId.set(row.id, row);
+  return [...byId.values()];
 }
 
 async function expandCreatorRuns(runs) {
@@ -80,8 +93,8 @@ async function main() {
   const now = new Date();
 
   const publishers      = await readJson("publishers.json");
-  const characters      = await readJson("characters.json");
-  const series          = await readJson("series.json");
+  const characters      = uniqueById(await readJsonFromDirs("characters.json"));
+  const series          = uniqueById(await readJsonFromDirs("series.json"));
   const issues           = await readJsonFromDirs("issues.json");
   const creators        = await readJsonFromDirs("creators.json");
   const creatorRuns = await readJsonFromDirs("creatorRuns.json");
@@ -92,6 +105,22 @@ async function main() {
   const issueTeams       = await readJsonFromDirs("issueTeams.json");
   const storyArcs        = await readJsonFromDirs("storyArcs.json");
   const storyArcIssues   = await readJsonFromDirs("storyArcIssues.json");
+  const arcs             = await readJsonFromDirs("arcs.json");
+  const firstAppearances = await readJsonFromDirs("firstAppearances.json");
+
+  // Check the arc files before touching the database.
+  const plan = planArcs({ arcs, firstAppearances, characters, series, issues, teams, storyArcs });
+  console.log(`Arcs: ${plan.arcs.length}, new issues: ${plan.newIssues.length}, first appearances: ${plan.firstAppearances.length}`);
+  if (plan.missingFirst.length) {
+    console.log(`No first appearance yet (${plan.missingFirst.length}): ${plan.missingFirst.join(", ")}`);
+  }
+  if (plan.errors.length) {
+    throw new Error(`Fix these first:\n- ${plan.errors.join("\n- ")}`);
+  }
+  if (process.argv.includes("--check")) {
+    console.log("Check passed. Nothing was imported.");
+    return;
+  }
 
   for (const publisher of publishers) {
     await prisma.publisher.upsert({
@@ -161,7 +190,6 @@ async function main() {
         update: {
           seriesId: issue.seriesId,
           issueNumber: issue.issueNumber ?? null,
-          title: issue.title ?? null,
           releaseDate: issue.releaseDate ? new Date(issue.releaseDate) : null,
           universe: issue.universe ?? "main",
           isFirstAppearance: issue.isFirstAppearance ?? false,
@@ -173,7 +201,6 @@ async function main() {
           id: issue.id,
           seriesId: issue.seriesId,
           issueNumber: issue.issueNumber ?? null,
-          title: issue.title ?? null,
           releaseDate: issue.releaseDate ? new Date(issue.releaseDate) : null,
           universe: issue.universe ?? "main",
           isFirstAppearance: issue.isFirstAppearance ?? false,
@@ -284,6 +311,9 @@ async function main() {
       throw e;
     }
   }
+
+  // ── ARCS + FIRST APPEARANCES ──
+  await importArcs(prisma, plan);
 
   // ── CREATORS ──
   for (const creator of creators) {

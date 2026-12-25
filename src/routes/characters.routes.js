@@ -11,6 +11,7 @@ import {
     getCharacterSupportingCast,
     getCharacterStoryArcs,
     getCharacterRoadmap,
+    getCharacterTimeline,
     createCharacter,
 } from "../controllers/characters.controller.js";
 
@@ -27,6 +28,7 @@ router.get("/:id/major-crossovers", getCharacterMajorCrossovers);
 router.get("/:id/supporting-cast", getCharacterSupportingCast);
 router.get("/:id/story-arcs", getCharacterStoryArcs);
 router.get("/:id/roadmap", getCharacterRoadmap);
+router.get("/:id/timeline", getCharacterTimeline);
 router.post("/", createCharacter);
 
 

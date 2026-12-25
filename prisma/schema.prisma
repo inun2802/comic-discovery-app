@@ -54,6 +54,8 @@ model Character {
   jumpingOff  JumpingOffPoint[]
   issueLinks  IssueCharacter[]
   teamLinks   TeamMember[]
+  arcLinks    StoryArcCharacter[]
+  firstAppearance FirstAppearance?
 
   @@unique([publisherId, name])
   @@index([name])
@@ -81,7 +83,6 @@ model Issue {
   id                String           @id @default(cuid())
   seriesId          String
   issueNumber       String?
-  title             String?
   releaseDate       DateTime?
   creatorLinks  IssueCreator[]
   universe          String?          // "Earth-616", "Earth-1610", "Earth-6160", "Earth-928", "Prime Earth", "New 52", "Absolute Universe", "Earth 33"
@@ -95,6 +96,7 @@ model Issue {
   characterLinks    IssueCharacter[]
   teamLinks         IssueTeam[]
   storyArcLinks     StoryArcIssue[]
+  firstAppearances  FirstAppearance[]
 
   @@index([releaseDate])
 }
@@ -137,6 +139,7 @@ model Team {
   publisher   Publisher    @relation(fields: [publisherId], references: [id])
   members     TeamMember[]
   issueLinks  IssueTeam[]
+  arcLinks    StoryArcTeam[]
 
   @@unique([publisherId, name])
   @@index([name])
@@ -167,12 +170,17 @@ model StoryArc {
   id          String          @id @default(cuid())
   title       String
   description String?
+  why         String?          // one line on why to read it
+  tier        String?          // "start-here", "essential", "deeper-cut"
+  order       Int?             // position in the hero's reading order
   publisherId String
   createdAt   DateTime        @default(now())
   updatedAt   DateTime        @updatedAt
 
   publisher   Publisher       @relation(fields: [publisherId], references: [id])
   issues      StoryArcIssue[]
+  characters  StoryArcCharacter[]
+  teams       StoryArcTeam[]
 
   @@unique([publisherId, title])
   @@index([title])
@@ -187,4 +195,38 @@ model StoryArcIssue {
   issue       Issue    @relation(fields: [issueId], references: [id])
 
   @@id([storyArcId, issueId])
+}
+
+model StoryArcCharacter {
+  storyArcId  String
+  characterId String
+  role        String    // "hero", "supporting", "villain", "minorVillain"
+  order       Int       @default(0)
+
+  storyArc    StoryArc  @relation(fields: [storyArcId], references: [id])
+  character   Character @relation(fields: [characterId], references: [id])
+
+  @@id([storyArcId, characterId])
+  @@index([characterId, role])
+}
+
+model StoryArcTeam {
+  storyArcId String
+  teamId     String
+
+  storyArc   StoryArc @relation(fields: [storyArcId], references: [id])
+  team       Team     @relation(fields: [teamId], references: [id])
+
+  @@id([storyArcId, teamId])
+}
+
+// One row per character, loaded from firstAppearances.json
+model FirstAppearance {
+  characterId String    @id
+  issueId     String
+
+  character   Character @relation(fields: [characterId], references: [id])
+  issue       Issue     @relation(fields: [issueId], references: [id])
+
+  @@index([issueId])
 }

@@ -1,0 +1,16 @@
+[
+  {"id": "action-comics-vol1", "title": "Action Comics", "publisherId": "dc", "startYear": 1938, "endYear": 2011, "universe": "Prime Earth"},
+  {"id": "action-comics-annual", "title": "Action Comics Annual", "publisherId": "dc", "startYear": 1987, "endYear": null, "universe": "Prime Earth"},
+  {"id": "superman-vol1", "title": "Superman (Vol. 1)", "publisherId": "dc", "startYear": 1939, "endYear": 2011, "universe": "Prime Earth"},
+  {"id": "superman-vol2", "title": "Superman (Vol. 2)", "publisherId": "dc", "startYear": 1987, "endYear": 2006, "universe": "Prime Earth"},
+  {"id": "adventures-of-superman", "title": "Adventures of Superman", "publisherId": "dc", "startYear": 1987, "endYear": 2006, "universe": "Prime Earth"},
+  {"id": "superman-man-of-steel", "title": "Superman: The Man of Steel", "publisherId": "dc", "startYear": 1991, "endYear": 2003, "universe": "Prime Earth"},
+  {"id": "justice-league-america", "title": "Justice League America", "publisherId": "dc", "startYear": 1989, "endYear": 1996, "universe": "Prime Earth"},
+  {"id": "green-lantern-vol3", "title": "Green Lantern (Vol. 3)", "publisherId": "dc", "startYear": 1990, "endYear": 2004, "universe": "Prime Earth"},
+  {"id": "superman-birthright", "title": "Superman: Birthright", "publisherId": "dc", "startYear": 2003, "endYear": 2004, "universe": "Prime Earth"},
+  {"id": "superman-for-all-seasons", "title": "Superman For All Seasons", "publisherId": "dc", "startYear": 1998, "endYear": 1998, "universe": "Prime Earth"},
+  {"id": "superman-rebirth", "title": "Superman: Rebirth", "publisherId": "dc", "startYear": 2016, "endYear": 2016, "universe": "Prime Earth"},
+  {"id": "superman-vol4", "title": "Superman (Vol. 4)", "publisherId": "dc", "startYear": 2016, "endYear": 2018, "universe": "Prime Earth"},
+  {"id": "superman-vol6", "title": "Superman (Vol. 6)", "publisherId": "dc", "startYear": 2023, "endYear": null, "universe": "Prime Earth"},
+  {"id": "all-star-superman", "title": "All-Star Superman", "publisherId": "dc", "startYear": 2005, "endYear": 2008, "universe": "All-Star"}
+]

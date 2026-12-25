@@ -1,0 +1,9 @@
+[
+  {"id": "justice-league-america", "name": "Justice League America", "publisherId": "dc"},
+  {"id": "the-elite", "name": "The Elite", "publisherId": "dc"},
+  {"id": "intergang", "name": "Intergang", "publisherId": "dc"},
+  {"id": "superman-revenge-squad", "name": "Superman Revenge Squad", "publisherId": "dc"},
+  {"id": "legion-of-super-heroes", "name": "Legion of Super-Heroes", "publisherId": "dc"},
+  {"id": "justice-league-of-earth", "name": "Justice League of Earth", "publisherId": "dc"},
+  {"id": "justice-league", "name": "Justice League", "publisherId": "dc"}
+]

@@ -2,7 +2,7 @@ import { prisma } from "../prisma.js";
 
 export async function createIssue(req, res) {
   try {
-    const { id, seriesId, issueNumber, title, releaseDate, universe, isFirstAppearance, isMajorCrossover, isKeyIssue } = req.body;
+    const { id, seriesId, issueNumber, releaseDate, universe, isFirstAppearance, isMajorCrossover, isKeyIssue } = req.body;
 
     if (!id || !seriesId) {
       return res.status(400).json({
@@ -15,7 +15,6 @@ export async function createIssue(req, res) {
         id,
         seriesId,
         issueNumber: issueNumber || null,
-        title: title || null,
         releaseDate: releaseDate ? new Date(releaseDate) : null,
         updatedAt: new Date(),
         universe: universe || "main",

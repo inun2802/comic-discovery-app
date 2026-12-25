@@ -1300,6 +1300,12 @@
         "publisherId": "dc"
     },
     {
+        "id": "batman-zur-en-arrh",
+        "name": "Batman of Zur-En-Arrh",
+        "description": "A backup personality Bruce Wayne created, who tries to take over his body.",
+        "publisherId": "dc"
+    },
+    {
         "id": "alfred",
         "name": "Alfred Pennyworth",
         "description": "Batman's faithful butler, surrogate father, and indispensable support. The heart of the Wayne household and Batman's most trusted confidant.",
@@ -1324,9 +1330,28 @@
         "publisherId": "dc"
     },
     {
-        "id": "penny-2",
+        "id": "batman-thomas",
+        "name": "Batman (Thomas Wayne)",
+        "alterEgoOf": "thomas-wayne",
+        "description": "The Flashpoint Batman, Bruce's father from an erased timeline.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "julia-pennyworth",
         "name": "Julia Pennyworth",
-        "description": "Alfred's long lost daugther, eventually becomes an ally to both Alfred and Batman.",
+        "description": "Alfred's long lost daughter, a British special-forces agent who eventually becomes an ally to both Alfred and Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "penny-2",
+        "name": "Penny 2",
+        "description": "Alfred's long lost daugther, joins Batman's operation under the alias Penny 2.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "verity-pennyworth",
+        "name": "Verity Pennyworth",
+        "description": "A member of the Pennyworth family who enters Bruce Wayne's life in Matt Fraction's Batman.",
         "publisherId": "dc"
     },
     {
@@ -1405,7 +1430,14 @@
         "id": "batman-jason",
         "name": "Batman (Jason Todd)",
         "alterEgoOf": "jason-todd",
-        "description": "Jason Todd's tenure as a brutal murderous Batman during Battle for the Cowl.",
+        "description": "Jason Todd's tenure as a brutal murderous Batman during Battle for the Cowl, which happened in the wake of Batman's apparent death in 'Final Crisis'.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "wingman-jason",
+        "name": "Wingman (Jason Todd)",
+        "alterEgoOf": "jason-todd",
+        "description": "Jason Todd as Batman Incorporated's Wingman.",
         "publisherId": "dc"
     },
     {
@@ -1450,7 +1482,7 @@
         "id": "batman-tim",
         "name": "Batman (Tim Drake)",
         "alterEgoOf": "tim-drake",
-        "description": "A future version of Tim Drake that takes up the mantle of Batman in the 'Titans of Tommorrow'. Becomes the main antagonist during the Lonely Place of Living arc in Detective Comics Rebirth.",
+        "description": "At first takes up the mantle after Batman's apparent death in 'Final Crisis', when no one wanted to take up the mantle. Also a future version of Tim Drake that takes up the mantle of Batman in the 'Titans of Tommorrow'. Becomes the main antagonist during the Lonely Place of Living arc in Detective Comics Rebirth.",
         "publisherId": "dc"
     },
     {
@@ -1466,6 +1498,12 @@
         "publisherId": "dc"
     },
     {
+        "id": "dana-winters",
+        "name": "Dana Winters",
+        "description": "Tim Drake's stepmother.",
+        "publisherId": "dc"
+    },
+    {
         "id": "ariana-dzerchenko",
         "name": "Ariana Dzerchenko",
         "description": "Tim Drake's girlfriend during his early days as Robin, breaks up with him.",
@@ -1475,6 +1513,12 @@
         "id": "sebastian-ives",
         "name": "Sebastian Ives",
         "description": "A high school friend of Tim Drake.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bernard-dowd",
+        "name": "Bernard Dowd",
+        "description": "A high school friend of Tim Drake, and eventually boyfriend of Tim Drake.",
         "publisherId": "dc"
     },
     {
@@ -1498,6 +1542,20 @@
         "publisherId": "dc"
     },
     {
+        "id": "terry-mcginnis",
+        "name": "Batman (Terry McGinnis)",
+        "alterEgoOf": "terry-mcginnis",
+        "description": "Terry McGinnis is the future Batman, originally from the Batman Beyond series.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batman-terry",
+        "name": "Batman (Terry McGinnis)",
+        "alterEgoOf": "terry-mcginnis",
+        "description": "Terry McGinnis is the future Batman, originally from the Batman Beyond series.",
+        "publisherId": "dc"
+    },
+    {
         "id": "carrie-kelley",
         "name": "Carrie Kelley",
         "description": "New 52 version of the character that is introduced in the New 52 Batman and Robin arc.",
@@ -1517,7 +1575,7 @@
     },
     {
         "id": "batgirl-barbara",
-        "name": "Batgirl (Barbara Gordon",
+        "name": "Batgirl (Barbara Gordon)",
         "alterEgoOf": "barbara-gordon",
         "description": "The first Batgirl and daugther of Comissioner Gordon, later paralyzed by the Joker and reborn as Oracle, also the on-again off-again love interest of Dick Grayson Nightwing.",
         "publisherId": "dc"
@@ -1530,6 +1588,19 @@
         "publisherId": "dc"
     },
     {
+        "id": "commissioner-barbara",
+        "name": "Commissioner Gordon (Barbara Gordon)",
+        "alterEgoOf": "barbara-gordon",
+        "description": "In the 'Son of Batman' story, Barbara Gordon becomes the new Commissioner of the Gotham Police Department after her father retires.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ace-bat-hound",
+        "name": "Ace the Bat-Hound",
+        "description": "Batman's dog.",
+        "publisherId": "dc"
+    },
+    {
         "id": "titus",
         "name": "Titus the Batdog",
         "description": "Titus the Batdog.",
@@ -1539,6 +1610,12 @@
         "id": "stephanie-brown",
         "name": "Stephanie Brown",
         "description": "The daughter of the criminal Cluemaster. She becomes the vigilante Spoiler, then Robin briefly, then Batgirl. A frequent ally and ex-girlfriend of Tim Drake",
+        "publisherId": "dc"
+    },
+    {
+        "id": "crystal-brown",
+        "name": "Crystal Brown",
+        "description": "Gotham Nurse and mother of Stephanie Brown (Spoiler / Robim / Batgirl).",
         "publisherId": "dc"
     },
     {
@@ -1615,9 +1692,33 @@
         "publisherId": "dc"
     },
     {
+        "id": "luke-fox",
+        "name": "Luke Fox",
+        "description": "Lucius Fox's son",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batwing-luke",
+        "name": "Batwing (Luke Fox)",
+        "description": "During the New 52's Batman Eternal run, Luke Fox becomes the hero known as Batwing.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batman-jace",
+        "name": "Batman (Jace Fox)",
+        "description": "Lucius Fox's son, who briefly takes up the mantle of Batman.",
+        "publisherId": "dc"
+    },
+    {
         "id": "batwoman",
         "name": "Batwoman (Kate Kane)",
         "description": "Bruce Wayne's cousin who becomes Batwoman. Co-leads the Gotham Knights with Batman in James Tynion's Detective Comics Rebirth run.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batwoman-kathy",
+        "name": "Batwoman (Kathy Kane)",
+        "description": "The original Silver Age Batwoman, an heiress and former circus performer tied to the Black Glove.",
         "publisherId": "dc"
     },
     {
@@ -1661,9 +1762,21 @@
         "publisherId": "dc"
     },
     {
+        "id": "azrael-lane",
+        "name": "Azrael (Michael Lane)",
+        "description": "A former police officer turned soldier of the Order of Purity who becomes the second Azrael.",
+        "publisherId": "dc"
+    },
+    {
         "id": "order-of-st-dumas",
         "name": "Order of St. Dumas",
         "description": "A radical military subdivision of the Knights Templar.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ascalon",
+        "name": "Ascalon",
+        "description": "A rogue AI born from the Order of St. Dumas's System, the program behind Azrael.",
         "publisherId": "dc"
     },
     {
@@ -1680,7 +1793,14 @@
     },
     {
         "id": "harper-row",
+        "name": "Harper Row",
+        "description": "A skilled electrical engineer from Gotham's Narrows who becomes obsessed with Batman after he saves her brother. Eventually suits up as the hero Bluebird.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "blue-bird",
         "name": "Blue Bird",
+        "alterEgoOf": "harper-row",
         "description": "A skilled electrical engineer from Gotham's Narrows who becomes obsessed with Batman after he saves her brother. Eventually suits up as the hero Bluebird.",
         "publisherId": "dc"
     },
@@ -1688,6 +1808,36 @@
         "id": "cullen-row",
         "name": "Cullen Row",
         "description": "Harper Row's younger brother, whose bullying at school first draws Batman into the siblings' lives. A quiet, resilient presence in the Narrows whose safety drives much of Harper's motivation.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "clownhunter",
+        "name": "Clownhunter (Bao Pham)",
+        "description": "A teenager whose parents were killed by the Joker and who hunts the Joker's gang with a bat-shaped weapon.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ghost-maker",
+        "name": "Ghost-Maker (Minhkhoa Khan)",
+        "description": "A vigilante who trained alongside a young Bruce Wayne and returns to Gotham with a colder, professional approach to crime-fighting.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "orpheus",
+        "name": "Orpheus",
+        "description": "A Gotham crime fighter, who is a reserve member of the Bat-Family. Works with Batman to infiltrate Gotham Street Gangs.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dc-tarantula",
+        "name": "Tarantula (Catalina Flores)",
+        "description": "Bludhaven vigilante whose methods put her at odds with Batman and Nightwing.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batman-inc",
+        "name": "Batman Incorporated",
+        "description": "Batman's international network of Bat-themed heroes.",
         "publisherId": "dc"
     },
     {
@@ -1758,6 +1908,13 @@
         "publisherId": "dc"
     },
     {
+        "id": "question-rene-montoya",
+        "name": "The Question (Renee Montoya)",
+        "alterEgoOf": "renee-montoya",
+        "description": "A faceless investigative vigilante.",
+        "publisherId": "dc"
+    },
+    {
         "id": "stan-kitch",
         "name": "Stan Kitch",
         "description": "GCPD lieutenant, who earned Comissioner Gordon's trust.",
@@ -1770,15 +1927,105 @@
         "publisherId": "dc"
     },
     {
+        "id": "mackenzie-bock",
+        "name": "Mackenzie Bock",
+        "description": "A GCPD detective.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "maggie-sawyer",
+        "name": "Maggie Sawyer",
+        "description": "Former Metropolis cop who moved to Gotham and joined the GCPD, eventually gets into a relationship with Kate Kane, Batwoman.",
+        "publisherId": "dc"
+    },
+    {
         "id": "shotgun-smith",
         "name": "Shotgun Smith",
         "description": "A GCPD detective known for his extreme methods.",
         "publisherId": "dc"
     },
     {
-        "id": "ellen-yindel-31",
-        "name": "Ellen Yindel",
-        "description": "GCPD captain and later new Comissioner after Gordon's retirement in the Dark Knight Returns. Has a vendetta against vigilantes and vows to take Batman into custody after he comes out of retirement.",
+        "id": "will-pettit",
+        "name": "Will Pettit",
+        "description": "A GCPD SWAT officer during No Man's Land, led a coup of officers that opposed Comissioner Gordon.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cirpus-allen",
+        "name": "Cirpus Allen",
+        "description": "GCPD Detective and partner of Renee Montoya, after his murder, his body becomes a vessel of the Spectre.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "stacy-signal",
+        "name": "Stacy",
+        "description": "Member of GCPD's Major Crimes Unit, who's job it is to turn on the Bat-Signal. She technically is just a civilian who doesn't work directly with the GCPD to avoid legal complications.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "michael-akins",
+        "name": "Michael Akins",
+        "description": "Former Gateway City detective turned GCPD officer that becomes Comissioner after Gordon is shot during the events of 'Officer Down'.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jordan-rich",
+        "name": "Jordan Rich",
+        "description": "GCPD Detective who holds a long standing grudge with Comissioner Gordon.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jason-bard",
+        "name": "Jason Bard",
+        "description": "A GCPD lieutenant and Gordon's replacement as commissioner; secretly works against Batman in Batman Eternal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jack-forbes",
+        "name": "Jack Forbes",
+        "description": "A corrupt GCPD major who becomes commissioner after Gordon is jailed.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cameron-chase",
+        "name": "Cameron Chase",
+        "description": "A government agent who investigates superhuman activity.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jewel",
+        "name": "Jewel",
+        "description": "A young vigilante who helps Batman on the alternate Earth in The Bat-Man of Gotham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scarlett-scott",
+        "name": "Scarlett Martha Scott",
+        "description": "A young woman Batman protects in Mercy of the Father.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "christopher-nakano",
+        "name": "Christopher Nakano",
+        "description": "Gotham City's anti-vigilante mayor after the Joker War, who slowly comes to accept the Bat-family.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "rachel-green",
+        "name": "Rachel Green",
+        "description": "Bruce Wayne's Lawyer during the events of 'Fugitive'",
+        "publisherId": "dc"
+    },
+    {
+        "id": "deb-donovan",
+        "name": "Deb Donovan",
+        "description": "A Gotham Gazette reporter who covers Batman and Gotham's new status quo.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "miracle-molly",
+        "name": "Miracle Molly (Mary Kowalski)",
+        "description": "A member of the Unsanity Collective who fights against Simon Saint's surveillance state.",
         "publisherId": "dc"
     },
     {
@@ -1788,9 +2035,28 @@
         "publisherId": "dc"
     },
     {
+        "id": "ellen-yindel-31",
+        "name": "Ellen Yindel",
+        "description": "GCPD captain and later new Comissioner after Gordon's retirement in the Dark Knight Returns. Has a vendetta against vigilantes and vows to take Batman into custody after he comes out of retirement.",
+        "publisherId": "dc"
+    },
+    {
         "id": "selina-kyle",
         "name": "Selina Kyle",
         "description": "Secret identity of Catwoman, daughter of Carmine Falcone.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "catwoman",
+        "name": "Catwoman (Selina Kyle)",
+        "alterEgoOf": "selina-kyle",
+        "description": "Gotham's greatest thief and Batman's most enduring romantic interest. Morally complex, she walks the line between villain and hero throughout Batman's history.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "selina-kyle-31",
+        "name": "Selina Kyle (Earth-31)",
+        "description": "The Earth-31 Selina Kyle, long retired from costumed life and running an escort agency in Gotham. Brutalized by the Joker during his final rampage.",
         "publisherId": "dc"
     },
     {
@@ -1800,16 +2066,9 @@
         "publisherId": "dc"
     },
     {
-        "id": "catwoman",
-        "name": "Catwoman",
-        "alterEgoOf": "selina-kyle",
-        "description": "Gotham's greatest thief and Batman's most enduring romantic interest. Morally complex, she walks the line between villain and hero throughout Batman's history.",
-        "publisherId": "dc"
-    },
-    {
-        "id": "selina-kyle-31",
-        "name": "Selina Kyle (Earth-31)",
-        "description": "The Earth-31 Selina Kyle, long retired from costumed life and running an escort agency in Gotham. Brutalized by the Joker during his final rampage.",
+        "id": "valmont",
+        "name": "Valmont",
+        "description": "An associate of Catwoman.",
         "publisherId": "dc"
     },
     {
@@ -1843,9 +2102,33 @@
         "publisherId": "dc"
     },
     {
+        "id": "jezebel-jet",
+        "name": "Jezebel Jet",
+        "description": "Former Model and African Princess, who becomes a love interest for Bruce Wayne.",
+        "publisherId": "dc"
+    },
+    {
         "id": "jolene-relazzo",
         "name": "Jolene Relazzo",
         "description": "Gotham City Seismologist who works for Wayne Enterprises, only shows up during the Cataclysm and Aftershock events.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sasha-bordeaux",
+        "name": "Sasha Bordeaux",
+        "description": "The bodyguard of Bruce Wayne who eventually becomes an agent of Checkmate.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "chase-meridian",
+        "name": "Dr. Chase Meridian",
+        "description": "A psychiatrist who works at Arkham Tower and later helps rebuild Gotham's approach to the mentally ill.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "annika-zeller",
+        "name": "Dr. Annika Zeller",
+        "description": "A doctor who becomes part of Bruce Wayne's life in Matt Fraction's Batman.",
         "publisherId": "dc"
     },
     {
@@ -1904,6 +2187,18 @@
         "publisherId": "dc"
     },
     {
+        "id": "punchline",
+        "name": "Punchline (Alexis Kaye)",
+        "description": "The Joker's young, devoted accomplice introduced in Their Dark Designs.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "underbroker",
+        "name": "Underbroker (Harlan Graves)",
+        "description": "A crime boss and the Joker's ally during the Joker War.",
+        "publisherId": "dc"
+    },
+    {
         "id": "abner-31",
         "name": "Abner",
         "description": "Joker's mentally ill henchman in the Dark Knight Returns.",
@@ -1920,6 +2215,12 @@
         "name": "Two-Face",
         "alterEgoOf": "harvey-dent",
         "description": "Gotham DA turned villain after acid scars half his face. Driven by duality and chance, he was once Batman's greatest ally.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "judge-dent",
+        "name": "Judge Dent",
+        "description": "An alternate Harvey Dent who leads that world's Gotham police.",
         "publisherId": "dc"
     },
     {
@@ -1989,6 +2290,24 @@
         "publisherId": "dc"
     },
     {
+        "id": "league-of-shadows",
+        "name": "League of Shadows",
+        "description": "The secret army of assassins inside the League of Assassins, led by Lady Shiva.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "seven-men-of-death",
+        "name": "Seven Men of Death",
+        "description": "A faction of assassins who serve under Ra's al Ghul's League of Assassins.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "man-bat-commandos",
+        "name": "Man-Bat Commandos",
+        "description": "A group within the League of Assassins who are transformed into bat-like creatures using Kirk Langstrom's Man-Bat Serum.",
+        "publisherId": "dc"
+    },
+    {
         "id": "david-cain",
         "name": "David Cain",
         "description": "A skilled assassin for hire who trained a young Bruce Wayne during his early years. Later becomes the father of Cassandra Cain and trains her to be the perfect killer.",
@@ -2007,15 +2326,28 @@
         "publisherId": "dc"
     },
     {
+        "id": "thomas-elliot",
+        "name": "Thomas Elliot",
+        "description": "Bruce Wayne's childhood friend who murdered his own parents for their inheritance, driven by jealousy into becoming Batman's enemy.",
+        "publisherId": "dc"
+    },
+    {
         "id": "hush",
         "name": "Hush",
-        "description": "Thomas Elliot, Bruce Wayne's childhood friend who murdered his own parents for their inheritance, driven by jealousy into becoming Batman's enemy.",
+        "alterEgoOf": "thomas-elliot",
+        "description": "Elliot adopts the moniker of Hush and becomes a master manipulator, orchestrating a complex plot against Batman and his allies.",
         "publisherId": "dc"
     },
     {
         "id": "poison-ivy",
         "name": "Poison Ivy",
         "description": "Pamela Isley was an eco-terrorist with control over plants and immunity to toxins. One of Gotham's most dangerous villains and occasional anti-hero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ferak",
+        "name": "Ferak",
+        "description": "Race of plant people",
         "publisherId": "dc"
     },
     {
@@ -2031,9 +2363,21 @@
         "publisherId": "dc"
     },
     {
+        "id": "nora-fries",
+        "name": "Nora Fries",
+        "description": "Mr. Freeze's wife, revived as Mrs. Freeze.",
+        "publisherId": "dc"
+    },
+    {
         "id": "killer-croc",
         "name": "Killer Croc",
         "description": "Waylon Jones was afflicted with a genetic disorder that gives him reptilian appearance and strength, Croc operates in Gotham's sewers.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kirk-langstrom",
+        "name": "Kirk Langstrom",
+        "description": "A scientist who transforms into a bat-like creature due to a experimental serum.",
         "publisherId": "dc"
     },
     {
@@ -2058,6 +2402,31 @@
         "id": "rebecca-langstrom",
         "name": "Rebecca Langstrom",
         "description": "Dr. Kirk Langstrom's daughter.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "slade-wilson",
+        "name": "Slade Wilson",
+        "description": "A mercenary and one of Batman's most dangerous enemies.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "deathstroke",
+        "name": "Deathstroke",
+        "alterEgoOf": "slade-wilson",
+        "description": "Slade Wilson, a mercenary and one of Batman's most dangerous enemies.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ravager",
+        "name": "Ravager (Rose Wilson)",
+        "description": "Deathstroke's daughter, a mercenary turned hero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "deadshot",
+        "name": "Deadshot",
+        "description": "Floyd Lawton, a mercenary and the world's deadliest marksman.",
         "publisherId": "dc"
     },
     {
@@ -2166,6 +2535,18 @@
         "publisherId": "dc"
     },
     {
+        "id": "sal-maroni",
+        "name": "Sal Maroni",
+        "description": "A prominent figure in Gotham's criminal underworld. Known for being the mobster that threw acid in Harvey Dent's face, turning him into Two-Face.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "maroni-family",
+        "name": "Maroni Crime Family",
+        "description": "The family of the Maronis.",
+        "publisherId": "dc"
+    },
+    {
         "id": "gotham-organized-crime",
         "name": "Gotham Organized Crime",
         "description": "A collection of Gotham crime families including the Italians, Russians, Chinese, and Japanese.",
@@ -2215,6 +2596,54 @@
         "publisherId": "dc"
     },
     {
+        "id": "david-li",
+        "name": "David Li",
+        "description": "Black Mask",
+        "publisherId": "dc"
+    },
+    {
+        "id": "david-li",
+        "name": "David Li",
+        "description": "Black Mask",
+        "publisherId": "dc"
+    },
+    {
+        "id": "odessa-mob",
+        "name": "Odessa Mob",
+        "description": "A section of the Russian Mafia based in Gotham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lucky-hand-triad",
+        "name": "Lucky Hand Triad",
+        "description": "One of Gotham's biggest gangs in Chinatown.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "galante-family",
+        "name": "Galante Family",
+        "description": "A powerful crime family in Gotham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "aranas-mob",
+        "name": "Aranas Mob",
+        "description": "A powerful crime family in Gotham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "five-families",
+        "name": "Five Families",
+        "description": "An Organize Sicilian crime society and syndicate operating in Gotham City.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gotham-yakuza",
+        "name": "Gotham Yakuza",
+        "description": "The Yakuza crime syndicate operating in Gotham City, involved in various criminal activities.",
+        "publisherId": "dc"
+    },
+    {
         "id": "clayface",
         "name": "Clayface (Basil Karlo)",
         "description": "A shape-shifting villain who seeks redemption as a member of Batman's Gotham Knights in Tynion's Detective Comics run.",
@@ -2233,6 +2662,13 @@
         "publisherId": "dc"
     },
     {
+        "id": "lady-clayface",
+        "name": "Lady Clayface (Sondra Fuller)",
+        "alterEgoOf": "ladyclay",
+        "description": "A shapeshifter, formerly known as Clayface IV.",
+        "publisherId": "dc"
+    },
+    {
         "id": "cassius-payne",
         "name": "Cassius Payne",
         "description": "The son of Preston Payne (Clayface III) and Sondra Fuller (Lady Clay).",
@@ -2246,6 +2682,42 @@
         "publisherId": "dc"
     },
     {
+        "id": "clayface-williams",
+        "name": "Clayface (Johnny Williams)",
+        "description": "Criminal who is turned into Clayface, is then manipulated by Hush and used as a pawn.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "solomon-grundy",
+        "name": "Solomon Grundy (Cyrus Gold)",
+        "description": "An undead brute born on a Monday.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kite-man",
+        "name": "Kite-Man (Charles Brown)",
+        "description": "A kite-themed criminal whose tragic backstory runs through the War of Jokes and Riddles.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "condiment-king",
+        "name": "Condiment King (Mitchell Mayo)",
+        "description": "A condiment-themed criminal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "clock-king",
+        "name": "Clock King (William Tockman)",
+        "description": "A time-obsessed criminal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "copperhead",
+        "name": "Copperhead",
+        "description": "A snake-themed contortionist assassin.",
+        "publisherId": "dc"
+    },
+    {
         "id": "firefly",
         "name": "Firefly",
         "description": "An expert arsonist supervillain in Batman's rogues gallery.",
@@ -2255,6 +2727,12 @@
         "id": "killer-moth",
         "name": "Killer Moth",
         "description": "Drury Walker, moth themed supervillain in Batman's rogues gallery.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "killer-moth-II",
+        "name": "Killer Moth II",
+        "description": "After the death of the original Killer Moth, an unknown individual takes up the mantle.",
         "publisherId": "dc"
     },
     {
@@ -2446,6 +2924,42 @@
         "publisherId": "dc"
     },
     {
+        "id": "kafka",
+        "name": "Kafka",
+        "description": "A group of cockroaches that gained sentience after being exposed to Joker Venom.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scarab",
+        "name": "Scarab",
+        "description": "Egyptian Assassin and member of the Covenant of Ka.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tiger-moth-II",
+        "name": "Tiger Moth II",
+        "description": "Enemy of Robin (Stephanie Brown) and the second incarnation of Tiger Moth.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ravens",
+        "name": "Ravens",
+        "description": "Group of female mercanaries who are led by Cheshire.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cheshire",
+        "name": "Cheshire",
+        "description": "Jade Nguyen, an assassin, mercenary, and leader of the Ravens. Has had multiple encounters with the Titans and is romantically involved with Roy Harper.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "vicious",
+        "name": "Vicious",
+        "description": "A member of the Ravens, a group of female mercanaries.",
+        "publisherId": "dc"
+    },
+    {
         "id": "terminus",
         "name": "Terminus",
         "description": "A mysterious villain who rallied criminals hurt by Batman in an attempt to kill him and free Gotham City.",
@@ -2488,6 +3002,12 @@
         "publisherId": "dc"
     },
     {
+        "id": "nicodemus",
+        "name": "Nicodemus",
+        "description": "Thomas Hurt, a man who kidnaps corrupt Gotham officials and burns them alive.",
+        "publisherId": "dc"
+    },
+    {
         "id": "metal-head",
         "name": "Metal Head",
         "description": "Gotham assassin for hire.",
@@ -2515,6 +3035,12 @@
         "id": "tony-bressi",
         "name": "Tony Bressi",
         "description": "A Gotham city crime boss.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jason-braun",
+        "name": "Jason Braun",
+        "description": "One-off character that appeared in a No Man's Land One-Shot",
         "publisherId": "dc"
     },
     {
@@ -2566,6 +3092,12 @@
         "publisherId": "dc"
     },
     {
+        "id": "magpie",
+        "name": "Magpie",
+        "description": "An old villain of both Batman and Superman during their early careers.",
+        "publisherId": "dc"
+    },
+    {
         "id": "trigger-twins-II",
         "name": "Trigger Twins",
         "description": "A pair of Gotham City twin villains.",
@@ -2602,6 +3134,13 @@
         "publisherId": "dc"
     },
     {
+        "id": "pistolera",
+        "name": "Pistolera",
+        "alterEgoOf": "gunbunny",
+        "description": "Previously Gunbunny and now under a new alias. A member of the Ravens.",
+        "publisherId": "dc"
+    },
+    {
         "id": "gunhawk",
         "name": "Gunhawk",
         "description": "Gotham Mercenary and partner to Gunbunny.",
@@ -2617,6 +3156,12 @@
         "id": "nicholas-scratch",
         "name": "Nicholas Scratch",
         "description": "one of Azrael's villains, a former cult leader and satanic rock star.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mortician",
+        "name": "Mortician",
+        "description": "A Gotham City mortician who studied necromancy to bring parents back to life.",
         "publisherId": "dc"
     },
     {
@@ -2656,6 +3201,1713 @@
         "publisherId": "dc"
     },
     {
+        "id": "orca",
+        "name": "Orca",
+        "description": "Half Woman/ Half Orca",
+        "publisherId": "dc"
+    },
+    {
+        "id": "three-ghosts-of-batman",
+        "name": "Three Ghosts of Batman",
+        "description": "A group of three ghosts who are manifestations of Batman's inner psyche.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bat-cop",
+        "name": "Bat-Cop",
+        "description": "Former GCPD officer that was an experiment to recreate Batman. One day he is activated to fight crime in Gotham City.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bat-bane",
+        "name": "Bat-Bane",
+        "description": "One of the Three Ghosts of Batman, an impostor of Batman manufactured by Hugo Strange",
+        "publisherId": "dc"
+    },
+    {
+        "id": "michael-lane",
+        "name": "Michael Lane",
+        "description": "A vigilante trained as part of a secret GCPD program to create a potential replacement for Batman. Becomes a part of the Three Ghosts of Batman and eventually the new Azrael.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bat-devil",
+        "name": "Bat Devil",
+        "alterEgoOf": "michael-lane",
+        "description": "Michael Lane is a vigilante trained as part of a secret GCPD program to create a potential replacement for Batman. Becomes a part of the Three Ghosts of Batman and eventually the new Azrael.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-spook",
+        "name": "The Spook",
+        "description": "A Batman villain and criminal mastermind. Ends up being killed by Damian Wayne during Batman & Son.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "knight-cyril",
+        "name": "Knight (Cyril Sheldrake)",
+        "description": "England's Knight, formerly the Squire; a Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "squire-beryl",
+        "name": "Squire (Beryl Hutchinson)",
+        "description": "The Knight's partner in England.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "man-of-bats",
+        "name": "Man-of-Bats (William Great Eagle)",
+        "description": "A Sioux hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "raven-red",
+        "name": "Raven Red",
+        "description": "Man-of-Bats' son and partner, formerly Little Raven.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dark-ranger",
+        "name": "Dark Ranger",
+        "description": "Australia's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "wingman",
+        "name": "Wingman",
+        "description": "Sweden's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "musketeer",
+        "name": "The Musketeer",
+        "description": "France's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "legionary",
+        "name": "The Legionary",
+        "description": "Italy's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "el-gaucho",
+        "name": "El Gaucho (Santiago Vargas)",
+        "description": "Argentina's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "john-mayhew",
+        "name": "John Mayhew",
+        "description": "Millionaire founder of the Club of Heroes, later connected to the Black Glove.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "i-ching",
+        "name": "I Ching",
+        "description": "A blind martial arts master and former mentor of Wonder Woman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bat-mite",
+        "name": "Bat-Mite",
+        "description": "An imp from the fifth dimension (or a figment of Bruce's mind) who appears to Batman during R.I.P.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "honor-jackson",
+        "name": "Honor Jackson",
+        "description": "A homeless man who helps Bruce Wayne on the streets during his breakdown in R.I.P.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sasha",
+        "name": "Sasha",
+        "description": "A young girl rescued from the Circus of Strange; later becomes Scarlet.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "oberon-sexton",
+        "name": "Oberon Sexton",
+        "description": "The Gravedigger, a masked detective in Gotham who is revealed to be the Joker.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "beefeater",
+        "name": "Beefeater",
+        "description": "A British hero and member of the Knight and Squire's circle in London.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batman-clone",
+        "name": "Batman Clone",
+        "description": "A flawed Darkseid-made clone of Bruce Wayne whose corpse Dick tries to revive in a Lazarus Pit.",
+        "publisherId": "dc"
+    },
+    
+    {
+        "id": "mr-unknown-jiro",
+        "name": "Mr. Unknown (Jiro Osamu)",
+        "description": "Japan's Mr. Unknown and later the Batman of Japan in Batman Incorporated.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batwing",
+        "name": "Batwing (David Zavimbi)",
+        "description": "A Congolese police officer who becomes Batman Incorporated's Batman of Africa.",
+        "publisherId": "dc"
+    },
+    
+    {
+        "id": "nightrunner",
+        "name": "Nightrunner (Bilal Asselah)",
+        "description": "Batman Incorporated's agent in Paris.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "anti-christ-batman",
+        "name": "The \"Anti-Christ\" Batman",
+        "description": "A demonic Batman impostor in the Damian-as-Batman future of Batman #666.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "max-roboto",
+        "name": "Max Roboto",
+        "description": "A villain in Batman #666 and Batman #700's future timeline.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jackanapes",
+        "name": "Jackanapes",
+        "description": "A gorilla villain in the Damian-as-Batman future.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "flamingo",
+        "name": "Flamingo (Eduardo Flamingo)",
+        "description": "A brainwashed, pink-clad hitman working for the mob.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "black-glove",
+        "name": "The Black Glove",
+        "description": "A secret society of wealthy villains led by Doctor Hurt that bets on the destruction of heroes.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "white-ghost",
+        "name": "White Ghost (Dusan al Ghul)",
+        "description": "Ra's al Ghul's albino son, who leads the League of Assassins during the Resurrection of Ra's al Ghul.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scary-mary",
+        "name": "Scary Mary (Mary Quintas)",
+        "description": "A Halloween-themed villain from the Robin series.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sensei",
+        "name": "The Sensei",
+        "description": "A League of Assassins master and rival of Ra's al Ghul.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "seven-men-of-death",
+        "name": "Seven Men of Death",
+        "description": "Elite League of Assassins killers sent after Damian, including Merlyn, Hook, Detonator, Maduvu and Shellcase.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "merlyn",
+        "name": "Merlyn",
+        "description": "An archer assassin with ties to the League of Assassins.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "hook",
+        "name": "Hook",
+        "description": "A League of Assassins hitman with a hook hand.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "detonator",
+        "name": "Detonator",
+        "description": "A bomb-wielding member of the Seven Men of Death.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "maduvu",
+        "name": "Maduvu",
+        "description": "A member of the Seven Men of Death.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "shellcase",
+        "name": "Shellcase",
+        "description": "A member of the Seven Men of Death.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "razorburn",
+        "name": "Razorburn",
+        "description": "A member of the Seven Men of Death.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dragonfly",
+        "name": "Dragonfly",
+        "description": "A League of Assassins assassin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "silken-spider",
+        "name": "Silken Spider",
+        "description": "A League of Assassins assassin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tiger-moth",
+        "name": "Tiger Moth",
+        "description": "A League of Assassins assassin; separate from Tiger Moth II, Stephanie Brown's enemy.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ayin",
+        "name": "Ayin",
+        "description": "A League of Assassins operative.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ubu",
+        "name": "Ubu",
+        "description": "Ra's al Ghul's bodyguard; a title held by many League warriors.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-globe",
+        "name": "The Globe",
+        "description": "A villain in the Resurrection of Ra's al Ghul epilogue.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "branca",
+        "name": "Branca",
+        "description": "A corrupt GCPD officer from the replacement-Batman program behind the Three Ghosts.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "libra",
+        "name": "Libra",
+        "description": "A villain from Final Crisis who unites supervillains under Darkseid.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "club-of-villains",
+        "name": "Club of Villains",
+        "description": "Villains assembled by the Black Glove to destroy Batman during R.I.P.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "charlie-caligula",
+        "name": "Charlie Caligula",
+        "description": "Club of Villains member, a Roman-themed killer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "king-kraken",
+        "name": "King Kraken",
+        "description": "Club of Villains member, a sea-themed villain.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "le-bossu",
+        "name": "Le Bossu (Guy Dax)",
+        "description": "Club of Villains member, a hunchbacked French criminal surgeon.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "pierrot-lunaire",
+        "name": "Pierrot Lunaire",
+        "description": "Club of Villains member, a silent mime killer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scorpiana",
+        "name": "Scorpiana (Tristessa Delicias)",
+        "description": "Club of Villains member, a scorpion-themed killer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "swagman",
+        "name": "Swagman",
+        "description": "Club of Villains member, an Australian villain.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "el-sombrero",
+        "name": "El Sombrero",
+        "description": "Club of Villains member and Mexican deathtrap designer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "simyan",
+        "name": "Simyan",
+        "description": "A Darkseid scientist working on Bruce Wayne clones.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mokkari",
+        "name": "Mokkari",
+        "description": "A Darkseid scientist working on Bruce Wayne clones.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-lump",
+        "name": "The Lump",
+        "description": "A Darkseid creature used to drain Bruce's memories.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mister-toad",
+        "name": "Mister Toad",
+        "description": "A toad-like freak who works for Professor Pyg.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "phosphorus-rex",
+        "name": "Phosphorus Rex",
+        "description": "A member of the Circus of Strange working for Professor Pyg.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dollotrons",
+        "name": "Dollotrons",
+        "description": "People brainwashed and masked by Professor Pyg into doll-faced servants.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "big-top",
+        "name": "Big Top",
+        "description": "A member of the Circus of Strange working for Professor Pyg.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "siam",
+        "name": "Siam",
+        "description": "Conjoined-twin members of the Circus of Strange.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scarlet",
+        "name": "Scarlet",
+        "alterEgoOf": "sasha",
+        "description": "Sasha after becoming the Red Hood's masked partner.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "pearly-king",
+        "name": "Pearly King of Crime",
+        "description": "A London crime boss.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "king-coal",
+        "name": "King Coal",
+        "description": "A British crime lord with a Lazarus Pit under his coal mines.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ninety-nine-fiends",
+        "name": "The 99 Fiends",
+        "description": "A gang of demon-named killers serving Doctor Hurt during Batman and Robin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "blackbeard",
+        "name": "Blackbeard",
+        "description": "The pirate captain Bruce encounters in the 17th century.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lord-death-man",
+        "name": "Lord Death Man",
+        "description": "A Japanese villain who seemingly cannot stay dead.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doctor-dedalus",
+        "name": "Doctor Dedalus (Otto Netz)",
+        "description": "A Nazi scientist and Leviathan figure behind the Batman Incorporated plot; father of Spyral.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "john-mayhew",
+        "name": "John Mayhew",
+        "description": "Millionaire founder of the Club of Heroes, later connected to the Black Glove.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "knight-cyril",
+        "name": "Knight (Cyril Sheldrake)",
+        "description": "England's Knight, formerly the Squire; a Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "squire-beryl",
+        "name": "Squire (Beryl Hutchinson)",
+        "description": "The Knight's partner in England.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "man-of-bats",
+        "name": "Man-of-Bats (William Great Eagle)",
+        "description": "A Sioux hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "raven-red",
+        "name": "Raven Red",
+        "description": "Man-of-Bats' son and partner, formerly Little Raven.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dark-ranger",
+        "name": "Dark Ranger",
+        "description": "Australia's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "wingman",
+        "name": "Wingman",
+        "description": "Sweden's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "musketeer",
+        "name": "The Musketeer",
+        "description": "France's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "legionary",
+        "name": "The Legionary",
+        "description": "Italy's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "el-gaucho",
+        "name": "El Gaucho (Santiago Vargas)",
+        "description": "Argentina's Batman-inspired hero and Club of Heroes member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "i-ching",
+        "name": "I Ching",
+        "description": "A blind martial arts master and former mentor of Wonder Woman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bat-mite",
+        "name": "Bat-Mite",
+        "description": "An imp from the fifth dimension (or a figment of Bruce's mind) who appears to Batman during R.I.P.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "honor-jackson",
+        "name": "Honor Jackson",
+        "description": "A homeless man who helps Bruce Wayne on the streets during his breakdown in R.I.P.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batwoman-kathy",
+        "name": "Batwoman (Kathy Kane)",
+        "description": "The original Silver Age Batwoman, an heiress and former circus performer tied to the Black Glove.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "veil",
+        "name": "Veil (Millicent Mayne)",
+        "description": "An occult performer in Gotham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lady-blackhawk",
+        "name": "Lady Blackhawk (Zinda Blake)",
+        "description": "A WWII-era pilot and Birds of Prey member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "wildcat",
+        "name": "Wildcat (Ted Grant)",
+        "description": "A boxer and JSA hero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "outsiders",
+        "name": "The Outsiders",
+        "description": "Batman's covert superhero team.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "manhunter-kate",
+        "name": "Manhunter (Kate Spencer)",
+        "description": "A prosecutor and vigilante.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ragman",
+        "name": "Ragman (Rory Regan)",
+        "description": "A Gotham hero who wears a suit of souls.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "detective-chimp",
+        "name": "Detective Chimp",
+        "description": "A talking chimpanzee detective.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "blue-devil",
+        "name": "Blue Devil (Dan Cassidy)",
+        "description": "A stuntman turned demonic hero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doctor-mid-nite",
+        "name": "Doctor Mid-Nite (Pieter Cross)",
+        "description": "A blind doctor and JSA hero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mister-terrific",
+        "name": "Mister Terrific (Michael Holt)",
+        "description": "A genius and JSA hero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "slam-bradley",
+        "name": "Slam Bradley",
+        "description": "A veteran Gotham private detective.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tasmanian-devil",
+        "name": "Tasmanian Devil (Hugh Dawkins)",
+        "description": "An Australian shapeshifting hero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jake-kane",
+        "name": "Colonel Jacob Kane",
+        "description": "Kate Kane's father and Batwoman's military trainer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "flamebird",
+        "name": "Flamebird (Bette Kane)",
+        "description": "Kate Kane's cousin, formerly Bat-Girl.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sasha",
+        "name": "Sasha",
+        "description": "A young girl rescued from the Circus of Strange; later becomes Scarlet.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "oberon-sexton",
+        "name": "Oberon Sexton",
+        "description": "The Gravedigger, a masked detective in Gotham who is revealed to be the Joker.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batman-clone",
+        "name": "Batman Clone",
+        "description": "A flawed Darkseid-made clone of Bruce Wayne whose corpse Dick tries to revive in a Lazarus Pit.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "beefeater",
+        "name": "Beefeater",
+        "description": "A British hero and member of the Knight and Squire's circle in London.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "nightrunner",
+        "name": "Nightrunner (Bilal Asselah)",
+        "description": "Batman Incorporated's agent in Paris.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sebastian-hady",
+        "name": "Mayor Sebastian Hady",
+        "description": "Gotham's corrupt mayor.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "booster-gold",
+        "name": "Booster Gold",
+        "description": "A time-travelling hero from the 25th century who hunts Bruce across time with Superman and Green Lantern.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "rip-hunter",
+        "name": "Rip Hunter",
+        "description": "A time master who helps track Bruce across time.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "anthro",
+        "name": "Anthro",
+        "description": "The first boy on Earth, a caveman Bruce meets at the start of his trip through time.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jonah-hex",
+        "name": "Jonah Hex",
+        "description": "A scarred Old West bounty hunter.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "metron",
+        "name": "Metron",
+        "description": "A New God and explorer who rides the Mobius Chair.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "aaron-cash",
+        "name": "Aaron Cash",
+        "description": "A veteran Arkham Asylum security guard with a hook for a hand.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sonia-branch",
+        "name": "Sonia Branch",
+        "description": "A Gotham bank executive and the daughter of Tony Zucco, the man who killed Dick Grayson's parents.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mr-unknown-jiro",
+        "name": "Mr. Unknown (Jiro Osamu)",
+        "description": "Japan's Mr. Unknown and later the Batman of Japan in Batman Incorporated.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batwing",
+        "name": "Batwing (David Zavimbi)",
+        "description": "A Congolese police officer who becomes Batman Incorporated's Batman of Africa.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "wingman-jason",
+        "name": "Wingman (Jason Todd)",
+        "description": "Jason Todd as Batman Incorporated's Wingman.",
+        "publisherId": "dc",
+        "alterEgoOf": "jason-todd"
+    },
+    {
+        "id": "anti-christ-batman",
+        "name": "The \"Anti-Christ\" Batman",
+        "description": "A demonic Batman impostor in the Damian-as-Batman future of Batman #666.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "max-roboto",
+        "name": "Max Roboto",
+        "description": "A villain in Batman #666 and Batman #700's future timeline.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jackanapes",
+        "name": "Jackanapes",
+        "description": "A gorilla villain in the Damian-as-Batman future.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "flamingo",
+        "name": "Flamingo (Eduardo Flamingo)",
+        "description": "A brainwashed, pink-clad hitman working for the mob.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "black-glove",
+        "name": "The Black Glove",
+        "description": "A secret society of wealthy villains led by Doctor Hurt that bets on the destruction of heroes.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "white-ghost",
+        "name": "White Ghost (Dusan al Ghul)",
+        "description": "Ra's al Ghul's albino son, who leads the League of Assassins during the Resurrection of Ra's al Ghul.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scary-mary",
+        "name": "Scary Mary (Mary Quintas)",
+        "description": "A Halloween-themed villain from the Robin series.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "sensei",
+        "name": "The Sensei",
+        "description": "A League of Assassins master and rival of Ra's al Ghul.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "seven-men-of-death",
+        "name": "Seven Men of Death",
+        "description": "Elite League of Assassins killers sent after Damian, including Merlyn, Hook, Detonator, Maduvu and Shellcase.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "merlyn",
+        "name": "Merlyn",
+        "description": "An archer assassin with ties to the League of Assassins.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "hook",
+        "name": "Hook",
+        "description": "A League of Assassins hitman with a hook hand.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "detonator",
+        "name": "Detonator",
+        "description": "A bomb-wielding member of the Seven Men of Death.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "maduvu",
+        "name": "Maduvu",
+        "description": "A member of the Seven Men of Death.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "shellcase",
+        "name": "Shellcase",
+        "description": "A member of the Seven Men of Death.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dragonfly",
+        "name": "Dragonfly",
+        "description": "A League of Assassins assassin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "silken-spider",
+        "name": "Silken Spider",
+        "description": "A League of Assassins assassin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tiger-moth",
+        "name": "Tiger Moth",
+        "description": "A League of Assassins assassin; separate from Tiger Moth II, Stephanie Brown's enemy.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ayin",
+        "name": "Ayin",
+        "description": "A League of Assassins operative.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ubu",
+        "name": "Ubu",
+        "description": "Ra's al Ghul's bodyguard; a title held by many League warriors.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-globe",
+        "name": "The Globe",
+        "description": "A villain in the Resurrection of Ra's al Ghul epilogue.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "branca",
+        "name": "Branca",
+        "description": "A corrupt GCPD officer from the replacement-Batman program behind the Three Ghosts.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "libra",
+        "name": "Libra",
+        "description": "A villain from Final Crisis who unites supervillains under Darkseid.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "club-of-villains",
+        "name": "Club of Villains",
+        "description": "Villains assembled by the Black Glove to destroy Batman during R.I.P.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "charlie-caligula",
+        "name": "Charlie Caligula",
+        "description": "Club of Villains member, a Roman-themed killer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "king-kraken",
+        "name": "King Kraken",
+        "description": "Club of Villains member, a sea-themed villain.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "le-bossu",
+        "name": "Le Bossu (Guy Dax)",
+        "description": "Club of Villains member, a hunchbacked French criminal surgeon.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "pierrot-lunaire",
+        "name": "Pierrot Lunaire",
+        "description": "Club of Villains member, a silent mime killer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scorpiana",
+        "name": "Scorpiana (Tristessa Delicias)",
+        "description": "Club of Villains member, a scorpion-themed killer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "swagman",
+        "name": "Swagman",
+        "description": "Club of Villains member, an Australian villain.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "el-sombrero",
+        "name": "El Sombrero",
+        "description": "Club of Villains member and Mexican deathtrap designer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "simyan",
+        "name": "Simyan",
+        "description": "A Darkseid scientist working on Bruce Wayne clones.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mokkari",
+        "name": "Mokkari",
+        "description": "A Darkseid scientist working on Bruce Wayne clones.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-lump",
+        "name": "The Lump",
+        "description": "A Darkseid creature used to drain Bruce's memories.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "nocturna",
+        "name": "Nocturna (Natasha Knight)",
+        "description": "A pale thief who once loved Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cavalier",
+        "name": "Cavalier (Mortimer Drake)",
+        "description": "A swashbuckling thief and old Batman foe.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "black-mask-jeremiah",
+        "name": "Black Mask (Jeremiah Arkham)",
+        "description": "Jeremiah Arkham as the second Black Mask, ruling Gotham's underworld after Battle for the Cowl.",
+        "publisherId": "dc",
+        "alterEgoOf": "jeremiah-arkham"
+    },
+    {
+        "id": "jane-doe",
+        "name": "Jane Doe",
+        "description": "An Arkham inmate who takes over her victims' identities.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lynx",
+        "name": "Lynx",
+        "description": "A Gotham gang leader.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "humpty-dumpty",
+        "name": "Humpty Dumpty (Humphry Dumpler)",
+        "description": "An Arkham inmate obsessed with taking things apart.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "march-harriet",
+        "name": "March Harriet",
+        "description": "A member of the Wonderland Gang.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "walrus",
+        "name": "Walrus (Moe Blum)",
+        "description": "A member of the Wonderland Gang.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "carpenter",
+        "name": "Carpenter (Jenna Duffy)",
+        "description": "A con artist and member of the Wonderland Gang.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gotham-jack",
+        "name": "Gotham Jack",
+        "description": "A Jack the Ripper-style villain in Detective #842.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "peyton-riley",
+        "name": "Peyton Riley",
+        "description": "A mob daughter who becomes the second Ventriloquist.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doctor-aesop",
+        "name": "Doctor Aesop",
+        "description": "A plastic surgeon who works for Hush.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gracchus",
+        "name": "Gracchus",
+        "description": "A gang leader during Last Days of Gotham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "alice",
+        "name": "Alice (Elizabeth \"Beth\" Kane)",
+        "description": "High Madame of the Religion of Crime and Kate Kane's presumed-dead twin sister.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "religion-of-crime",
+        "name": "Religion of Crime",
+        "description": "A cult that worships crime and the Crime Bible.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kyle-abbot",
+        "name": "Kyle Abbot",
+        "description": "A former Religion of Crime enforcer who becomes Batwoman's ally.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "cutter",
+        "name": "Cutter (Austin Phelps)",
+        "description": "A serial killer who steals faces.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mister-toad",
+        "name": "Mister Toad",
+        "description": "A toad-like freak who works for Professor Pyg.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "phosphorus-rex",
+        "name": "Phosphorus Rex",
+        "description": "A member of the Circus of Strange working for Professor Pyg.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dollotrons",
+        "name": "Dollotrons",
+        "description": "People brainwashed and masked by Professor Pyg into doll-faced servants.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "big-top",
+        "name": "Big Top",
+        "description": "A member of the Circus of Strange working for Professor Pyg.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "siam",
+        "name": "Siam",
+        "description": "Conjoined-twin members of the Circus of Strange.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "scarlet",
+        "name": "Scarlet",
+        "description": "Sasha after becoming the Red Hood's masked partner.",
+        "publisherId": "dc",
+        "alterEgoOf": "sasha"
+    },
+    {
+        "id": "pearly-king",
+        "name": "Pearly King of Crime",
+        "description": "A London crime boss.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "king-coal",
+        "name": "King Coal",
+        "description": "A British crime lord with a Lazarus Pit under his coal mines.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ninety-nine-fiends",
+        "name": "The 99 Fiends",
+        "description": "A gang of demon-named killers serving Doctor Hurt during Batman and Robin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "absence",
+        "name": "Absence (Una Nemo)",
+        "description": "A former lover of Bruce Wayne with a hole through her head, back for revenge.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "white-knight",
+        "name": "White Knight (Lewis Bayard)",
+        "description": "A villain who kills Arkham inmates' families.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "calendar-man",
+        "name": "Calendar Man (Julian Day)",
+        "description": "A villain obsessed with dates and holidays.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "menagerie",
+        "name": "Menagerie",
+        "description": "Animal-themed assassins for hire.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "man-who-laughs",
+        "name": "The Man Who Laughs (Norman Rotrig)",
+        "description": "A villain in Batman and Robin #26.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "fright",
+        "name": "Fright (Linda Friitawa)",
+        "description": "A geneticist and former Scarecrow protegee.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "reaper",
+        "name": "Reaper (Gruener)",
+        "description": "A Nazi killer from Batman's past.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mario-falcone",
+        "name": "Mario Falcone",
+        "description": "Carmine Falcone's son.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kitrina-falcone",
+        "name": "Catgirl (Kitrina Falcone)",
+        "description": "A young Falcone who becomes Catgirl.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "blackspell",
+        "name": "Blackspell (Sebastian Rothchild)",
+        "description": "A magician-themed killer in Riddle Me This.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "vandal-savage",
+        "name": "Vandal Savage",
+        "description": "An immortal caveman villain Bruce meets in prehistory and the Old West.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "blackbeard",
+        "name": "Blackbeard",
+        "description": "The pirate captain Bruce encounters in the 17th century.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "getaway-genius",
+        "name": "Getaway Genius (Olivia Reynolds)",
+        "description": "A criminal escape artist.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jokerz",
+        "name": "Jokerz",
+        "description": "A gang of Joker copycats.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "joker-impostor",
+        "name": "Joker Impostor (Winslow Heath)",
+        "description": "A man who uses Joker venom to spread copycat Jokerz across Gotham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "batman-impostor",
+        "name": "Batman Impostor",
+        "description": "A copycat vigilante during the Impostors arc.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "guardian-bats",
+        "name": "Guardian Bats",
+        "description": "Vigilantes posing as Batman during Impostors.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doctor-kaligari",
+        "name": "Doctor Kaligari",
+        "description": "A villain in the Impostors arc.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dealer",
+        "name": "The Dealer (Etienne Guiborg)",
+        "description": "An auctioneer who runs the Mirror House, selling villains' murder weapons and relics to Gotham's elite.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mirror-house",
+        "name": "The Mirror House",
+        "description": "A secret auction house for criminal artifacts run by the Dealer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "roy-blount",
+        "name": "Roy Blount",
+        "description": "The \"Peter Pan\" child killer from early in James Gordon's Gotham career.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "roadrunner",
+        "name": "Roadrunner (Bixby Rhodes)",
+        "description": "A Gotham drug dealer and gang leader in Hungry City.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tiger-shark",
+        "name": "Tiger Shark",
+        "description": "A pirate and smuggler working out of Gotham's harbor.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lord-death-man",
+        "name": "Lord Death Man",
+        "description": "A Japanese villain who seemingly cannot stay dead.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doctor-dedalus",
+        "name": "Doctor Dedalus (Otto Netz)",
+        "description": "A Nazi scientist and Leviathan figure behind the Batman Incorporated plot; father of Spyral.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "peacock",
+        "name": "Peacock (Sasha Lo)",
+        "description": "A martial artist from the Far East who allies with Batman in Eye of the Beholder.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tam-fox",
+        "name": "Tam Fox",
+        "description": "Lucius Fox's daughter, who works at Wayne Enterprises.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bat-cow",
+        "name": "Bat-Cow",
+        "description": "The cow Damian rescued and adopted as a pet.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gentleman-ghost",
+        "name": "Gentleman Ghost (Jim Craddock)",
+        "description": "A ghostly highwayman villain.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "enigma",
+        "name": "Enigma",
+        "description": "A Riddler-inspired criminal who appears with him in Eye of the Beholder and Pieces.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "crusader",
+        "name": "The Crusader",
+        "description": "A zealot vigilante who targets Gotham's sinners in Judgment on Gotham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "diamond-jack",
+        "name": "Diamond Jack",
+        "description": "A crime boss who backs a Gotham power grab in Pieces.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "saturn-club",
+        "name": "Saturn Club",
+        "description": "A secret society of wealthy Gotham thrill-seekers who hunt Batman and Robin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "deacon-blackfire",
+        "name": "Deacon Blackfire",
+        "description": "A cult leader who once took over Gotham's underground; returns from beneath Arkham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lock-up",
+        "name": "Lock-Up",
+        "description": "A vigilante jailer who imprisons criminals in his own prison.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "signalman",
+        "name": "Signalman",
+        "description": "A symbol-themed criminal working with Cluemaster.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jokers-daughter",
+        "name": "Joker's Daughter (Duela Dent)",
+        "description": "A Joker-obsessed villain who wears his severed face.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-lion",
+        "name": "The Lion (Leo Leone)",
+        "description": "Carmine Falcone's enforcer in the gang war.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ten-eyed-man",
+        "name": "Ten-Eyed Man (Philip Reardon)",
+        "description": "A man who sees through his fingertips.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "architect",
+        "name": "The Architect (Zachary Gate)",
+        "description": "A descendant of Gotham's founding builders who turns the city's structures into weapons.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ratcatcher",
+        "name": "Ratcatcher (Otis Flannegan)",
+        "description": "A villain who controls an army of rats.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "prankster",
+        "name": "Prankster",
+        "description": "A gag-themed criminal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doctor-darrk",
+        "name": "Doctor Darrk",
+        "description": "A League of Assassins operative.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "psycho-pirate",
+        "name": "Psycho-Pirate (Roger Hayden)",
+        "description": "A villain who controls emotions with the Medusa Mask.",
+        "publisherId": "dc"
+    },{
+        "id": "captain-stingaree",
+        "name": "Captain Stingaree (Karl Courtney)",
+        "description": "A pirate-themed criminal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "colonel-blimp",
+        "name": "Colonel Blimp",
+        "description": "An airship-flying criminal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jewelee",
+        "name": "Jewelee",
+        "description": "A jewel thief, one of Batman's Suicide Squad recruits.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "punch",
+        "name": "Punch",
+        "description": "Jewelee's partner, one of Batman's Suicide Squad recruits.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "film-freak",
+        "name": "Film Freak (Burt Weston)",
+        "description": "A movie-obsessed criminal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gorilla-boss",
+        "name": "Gorilla Boss",
+        "description": "A gangster whose brain was put in a gorilla's body.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mad-monk",
+        "name": "Mad Monk",
+        "description": "A vampire cult leader.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "zebra-man",
+        "name": "Zebra-Man (Jake Baker)",
+        "description": "A criminal with magnetic powers.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doctor-double-x",
+        "name": "Doctor Double X (Simon Ecks)",
+        "description": "A scientist who creates an energy duplicate of himself.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "maxie-zeus",
+        "name": "Maxie Zeus",
+        "description": "A crime boss who believes he is the Greek god Zeus.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "crazy-quilt",
+        "name": "Crazy Quilt",
+        "description": "A color-obsessed criminal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "knockout",
+        "name": "Knockout",
+        "description": "A super-strong former Female Fury.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "silversword",
+        "name": "Silversword (Arnold Kaua)",
+        "description": "A super-powered criminal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "phantom-pharaoh",
+        "name": "Phantom Pharaoh",
+        "description": "A minor costumed criminal.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "victoria-october",
+        "name": "Victoria October",
+        "description": "A scientist and expert on monsters and the occult who helps Batman's team against Ascalon and later works with Clayface.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "glory-griffin",
+        "name": "Glory Griffin",
+        "description": "A woman disfigured during one of Batman's battles who blames him for it. After being cured, she sides with the Bat-family.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-colony",
+        "name": "The Colony",
+        "description": "A paramilitary unit modeled on Batman's methods, created by Jake Kane to wage war on Gotham's crime.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-general",
+        "name": "The General",
+        "description": "Ulysses Hadrian Armstrong, a teenage military prodigy who aligns with the Colony and later the Brother Eye plot.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mr-oz",
+        "name": "Mr. Oz",
+        "description": "Jor-El, Superman's father, who secretly observes and abducts heroes during the Rebirth era.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "victim-syndicate",
+        "name": "The Victim Syndicate",
+        "description": "A group of people scarred by Batman's battles who seek revenge on him and his allies.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "first-victim",
+        "name": "The First Victim",
+        "description": "The masked leader of the Victim Syndicate, hurt in one of Batman's earliest fights.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "madame-crow",
+        "name": "Madame Crow",
+        "description": "Abigail O'Shay, a Victim Syndicate member scarred by one of Batman's past battles.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mr-noxious",
+        "name": "Mr. Noxious",
+        "description": "Guy Mandrake, a Victim Syndicate member who exhales toxic gas after being caught in one of Batman's fights.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mudface",
+        "name": "Mudface",
+        "alterEgoOf": "glory-griffin",
+        "description": "Glory Griffin's identity in the Victim Syndicate, with clay-like powers from a Clayface incident.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mute",
+        "name": "Mute",
+        "description": "Virgil Myers, a silent Victim Syndicate member injured in one of Batman's past battles.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "brother-eye",
+        "name": "Brother Eye",
+        "description": "A future AI satellite system that tries to create the Batman of Tomorrow's dark future.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lord-shokka",
+        "name": "Lord Shokka",
+        "description": "A villain seen in the Batmen Eternal arc.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "omac",
+        "name": "OMAC Units",
+        "description": "Cyborg soldiers controlled by Brother Eye.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "karma",
+        "name": "Karma",
+        "description": "Sebastian Ives, a childhood friend of Bruce Wayne turned vigilante who targets the Outsiders.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "arkham-knight",
+        "name": "Arkham Knight",
+        "description": "Astrid Arkham, the daughter of an Arkham inmate who seeks revenge on Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "knights-of-the-sun",
+        "name": "Knights of the Sun",
+        "description": "An ancient order of warriors that serves the Arkham Knight.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "anton-arcane",
+        "name": "Anton Arcane",
+        "description": "A sorcerer and enemy of Swamp Thing who commands the Un-Men.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "un-men",
+        "name": "Un-Men",
+        "description": "Anton Arcane's grotesque monster servants.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "nigel-walker",
+        "name": "Nigel Walker",
+        "description": "A killer hunted by Batman and the Spectre in Tomasi's Detective Comics.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gunsmith",
+        "name": "Gunsmith (Douglas Worth)",
+        "description": "An arms dealer and one of the Designer's assassins.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mister-teeth",
+        "name": "Mister Teeth",
+        "description": "A hired killer introduced in Their Dark Designs.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "designer",
+        "name": "The Designer",
+        "description": "A mastermind who once planned crimes for Batman's greatest villains.",
+        "publisherId": "dc"
+    },
+    
+    {
+        "id": "the-mirror",
+        "name": "The Mirror",
+        "description": "A vigilante killer who targets criminals who escape justice, in Tomasi's Detective Comics.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "simon-saint",
+        "name": "Simon Saint",
+        "description": "The head of Saint Industries who creates the Magistrate program.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "hue-vile",
+        "name": "Hue Vile",
+        "description": "A villain who spreads parasites through Gotham in Tamaki's Detective Comics.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gardener",
+        "name": "The Gardener (Bella Garten)",
+        "description": "A botanist who works with Poison Ivy.",
+        "publisherId": "dc"
+    },
+    
+    {
+        "id": "peacekeeper-01",
+        "name": "Peacekeeper-01 (Sean Mahoney)",
+        "description": "An augmented Magistrate soldier.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "magistrate",
+        "name": "The Magistrate",
+        "description": "Simon Saint's anti-vigilante surveillance and security program.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-seer",
+        "name": "The Seer (Kira Kosov)",
+        "description": "A digital propagandist who spreads fear for the Magistrate.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "nero-xix",
+        "name": "Nero XIX (Roy Dowd)",
+        "description": "A Magistrate operative who targets Mayor Nakano.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "abyss",
+        "name": "Abyss",
+        "description": "A mysterious figure who can manipulate darkness, introduced in Williamson's Batman run.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "siphon",
+        "name": "Siphon (Manuel Carlito)",
+        "description": "A villain held at Arkham Tower in Tamaki's Detective Comics.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "phobia",
+        "name": "Phobia (Angela Hawkins III)",
+        "description": "A villain who can induce fear.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "failsafe",
+        "name": "Failsafe",
+        "description": "A robot Batman built in secret to stop himself if he ever crossed the line.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "arzen-orgham",
+        "name": "Prince Arzen Orgham",
+        "description": "The heir to the Orgham family, an old Gotham dynasty of demon-bound soldiers in Gotham Nocturne.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "maestro",
+        "name": "Maestro (Payne Cardine)",
+        "description": "A mysterious composer tied to the Orghams' plans in Gotham Nocturne.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "red-mask",
+        "name": "Red Mask (Darwin Halliday)",
+        "description": "The ruler of an alternate Gotham's underworld, who is that world's Joker.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "barbatos",
+        "name": "Barbatos",
+        "description": "An ancient bat-god demon tied to Batman's origins.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "black-alice",
+        "name": "Black Alice (Lori Zechlin)",
+        "description": "A teenager who can borrow other magic users' powers.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "deadeye",
+        "name": "Deadeye (Archie Waller)",
+        "description": "A marksman working with Amanda Waller's forces during Absolute Power.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "asema",
+        "name": "Asema (Evelyn Scott)",
+        "description": "A serial killer with ties to Thomas Wayne's past, in Mercy of the Father.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "elixir",
+        "name": "Elixir",
+        "description": "The leader of a criminal operation targeting Gotham in Tom Taylor's Detective Comics.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "silence",
+        "name": "Silence",
+        "description": "Hush's new ally in H2SH.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "the-creeps",
+        "name": "The Creeps",
+        "description": "A gang that Batman faces at the start of Matt Fraction's run.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lion-kingsford",
+        "name": "The Lion (Leo Kingsford)",
+        "description": "A villain whose fear-removing infection threatens Gotham in The Courage That Kills.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "calculator",
+        "name": "The Calculator (Noah Kuttler)",
+        "description": "An information broker for supervillains.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "minotaur",
+        "name": "The Minotaur",
+        "description": "A villain linked to the Torus organization in Matt Fraction's Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "tozuki-crime-family",
+        "name": "Tozuki Crime Family",
+        "description": "A crime family that operates in Gotham in Matt Fraction's Batman.",
+        "publisherId": "dc"
+    },
+    {
         "id": "erin-mckillen",
         "name": "Erin Mckillen",
         "description": "Head of the McKillen Crime Family, a faction of the Irish Mob in Gotham City.",
@@ -2677,6 +4929,12 @@
         "id": "alfred-stryker",
         "name": "Alfred Stryker",
         "description": "First ever villain in a Batman comic. Who is promptly killed by Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bludhaven-pd",
+        "name": "Bludhaven Police Department",
+        "description": "The police department of Bludhaven.",
         "publisherId": "dc"
     },
     {
@@ -2704,15 +4962,118 @@
         "publisherId": "dc"
     },
     {
+        "id": "us-marines",
+        "name": "U.S. Marines",
+        "description": "The ground-based branch of the United States Armed Forces in the DC Universe.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "checkmate",
+        "name": "Checkmate",
+        "description": "A subdivision of Task Force X created by Amanda Waller created as an intelligence agency.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "david-said",
+        "name": "David Said",
+        "description": "A member of Checkmate.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jessica-midnight",
+        "name": "Jessica Midnight",
+        "description": "A member of Checkmate.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "clark-Kent",
+        "name": "Clark Kent",
+        "description": "Kal-El, the last son of Krypton. After the destruction of his planet Krypton, he is sent to Earth and raised by Jonathan and Martha Kent to become greatest hero of the DC Universe. Works as a reporter for the Daily Planet in Metropolis.",
+        "publisherId": "dc"
+    },
+    {
         "id": "superman",
         "name": "Superman",
-        "description": "Kal El. Clark Kent. The Man of Tomorrow. After the destruction of his home planet Krypton, he is sent to Earth and raised to become greatest hero of the DC Universe.",
+        "alterEgoOf": "clark-kent",
+        "description": "The Man of Tomorrow.",
         "publisherId": "dc"
     },
     {
         "id": "superman-31",
         "name": "Superman (Earth-31)",
         "description": "The Earth-31 Man of Steel, now a covert instrument of the U.S. government. Sent to bring Batman down, leading to their legendary final battle in Crime Alley.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lois-lane",
+        "name": "Lois Lane",
+        "description": "A reporter for the Daily Planet in Metropolis and Superman's love interest and eventual wife.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lana-lang",
+        "name": "Lana Lang",
+        "description": "A student at Metropolis High School and a love interest of Clark Kent during his early years.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jimmy-olsen",
+        "name": "Jimmy Olsen",
+        "description": "A photographer for the Daily Planet in Metropolis and the self-proclaimed 'Superman's Pal'.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "perry-white",
+        "name": "Perry White",
+        "description": "The editor-in-chief of the Daily Planet in Metropolis.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kat-grant",
+        "name": "Kat Grant",
+        "description": "A reporter for the Daily Planet in Metropolis who works in the gossip column.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "superboy-kon",
+        "name": "Superboy (Kon-El / Conner Kent)",
+        "description": "The genetic clone of both Superman and Lex Luthor, Kon El.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "supergirl-kara",
+        "name": "Supergirl (Kara Zor-El / Linda Kara Danvers)",
+        "description": "Kara Zor-El, Superman's cousin.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "power-girl",
+        "name": "Power Girl",
+        "description": "A version of Kara Zor-L from Earth 2, afte Crisis on Infinite Earths she was stuck on Earth Prime.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "new-super-man",
+        "name": "New Super-Man (Kong Kenan)",
+        "description": "China's Superman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "saturn-girl",
+        "name": "Saturn Girl (Imra Ardeen)",
+        "description": "A telepath from the 31st-century Legion of Super-Heroes, held in Arkham.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "krypto",
+        "name": "Krypto",
+        "description": "Superman's loyal dog and companion.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bizarro",
+        "name": "Bizarro",
+        "description": "An imperfect duplicate of Superman.",
         "publisherId": "dc"
     },
     {
@@ -2764,6 +5125,24 @@
         "publisherId": "dc"
     },
     {
+        "id": "sam-lane",
+        "name": "General Sam Lane",
+        "description": "A U.S. Army general and Lois Lane's father.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "doomsday",
+        "name": "Doomsday",
+        "description": "A nearly unstoppable Kryptonian monster famous for killing Superman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "amazo",
+        "name": "Amazo",
+        "description": "A sentient robot created by Professor Ivo that can absorb and mimic the powers of others.",
+        "publisherId": "dc"
+    },
+    {
         "id": "wonder-woman",
         "name": "Wonder Woman",
         "alterEgoOf": "diana-prince",
@@ -2801,9 +5180,81 @@
         "publisherId": "dc"
     },
     {
-        "id": "flash",
-        "name": "Flash",
+        "id": "wonder-girl-donna",
+        "name": "Wonder-Girl (Donna Troy)",
+        "description": "Formely Wonder Girl. Donna Troy is a founding member of the Teen Titans and has been through numerous iterations of the team.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "wonder-girl-cassie",
+        "name": "Wonder-Girl (Cassie Sandsmark)",
+        "description": "A member of the Teen Titans and the daughter of the superhero Hawkgirl.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "barry-allen",
+        "name": "Barry Allen",
         "description": "His name is Barry Allen, and he's the fastest man alive.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "flash-barry",
+        "name": "Flash (Barry Allen)",
+        "alterEgoOf": "barry-allen",
+        "description": "His name is Barry Allen, and he's the fastest man alive.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "wally-west",
+        "name": "Wally West",
+        "description": "His name is Wally West, and he's the fastest man alive.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kid-flash-wally",
+        "name": "Kid Flash (Wally West)",
+        "alterEgoOf": "wally-west",
+        "description": "His name is Wally West, and he's the fastest man alive.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "flash-wally",
+        "name": "Flash (Wally West)",
+        "alterEgoOf": "wally-west",
+        "description": "His name is Wally West, and he's the fastest man alive.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jay-garrick",
+        "name": "Jay Garrick",
+        "description": "Alter Ego of the Golden Age Flash Jay Garrick.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "flash-garrick",
+        "name": "Flash (Jay Garrick)",
+        "alterEgoOf": "jay-garrick",
+        "description": "The first Flash and a founding member of the Justice Society of America.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "bart-allen",
+        "name": "Bart Allen",
+        "description": "The grandson of Barry Allen from the 30th Century.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "impulse",
+        "name": "Impulse",
+        "alterEgoOf": "bart-allen",
+        "description": "Adopts the identity of Impulse once he travels to the present day.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "kid-flash-bart",
+        "name": "Kid Flash (Bart Allen)",
+        "alterEgoOf": "bart-allen",
+        "description": "As Bart got older, he decided to become the new Kid Flash.",
         "publisherId": "dc"
     },
     {
@@ -2813,8 +5264,45 @@
         "publisherId": "dc"
     },
     {
+        "id": "reverse-flash",
+        "name": "Reverse-Flash (Eobard Thawne)",
+        "description": "The Flash's time-travelling archenemy.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gorilla-grodd",
+        "name": "Gorilla Grodd",
+        "description": "A telepathic super-intelligent gorilla.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "captain-boomerang",
+        "name": "Captain Boomerang",
+        "description": "Digger Harkness, a master of boomerang-based weaponry, recurring villain and part of Flash's Rogues.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "trickster-II",
+        "name": "Trickster II",
+        "description": "Axel Walker, an upper middle class kid who stumbles upon the original Trickster's gadgets and adopts the identity.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "iris-west",
+        "name": "Iris West",
+        "description": "A journalist and the Flash's wife.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "oliver-green",
+        "name": "Oliver Green",
+        "description": "Oliver Queen.",
+        "publisherId": "dc"
+    },
+    {
         "id": "green-arrow",
-        "name": "Green Arrow",
+        "name": "Green Arrow (Oliver Queen)",
+        "alterEgoOf": "oliver-green",
         "description": "Oliver Queen.",
         "publisherId": "dc"
     },
@@ -2825,9 +5313,66 @@
         "publisherId": "dc"
     },
     {
+        "id": "roy-harper",
+        "name": "Roy Harper",
+        "description": "A former member of the Teen Titans and a skilled archer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "speedy",
+        "name": "Speedy",
+        "alterEgoOf": "roy-harper",
+        "description": "A former member of the Teen Titans and a skilled archer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "red-arrow",
+        "name": "Red Arrow",
+        "alterEgoOf": "roy-harper",
+        "description": "A former member of the Teen Titans and a skilled archer.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "arsenal",
+        "name": "Arsenal (Roy Harper)",
+        "description": "Green Arrow's former partner and Red Hood's teammate in the Outlaws.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "arrowette",
+        "name": "Arrowette",
+        "description": "Cisse King-Jones, daughter of former Olymic level archer and Star City reporter.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "dinah-lance",
+        "name": "Dinah Lance",
+        "description": "Daugther of the original Black Canary.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "black-canary-lance",
+        "name": "Black Canary (Dinah Lance)",
+        "alterEgoOf": "dinah-lance",
+        "description": "Inspired by her mother, she picks up the mantle of Black Canary and became one of DC's most iconic female heroes.",
+        "publisherId": "dc"
+    },
+    {
         "id": "aquaman",
         "name": "Aquaman",
         "description": "Arthur Curry, half Human / half Atlantian. After reconciling his Atlanian heritage, he becomes the King of Atlantis.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lagoonboy",
+        "name": "Lagoon Boy",
+        "description": "A young hero from the underwater city of Atlantis.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mera",
+        "name": "Mera",
+        "description": "Queen of Atlantis and Aquaman's wife.",
         "publisherId": "dc"
     },
     {
@@ -2859,27 +5404,52 @@
     {
         "id": "kyle-rayner",
         "name": "Kyle Rayner",
-        "alterEgoOf": "lantern-kyle",
         "description": "Struggling artist Kyle Rayner, who after the annihilation of most of the Green Lantern Corps and Guardians, was found by the last Guardian Ganthet and chosen to be the new Green Lantern.",
         "publisherId": "dc"
     },
     {
         "id": "lantern-kyle",
         "name": "Green Lantern (Kyle Rayner)",
+        "alterEgoOf": "kyle-rayner",
         "description": "After being chosen by Ganthet, Rayner takes up the mantle of the Green Lantern and becomes a superhero.",
         "publisherId": "dc"
     },
     {
         "id": "guy-gardner",
         "name": "Guy Gardner",
-        "alterEgoOf": "lantern-guy",
-        "description": ".",
+        "description": "Former Gym Teacher who was actually second in line to receive the Green Lantern ring after Hal Jordan.",
         "publisherId": "dc"
     },
     {
         "id": "lantern-guy",
         "name": "Green Lantern (Guy Gardner)",
-        "description": ".",
+        "alterEgoOf": "lantern-guy",
+        "description": "After being chosen by the Guardians, Gardner takes up the mantle of the Green Lantern and becomes a superhero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "alan-scott",
+        "name": "Alan Scott",
+        "description": "The original Green Lantern, a member of the Justice Society of America.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lantern-alan-scott",
+        "name": "Green Lantern (Alan Scott)",
+        "alterEgoOf": "alan-scott",
+        "description": "The original Green Lantern, a member of the Justice Society of America.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lantern-cruz",
+        "name": "Green Lantern (Jessica Cruz)",
+        "description": "A Green Lantern of Earth and Justice League member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "lantern-baz",
+        "name": "Green Lantern (Simon Baz)",
+        "description": "A Green Lantern of Earth and Justice League member.",
         "publisherId": "dc"
     },
     {
@@ -2895,9 +5465,148 @@
         "publisherId": "dc"
     },
     {
+        "id": "red-tornado",
+        "name": "Red Tornado",
+        "description": "A android superhero with the ability to fly and shoot energy blasts.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "black-lightning",
+        "name": "Black Lightning",
+        "description": "Jefferson Pierce, an electricity-powered hero and teacher who trains Batman's new Outsiders.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "mister-miracle-thaddeus",
+        "name": "Mister Miracle (Thaddeus Brown)",
+        "description": "The original Mister Miracle, a Golden Age escape artist who trained a young Bruce Wayne.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "elongated-man",
+        "name": "Elongated Man",
+        "description": "Ralph Dibny, a stretchable hero and fellow detective.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "hawkman",
+        "name": "Hawkman",
+        "description": "Carter Hall, the reincarnated winged warrior and archaeologist.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "hawkgirl",
+        "name": "Hawkgirl (Kendra Saunders)",
+        "description": "A reincarnated winged warrior and Justice League member.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "captain-atom",
+        "name": "Captain Atom (Nathaniel Adam)",
+        "description": "A soldier turned quantum-powered hero.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "atom-ray",
+        "name": "The Atom (Ray Palmer)",
+        "description": "A scientist who can shrink himself to subatomic size.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gotham-hank",
+        "name": "Gotham (Hank Clover)",
+        "description": "A Superman-level hero who debuts in Gotham alongside his sister, then turns on Batman.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gotham-girl",
+        "name": "Gotham Girl (Claire Clover)",
+        "description": "Hank Clover's sister, a powered hero whose abilities shorten her life.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "question-vic-sage",
+        "name": "The Question (Vic Sage)",
+        "description": "A faceless investigative vigilante.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "ted-kord",
+        "name": "Ted Kord",
+        "description": "Millionare and Owner of Kord Industries",
+        "publisherId": "dc"
+    },
+    {
+        "id": "blue-beetle-ted",
+        "name": "Blue Beetle (Ted Kord)",
+        "alterEgoOf": "ted-kord",
+        "description": ".",
+        "publisherId": "dc"
+    },
+    {
+        "id": "booster-gold",
+        "name": "Booster Gold",
+        "description": "A time-travelling hero from the 25th century who hunts Bruce across time with Superman and Green Lantern.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "skeets",
+        "name": "Skeets",
+        "description": "Booster Gold's robot companion.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "rip-hunter",
+        "name": "Rip Hunter",
+        "description": "A time master who helps track Bruce across time.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "anthro",
+        "name": "Anthro",
+        "description": "The first boy on Earth, a caveman Bruce meets at the start of his trip through time.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jonah-hex",
+        "name": "Jonah Hex",
+        "description": "A scarred Old West bounty hunter.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "metron",
+        "name": "Metron",
+        "description": "A New God and explorer who rides the Mobius Chair.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "vandal-savage",
+        "name": "Vandal Savage",
+        "description": "An immortal caveman villain Bruce meets in prehistory and the Old West.",
+        "publisherId": "dc"
+    },
+    {
         "id": "black-adam",
         "name": "Black Adam",
         "description": "Teth Adam, a former champion of the wizard Shazam who becomes corrupted by his power and seeks to conquer the world.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "count-vertigo",
+        "name": "Count Vertigo",
+        "description": "A member of the Vlatavan Royal Family. Becomes a supervillain for Green Arrow and Black Canary.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "captain-nazi",
+        "name": "Captain Nazi",
+        "description": "A German super-solider and enemy of Shazam/Captain Marvel.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "hyena",
+        "name": "Hyena",
+        "description": "A supervillain and enemy of Firestorm.",
         "publisherId": "dc"
     },
     {
@@ -2910,6 +5619,18 @@
         "id": "bronze-tiger",
         "name": "Bronze Tiger",
         "description": "Ben Turner, an expert martial artist and killer for the League of Assassins. Eventually turned superhero and worked for the likes of the Justice League and Suicide Squad.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "katana",
+        "name": "Katana (Tatsu Yamashiro)",
+        "description": "A swordswoman whose blade holds the souls of its victims.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "geo-force",
+        "name": "Geo-Force (Brion Markov)",
+        "description": "A Markovian prince with earth-manipulating powers, former Outsider.",
         "publisherId": "dc"
     },
     {
@@ -2949,9 +5670,76 @@
         "publisherId": "dc"
     },
     {
+        "id": "jim-corrigan",
+        "name": "Jim Corrigan (The Spectre)",
+        "description": "A Gotham detective bonded to the Spectre, the spirit of vengeance.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "spectre",
+        "name": "The Spectre (Jim Corrigan)",
+        "description": "The spirit of God's vengeance, bonded to Gotham police detective Jim Corrigan",
+        "publisherId": "dc"
+    },
+    {
+        "id": "john-constantine",
+        "name": "John Constantine",
+        "description": "A con-man occultist.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "swamp-thing",
+        "name": "Swamp Thing (Alec Holland)",
+        "description": "The plant elemental guardian of the Green.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "zatanna",
+        "name": "Zatanna Zatara",
+        "description": "A powerful sorceress with the ability to cast spells by saying them backwards.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "jason-blood",
+        "name": "Jason Blood",
+        "description": "Expert in occult and supernatural matters, bonded with the demon Etrigan.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "etrigan",
+        "name": "Etrigan",
+        "alterEgoOf": "jason-blood",
+        "description": "A demon bound to Jason Blood, possessing great strength and combat skills. Always rhymes his speech.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "gentle-man",
+        "name": "The Gentle Man (Julian)",
+        "description": "An immortal knight who guards the gate of Gehenna.",
+        "publisherId": "dc"
+    },
+    {
         "id": "frankenstein",
         "name": "Frankenstein",
         "description": "DC comics version of Frankenstein's Monster. Is an Agent of S.H.A.D.E.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "secret-dc",
+        "name": "Secret",
+        "description": "Greta Hayes was murdered by her brother Billy, the villain Harm. She is somewhat of ghost stuck on Earth.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "amanda-waller",
+        "name": "Amanda Waller",
+        "description": "Strategist, master manipulator, leader and founder of ARGUS. Leader and coordinator of Task Force X: The Suicide Squad.",
+        "publisherId": "dc"
+    },
+    {
+        "id": "suicide-squad",
+        "name": "Suicide Squad (Task Force X)",
+        "description": "Amanda Waller's team of convicts sent on deadly missions.",
         "publisherId": "dc"
     },
     {

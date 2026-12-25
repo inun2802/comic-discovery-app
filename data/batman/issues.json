@@ -2657,31 +2657,6 @@
         "isMajorCrossover": true,
         "isKeyIssue": true
     },
-
-
-
-
-
-    {
-        "id": "nml-collectors-1",
-        "seriesId": "batman-no-mans-land",
-        "issueNumber": "collectors-1",
-        "title": "No Man's Land Collector's Edition #1",
-        "releaseDate": "1999-01-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": true,
-        "isKeyIssue": true
-    },
-    {
-        "id": "nml-gallery-1",
-        "seriesId": "batman-no-mans-land-gallery",
-        "issueNumber": "1",
-        "title": "No Man's Land Gallery #1 (pinup gallery)",
-        "releaseDate": "1999-08-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": true,
-        "isKeyIssue": true
-    },
     {
         "id": "young-justice-nml-1",
         "seriesId": "young-justice-special",
@@ -2752,9 +2727,6 @@
         "isMajorCrossover": true,
         "isKeyIssue": true
     },
-
-
-    
     {
         "id": "azrael-58",
         "seriesId": "azrael-agent-of-the-bat",
@@ -2855,6 +2827,9 @@
         "isMajorCrossover": true,
         "isKeyIssue": true
     },
+
+
+    
     {
         "id": "sotb-89",
         "seriesId": "batman-shadow",
@@ -3186,6 +3161,7 @@
         "isMajorCrossover": true,
         "isKeyIssue": true
     },
+    
     {
         "id": "tenc-adventure-1",
         "seriesId": "batman-10-cent-adventure",
@@ -3246,6 +3222,7 @@
         "isMajorCrossover": true,
         "isKeyIssue": true
     },
+    
     {
         "id": "robin2-98",
         "seriesId": "robin-vol2",
@@ -4166,6 +4143,7 @@
         "isMajorCrossover": false,
         "isKeyIssue": true
     },
+    
     {
         "id": "bat1-663",
         "seriesId": "batman-vol1",
@@ -4461,6 +4439,7 @@
         "isMajorCrossover": false,
         "isKeyIssue": true
     },
+    
     {
         "id": "bat1-682",
         "seriesId": "batman-vol1",
@@ -5022,6 +5001,16 @@
         "isKeyIssue": true
     },
     {
+        "id": "bat1-686",
+        "seriesId": "batman-vol1",
+        "issueNumber": "686",
+        "title": "Whatever Happened to the Caped Crusader? Part 1",
+        "releaseDate": "2009-02-11",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
         "id": "bat1-687",
         "seriesId": "batman-vol1",
         "issueNumber": "687",
@@ -5247,6 +5236,106 @@
         "issueNumber": "703",
         "title": "The Great Escape",
         "releaseDate": "2010-09-09",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-704",
+        "seriesId": "batman-vol1",
+        "issueNumber": "704",
+        "title": "Eye of the Beholder, Part One: Hear No Evil",
+        "releaseDate": "2010-11-17",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-705",
+        "seriesId": "batman-vol1",
+        "issueNumber": "705",
+        "title": "Eye of the Beholder, Part Two: See No Evil",
+        "releaseDate": "2010-12-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-706",
+        "seriesId": "batman-vol1",
+        "issueNumber": "706",
+        "title": "Eye of the Beholder, Part Three: Speak No Evil",
+        "releaseDate": "2011-01-19",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-707",
+        "seriesId": "batman-vol1",
+        "issueNumber": "707",
+        "title": "Eye of the Beholder, Conclusion: The Evil Within",
+        "releaseDate": "2011-02-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-708",
+        "seriesId": "batman-vol1",
+        "issueNumber": "708",
+        "title": "Judgment on Gotham, Part One: One Good Man",
+        "releaseDate": "2011-03-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-709",
+        "seriesId": "batman-vol1",
+        "issueNumber": "709",
+        "title": "Judgment on Gotham, Conclusion: Secret Sin",
+        "releaseDate": "2011-04-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-710",
+        "seriesId": "batman-vol1",
+        "issueNumber": "710",
+        "title": "Pieces, Part One: Lost",
+        "releaseDate": "2011-05-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-711",
+        "seriesId": "batman-vol1",
+        "issueNumber": "711",
+        "title": "Pieces, Part Two: The Long Way Back",
+        "releaseDate": "2011-06-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-712",
+        "seriesId": "batman-vol1",
+        "issueNumber": "712",
+        "title": "Pieces, Part Three: Gilded Lily",
+        "releaseDate": "2011-07-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat1-713",
+        "seriesId": "batman-vol1",
+        "issueNumber": "713",
+        "title": "Storybook Endings",
+        "releaseDate": "2011-08-17",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -5967,6 +6056,26 @@
         "isKeyIssue": true
     },
     {
+        "id": "bnr2-13",
+        "seriesId": "batman-and-robin-vol2",
+        "issueNumber": "13",
+        "title": "Eclipsed",
+        "releaseDate": "2012-10-10",
+        "universe": "New 52",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bnr2-14",
+        "seriesId": "batman-and-robin-vol2",
+        "issueNumber": "14",
+        "title": "Devoured",
+        "releaseDate": "2012-11-14",
+        "universe": "New 52",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
         "id": "bat2-14",
         "seriesId": "batman-vol2",
         "issueNumber": "14",
@@ -6062,6 +6171,16 @@
         "issueNumber": "16",
         "title": "Emperor Penguin Part 4",
         "releaseDate": "2013-02-01",
+        "universe": "New 52",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bnr2-17",
+        "seriesId": "batman-and-robin-vol2",
+        "issueNumber": "17",
+        "title": "Life Is But a Dream",
+        "releaseDate": "2013-02-13",
         "universe": "New 52",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -6274,6 +6393,26 @@
         "releaseDate": "2013-07-17",
         "universe": "New 52",
         "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "robin-rises-omega-1",
+        "seriesId": "robin-rises-omega",
+        "issueNumber": "1",
+        "title": "Robin Rises, Part 1: Red Dawn: Omega",
+        "releaseDate": "2014-07-16",
+        "universe": "New 52",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "robin-rises-alpha-1",
+        "seriesId": "robin-rises-alpha",
+        "issueNumber": "1",
+        "title": "Robin Rises, Part 7: Alpha",
+        "releaseDate": "2014-12-24",
+        "universe": "New 52",
+        "isMajorCrossover": true,
         "isKeyIssue": true
     },
     {
@@ -6667,6 +6806,16 @@
         "isKeyIssue": true
     },
     {
+        "id": "bet-21",
+        "seriesId": "batman-eternal",
+        "issueNumber": "21",
+        "title": "Ten Forty-Eight",
+        "releaseDate": "2014-08-27",
+        "universe": "New 52",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
         "id": "bat2-34",
         "seriesId": "batman-vol2",
         "issueNumber": "34",
@@ -6817,6 +6966,16 @@
         "isKeyIssue": true
     },
     {
+        "id": "bet-36",
+        "seriesId": "batman-eternal",
+        "issueNumber": "36",
+        "title": "Collateral Damage",
+        "releaseDate": "2014-12-10",
+        "universe": "New 52",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
         "id": "bnr2-37",
         "seriesId": "batman-and-robin-vol2",
         "issueNumber": "37",
@@ -6912,6 +7071,16 @@
         "issueNumber": "39",
         "title": "Endgame Part 5",
         "releaseDate": "2015-02-25",
+        "universe": "New 52",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bet-48",
+        "seriesId": "batman-eternal",
+        "issueNumber": "48",
+        "title": "Level Up",
+        "releaseDate": "2015-03-04",
         "universe": "New 52",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7226,12 +7395,14 @@
         "isMajorCrossover": false,
         "isKeyIssue": true
     },
+
+
     {
         "id": "bat3-1",
         "seriesId": "batman-vol3",
         "issueNumber": "1",
-        "title": "I Am Gotham Part 1",
-        "releaseDate": "2016-08-01",
+        "title": "I Am Gotham, Part One",
+        "releaseDate": "2016-06-15",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7240,18 +7411,849 @@
         "id": "bat3-2",
         "seriesId": "batman-vol3",
         "issueNumber": "2",
-        "title": "I Am Gotham Part 2",
-        "releaseDate": "2016-08-01",
+        "title": "I Am Gotham, Part Two",
+        "releaseDate": "2016-07-06",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
     },
     {
+        "id": "bat3-3",
+        "seriesId": "batman-vol3",
+        "issueNumber": "3",
+        "title": "I Am Gotham, Part Three",
+        "releaseDate": "2016-07-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-4",
+        "seriesId": "batman-vol3",
+        "issueNumber": "4",
+        "title": "I Am Gotham, Part Four",
+        "releaseDate": "2016-08-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-5",
+        "seriesId": "batman-vol3",
+        "issueNumber": "5",
+        "title": "I Am Gotham, Part Five",
+        "releaseDate": "2016-08-17",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-6",
+        "seriesId": "batman-vol3",
+        "issueNumber": "6",
+        "title": "I Am Gotham, Epilogue",
+        "releaseDate": "2016-09-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-7",
+        "seriesId": "batman-vol3",
+        "issueNumber": "7",
+        "title": "Night of the Monster Men, Part 1",
+        "releaseDate": "2016-09-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-8",
+        "seriesId": "batman-vol3",
+        "issueNumber": "8",
+        "title": "Night of the Monster Men, Part 4",
+        "releaseDate": "2016-10-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-9",
+        "seriesId": "batman-vol3",
+        "issueNumber": "9",
+        "title": "I Am Suicide, Part One",
+        "releaseDate": "2016-10-19",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-10",
+        "seriesId": "batman-vol3",
+        "issueNumber": "10",
+        "title": "I Am Suicide, Part Two",
+        "releaseDate": "2016-11-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-11",
+        "seriesId": "batman-vol3",
+        "issueNumber": "11",
+        "title": "I Am Suicide, Part Three",
+        "releaseDate": "2016-11-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-12",
+        "seriesId": "batman-vol3",
+        "issueNumber": "12",
+        "title": "I Am Suicide, Part Four",
+        "releaseDate": "2016-12-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-13",
+        "seriesId": "batman-vol3",
+        "issueNumber": "13",
+        "title": "I Am Suicide, Part Five",
+        "releaseDate": "2016-12-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-14",
+        "seriesId": "batman-vol3",
+        "issueNumber": "14",
+        "title": "Rooftops, Part 1 of 2",
+        "releaseDate": "2017-01-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-15",
+        "seriesId": "batman-vol3",
+        "issueNumber": "15",
+        "title": "Rooftops, Part 2 of 2",
+        "releaseDate": "2017-01-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-16",
+        "seriesId": "batman-vol3",
+        "issueNumber": "16",
+        "title": "I Am Bane, Part One",
+        "releaseDate": "2017-02-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-17",
+        "seriesId": "batman-vol3",
+        "issueNumber": "17",
+        "title": "I Am Bane, Part Two",
+        "releaseDate": "2017-02-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-18",
+        "seriesId": "batman-vol3",
+        "issueNumber": "18",
+        "title": "I Am Bane, Part Three",
+        "releaseDate": "2017-03-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-19",
+        "seriesId": "batman-vol3",
+        "issueNumber": "19",
+        "title": "I Am Bane, Part Four",
+        "releaseDate": "2017-03-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-20",
+        "seriesId": "batman-vol3",
+        "issueNumber": "20",
+        "title": "I Am Bane, Part Five",
+        "releaseDate": "2017-04-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-21",
+        "seriesId": "batman-vol3",
+        "issueNumber": "21",
+        "title": "The Button, Part 1",
+        "releaseDate": "2017-04-19",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-22",
+        "seriesId": "batman-vol3",
+        "issueNumber": "22",
+        "title": "The Button, Part 3",
+        "releaseDate": "2017-05-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-23",
+        "seriesId": "batman-vol3",
+        "issueNumber": "23",
+        "title": "The Brave and the Mold",
+        "releaseDate": "2017-05-17",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-24",
+        "seriesId": "batman-vol3",
+        "issueNumber": "24",
+        "title": "Every Epilogue Is a Prelude",
+        "releaseDate": "2017-06-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-25",
+        "seriesId": "batman-vol3",
+        "issueNumber": "25",
+        "title": "The War of Jokes and Riddles, Part One",
+        "releaseDate": "2017-06-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-26",
+        "seriesId": "batman-vol3",
+        "issueNumber": "26",
+        "title": "The War of Jokes and Riddles, Part Two",
+        "releaseDate": "2017-07-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-27",
+        "seriesId": "batman-vol3",
+        "issueNumber": "27",
+        "title": "The Ballad of Kite Man, Part 1",
+        "releaseDate": "2017-07-19",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-28",
+        "seriesId": "batman-vol3",
+        "issueNumber": "28",
+        "title": "The War of Jokes and Riddles, Part 3",
+        "releaseDate": "2017-08-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-29",
+        "seriesId": "batman-vol3",
+        "issueNumber": "29",
+        "title": "The War of Jokes and Riddles, Part 4",
+        "releaseDate": "2017-08-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-30",
+        "seriesId": "batman-vol3",
+        "issueNumber": "30",
+        "title": "The Ballad of Kite Man, Part 2",
+        "releaseDate": "2017-09-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-31",
+        "seriesId": "batman-vol3",
+        "issueNumber": "31",
+        "title": "The War of Jokes and Riddles, Part 5",
+        "releaseDate": "2017-09-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-32",
+        "seriesId": "batman-vol3",
+        "issueNumber": "32",
+        "title": "The War of Jokes and Riddles, Conclusion",
+        "releaseDate": "2017-10-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-33",
+        "seriesId": "batman-vol3",
+        "issueNumber": "33",
+        "title": "The Rules of Engagement, Part 1",
+        "releaseDate": "2017-10-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-34",
+        "seriesId": "batman-vol3",
+        "issueNumber": "34",
+        "title": "The Rules of Engagement, Part 2",
+        "releaseDate": "2017-11-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-35",
+        "seriesId": "batman-vol3",
+        "issueNumber": "35",
+        "title": "The Rules of Engagement, Part 3",
+        "releaseDate": "2017-11-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-36",
+        "seriesId": "batman-vol3",
+        "issueNumber": "36",
+        "title": "Super Friends, Part 1",
+        "releaseDate": "2017-12-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-37",
+        "seriesId": "batman-vol3",
+        "issueNumber": "37",
+        "title": "Super Friends, Part 2",
+        "releaseDate": "2017-12-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-38",
+        "seriesId": "batman-vol3",
+        "issueNumber": "38",
+        "title": "The Origin of Bruce Wayne",
+        "releaseDate": "2018-01-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-39",
+        "seriesId": "batman-vol3",
+        "issueNumber": "39",
+        "title": "Super Friends, Part 3",
+        "releaseDate": "2018-01-17",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-40",
+        "seriesId": "batman-vol3",
+        "issueNumber": "40",
+        "title": "Super Friends, Part 4",
+        "releaseDate": "2018-02-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-41",
+        "seriesId": "batman-vol3",
+        "issueNumber": "41",
+        "title": "Everyone Loves Ivy, Part One",
+        "releaseDate": "2018-02-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-42",
+        "seriesId": "batman-vol3",
+        "issueNumber": "42",
+        "title": "Everyone Loves Ivy, Part Two",
+        "releaseDate": "2018-03-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-43",
+        "seriesId": "batman-vol3",
+        "issueNumber": "43",
+        "title": "Everyone Loves Ivy, Part Three",
+        "releaseDate": "2018-03-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-44",
+        "seriesId": "batman-vol3",
+        "issueNumber": "44",
+        "title": "Bride or Burglar",
+        "releaseDate": "2018-04-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-45",
+        "seriesId": "batman-vol3",
+        "issueNumber": "45",
+        "title": "The Gift, Part 1",
+        "releaseDate": "2018-04-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-46",
+        "seriesId": "batman-vol3",
+        "issueNumber": "46",
+        "title": "The Gift, Part 2",
+        "releaseDate": "2018-05-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-47",
+        "seriesId": "batman-vol3",
+        "issueNumber": "47",
+        "title": "The Gift, Finale",
+        "releaseDate": "2018-05-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-48",
+        "seriesId": "batman-vol3",
+        "issueNumber": "48",
+        "title": "The Best Man, Part 1",
+        "releaseDate": "2018-06-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-49",
+        "seriesId": "batman-vol3",
+        "issueNumber": "49",
+        "title": "The Best Man, Finale",
+        "releaseDate": "2018-06-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-50",
+        "seriesId": "batman-vol3",
+        "issueNumber": "50",
+        "title": "The Wedding of Batman & Catwoman",
+        "releaseDate": "2018-07-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-51",
+        "seriesId": "batman-vol3",
+        "issueNumber": "51",
+        "title": "Cold Days, Part One",
+        "releaseDate": "2018-07-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-52",
+        "seriesId": "batman-vol3",
+        "issueNumber": "52",
+        "title": "Cold Days, Part Two",
+        "releaseDate": "2018-08-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-53",
+        "seriesId": "batman-vol3",
+        "issueNumber": "53",
+        "title": "Cold Days, Part Three",
+        "releaseDate": "2018-08-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-54",
+        "seriesId": "batman-vol3",
+        "issueNumber": "54",
+        "title": "The Better Man",
+        "releaseDate": "2018-09-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-55",
+        "seriesId": "batman-vol3",
+        "issueNumber": "55",
+        "title": "Beasts of Burden, Part 1",
+        "releaseDate": "2018-09-19",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-56",
+        "seriesId": "batman-vol3",
+        "issueNumber": "56",
+        "title": "Beasts of Burden, Part 2",
+        "releaseDate": "2018-10-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-57",
+        "seriesId": "batman-vol3",
+        "issueNumber": "57",
+        "title": "Beasts of Burden, Conclusion",
+        "releaseDate": "2018-10-17",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-58",
+        "seriesId": "batman-vol3",
+        "issueNumber": "58",
+        "title": "The Tyrant Wing, Part 1",
+        "releaseDate": "2018-11-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-59",
+        "seriesId": "batman-vol3",
+        "issueNumber": "59",
+        "title": "The Tyrant Wing, Part 2",
+        "releaseDate": "2018-11-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-60",
+        "seriesId": "batman-vol3",
+        "issueNumber": "60",
+        "title": "The Tyrant Wing, Part 3",
+        "releaseDate": "2018-12-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-61",
+        "seriesId": "batman-vol3",
+        "issueNumber": "61",
+        "title": "Knightmares, Part 1: Suddenly Indeed",
+        "releaseDate": "2018-12-19",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-62",
+        "seriesId": "batman-vol3",
+        "issueNumber": "62",
+        "title": "Knightmares, Part 2: Lost",
+        "releaseDate": "2019-01-09",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-63",
+        "seriesId": "batman-vol3",
+        "issueNumber": "63",
+        "title": "Knightmares, Part 3: Smoke and Mirrors",
+        "releaseDate": "2019-01-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-64",
+        "seriesId": "batman-vol3",
+        "issueNumber": "64",
+        "title": "The Price, Part 1: The Price of Justice",
+        "releaseDate": "2019-02-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-65",
+        "seriesId": "batman-vol3",
+        "issueNumber": "65",
+        "title": "The Price, Part 3: The Price of Vengeance",
+        "releaseDate": "2019-02-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-66",
+        "seriesId": "batman-vol3",
+        "issueNumber": "66",
+        "title": "Knightmares, Part 4: Cat",
+        "releaseDate": "2019-03-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-67",
+        "seriesId": "batman-vol3",
+        "issueNumber": "67",
+        "title": "Knightmares, Part 5: All the Way Down",
+        "releaseDate": "2019-03-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-68",
+        "seriesId": "batman-vol3",
+        "issueNumber": "68",
+        "title": "Knightmares, Part 6: Solitude",
+        "releaseDate": "2019-04-10",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-69",
+        "seriesId": "batman-vol3",
+        "issueNumber": "69",
+        "title": "Knightmares, Finale: The Last Dance",
+        "releaseDate": "2019-04-17",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-70",
+        "seriesId": "batman-vol3",
+        "issueNumber": "70",
+        "title": "The Fall and the Fallen, Part 1",
+        "releaseDate": "2019-05-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-71",
+        "seriesId": "batman-vol3",
+        "issueNumber": "71",
+        "title": "The Fall and the Fallen, Part 2",
+        "releaseDate": "2019-05-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-72",
+        "seriesId": "batman-vol3",
+        "issueNumber": "72",
+        "title": "The Fall and the Fallen, Part 3",
+        "releaseDate": "2019-06-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-73",
+        "seriesId": "batman-vol3",
+        "issueNumber": "73",
+        "title": "The Fall and the Fallen, Part 4",
+        "releaseDate": "2019-06-19",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-74",
+        "seriesId": "batman-vol3",
+        "issueNumber": "74",
+        "title": "The Fall and the Fallen, Conclusion",
+        "releaseDate": "2019-07-10",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-75",
+        "seriesId": "batman-vol3",
+        "issueNumber": "75",
+        "title": "City of Bane, Part 1",
+        "releaseDate": "2019-07-17",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-76",
+        "seriesId": "batman-vol3",
+        "issueNumber": "76",
+        "title": "City of Bane, Part 2",
+        "releaseDate": "2019-08-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-77",
+        "seriesId": "batman-vol3",
+        "issueNumber": "77",
+        "title": "City of Bane, Part 3",
+        "releaseDate": "2019-08-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-78",
+        "seriesId": "batman-vol3",
+        "issueNumber": "78",
+        "title": "City of Bane, Part 4",
+        "releaseDate": "2019-09-11",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-79",
+        "seriesId": "batman-vol3",
+        "issueNumber": "79",
+        "title": "City of Bane, Part 5",
+        "releaseDate": "2019-09-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-80",
+        "seriesId": "batman-vol3",
+        "issueNumber": "80",
+        "title": "City of Bane, Part 6",
+        "releaseDate": "2019-10-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-81",
+        "seriesId": "batman-vol3",
+        "issueNumber": "81",
+        "title": "City of Bane, Part 7",
+        "releaseDate": "2019-10-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-82",
+        "seriesId": "batman-vol3",
+        "issueNumber": "82",
+        "title": "City of Bane, Part 8",
+        "releaseDate": "2019-11-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-83",
+        "seriesId": "batman-vol3",
+        "issueNumber": "83",
+        "title": "City of Bane, Part 9",
+        "releaseDate": "2019-11-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-84",
+        "seriesId": "batman-vol3",
+        "issueNumber": "84",
+        "title": "City of Bane, Part 10",
+        "releaseDate": "2019-12-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-85",
+        "seriesId": "batman-vol3",
+        "issueNumber": "85",
+        "title": "City of Bane, Conclusion",
+        "releaseDate": "2019-12-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+
+    {
         "id": "det-reb-934",
         "seriesId": "detective-comics",
         "issueNumber": "934",
         "title": "Rise of the Batmen Part 1",
-        "releaseDate": "2016-08-01",
+        "releaseDate": "2016-06-08",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7261,27 +8263,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "935",
         "title": "Rise of the Batmen Part 2",
-        "releaseDate": "2016-08-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-3",
-        "seriesId": "batman-vol3",
-        "issueNumber": "3",
-        "title": "I Am Gotham Part 3",
-        "releaseDate": "2016-09-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-4",
-        "seriesId": "batman-vol3",
-        "issueNumber": "4",
-        "title": "I Am Gotham Part 4",
-        "releaseDate": "2016-09-01",
+        "releaseDate": "2016-06-22",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7291,7 +8273,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "936",
         "title": "Rise of the Batmen Part 3",
-        "releaseDate": "2016-09-01",
+        "releaseDate": "2016-07-13",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7301,27 +8283,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "937",
         "title": "Rise of the Batmen Part 4",
-        "releaseDate": "2016-09-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-5",
-        "seriesId": "batman-vol3",
-        "issueNumber": "5",
-        "title": "I Am Gotham Part 5",
-        "releaseDate": "2016-10-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-6",
-        "seriesId": "batman-vol3",
-        "issueNumber": "6",
-        "title": "I Am Gotham Part 6",
-        "releaseDate": "2016-10-01",
+        "releaseDate": "2016-07-27",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7331,7 +8293,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "938",
         "title": "Rise of the Batmen Part 5",
-        "releaseDate": "2016-10-01",
+        "releaseDate": "2016-08-10",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7341,27 +8303,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "939",
         "title": "Rise of the Batmen Part 6",
-        "releaseDate": "2016-10-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-7",
-        "seriesId": "batman-vol3",
-        "issueNumber": "7",
-        "title": "I Am Suicide Part 1",
-        "releaseDate": "2016-11-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-8",
-        "seriesId": "batman-vol3",
-        "issueNumber": "8",
-        "title": "I Am Suicide Part 2",
-        "releaseDate": "2016-11-01",
+        "releaseDate": "2016-08-24",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7371,27 +8313,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "940",
         "title": "Rise of the Batmen Part 7",
-        "releaseDate": "2016-11-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-9",
-        "seriesId": "batman-vol3",
-        "issueNumber": "9",
-        "title": "I Am Suicide Part 3",
-        "releaseDate": "2016-12-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-10",
-        "seriesId": "batman-vol3",
-        "issueNumber": "10",
-        "title": "I Am Suicide Part 4",
-        "releaseDate": "2016-12-01",
+        "releaseDate": "2016-09-14",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7401,27 +8323,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "943",
         "title": "The Victim Syndicate Part 1",
-        "releaseDate": "2016-12-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-11",
-        "seriesId": "batman-vol3",
-        "issueNumber": "11",
-        "title": "I Am Suicide Part 5",
-        "releaseDate": "2017-01-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-12",
-        "seriesId": "batman-vol3",
-        "issueNumber": "12",
-        "title": "I Am Suicide Part 6",
-        "releaseDate": "2017-01-01",
+        "releaseDate": "2016-10-26",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7431,7 +8333,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "944",
         "title": "The Victim Syndicate Part 2",
-        "releaseDate": "2017-01-01",
+        "releaseDate": "2016-11-09",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7441,17 +8343,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "945",
         "title": "The Victim Syndicate Part 3",
-        "releaseDate": "2017-01-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-13",
-        "seriesId": "batman-vol3",
-        "issueNumber": "13",
-        "title": "I Am Bane Part 1",
-        "releaseDate": "2017-02-01",
+        "releaseDate": "2016-11-23",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7461,7 +8353,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "946",
         "title": "The Victim Syndicate Part 4",
-        "releaseDate": "2017-02-01",
+        "releaseDate": "2016-12-14",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7471,47 +8363,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "947",
         "title": "The Victim Syndicate Part 5",
-        "releaseDate": "2017-02-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-14",
-        "seriesId": "batman-vol3",
-        "issueNumber": "14",
-        "title": "I Am Bane Part 2",
-        "releaseDate": "2017-03-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-15",
-        "seriesId": "batman-vol3",
-        "issueNumber": "15",
-        "title": "I Am Bane Part 3",
-        "releaseDate": "2017-03-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-16",
-        "seriesId": "batman-vol3",
-        "issueNumber": "16",
-        "title": "I Am Bane Part 4",
-        "releaseDate": "2017-04-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-17",
-        "seriesId": "batman-vol3",
-        "issueNumber": "17",
-        "title": "I Am Bane Part 5",
-        "releaseDate": "2017-04-01",
+        "releaseDate": "2016-12-28",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7521,7 +8373,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "950",
         "title": "League of Shadows Part 1",
-        "releaseDate": "2017-04-01",
+        "releaseDate": "2017-02-08",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7531,17 +8383,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "951",
         "title": "League of Shadows Part 2",
-        "releaseDate": "2017-04-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-21",
-        "seriesId": "batman-vol3",
-        "issueNumber": "21",
-        "title": "The Button Part 1",
-        "releaseDate": "2017-05-01",
+        "releaseDate": "2017-02-22",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7551,7 +8393,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "952",
         "title": "League of Shadows Part 3",
-        "releaseDate": "2017-05-01",
+        "releaseDate": "2017-03-08",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7561,7 +8403,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "953",
         "title": "League of Shadows Part 4",
-        "releaseDate": "2017-05-01",
+        "releaseDate": "2017-03-22",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7571,7 +8413,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "954",
         "title": "League of Shadows Part 5",
-        "releaseDate": "2017-06-01",
+        "releaseDate": "2017-04-12",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7581,27 +8423,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "955",
         "title": "League of Shadows Part 6",
-        "releaseDate": "2017-06-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-18",
-        "seriesId": "batman-vol3",
-        "issueNumber": "18",
-        "title": "War of Jokes and Riddles Part 1",
-        "releaseDate": "2017-07-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-19",
-        "seriesId": "batman-vol3",
-        "issueNumber": "19",
-        "title": "War of Jokes and Riddles Part 2",
-        "releaseDate": "2017-07-01",
+        "releaseDate": "2017-04-26",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7611,27 +8433,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "956",
         "title": "League of Shadows Part 7",
-        "releaseDate": "2017-07-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-20",
-        "seriesId": "batman-vol3",
-        "issueNumber": "20",
-        "title": "War of Jokes and Riddles Part 3",
-        "releaseDate": "2017-08-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-22",
-        "seriesId": "batman-vol3",
-        "issueNumber": "22",
-        "title": "War of Jokes and Riddles Part 4",
-        "releaseDate": "2017-08-01",
+        "releaseDate": "2017-05-10",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7640,8 +8442,8 @@
         "id": "det-reb-958",
         "seriesId": "detective-comics",
         "issueNumber": "958",
-        "title": "Deus Ex Machina Part 1",
-        "releaseDate": "2017-08-01",
+        "title": "Intelligence Part 1",
+        "releaseDate": "2017-06-14",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7650,28 +8452,8 @@
         "id": "det-reb-959",
         "seriesId": "detective-comics",
         "issueNumber": "959",
-        "title": "Deus Ex Machina Part 2",
-        "releaseDate": "2017-08-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-23",
-        "seriesId": "batman-vol3",
-        "issueNumber": "23",
-        "title": "War of Jokes and Riddles Part 5",
-        "releaseDate": "2017-09-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-24",
-        "seriesId": "batman-vol3",
-        "issueNumber": "24",
-        "title": "War of Jokes and Riddles Part 6",
-        "releaseDate": "2017-09-01",
+        "title": "Intelligence Part 2",
+        "releaseDate": "2017-06-28",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7680,8 +8462,8 @@
         "id": "det-reb-960",
         "seriesId": "detective-comics",
         "issueNumber": "960",
-        "title": "Deus Ex Machina Part 3",
-        "releaseDate": "2017-09-01",
+        "title": "Intelligence Part 3",
+        "releaseDate": "2017-07-12",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7690,28 +8472,8 @@
         "id": "det-reb-961",
         "seriesId": "detective-comics",
         "issueNumber": "961",
-        "title": "Deus Ex Machina Part 4",
-        "releaseDate": "2017-09-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-25",
-        "seriesId": "batman-vol3",
-        "issueNumber": "25",
-        "title": "War of Jokes and Riddles Part 7",
-        "releaseDate": "2017-10-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-26",
-        "seriesId": "batman-vol3",
-        "issueNumber": "26",
-        "title": "War of Jokes and Riddles Part 8",
-        "releaseDate": "2017-10-01",
+        "title": "Intelligence Part 4",
+        "releaseDate": "2017-07-26",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7720,8 +8482,8 @@
         "id": "det-reb-962",
         "seriesId": "detective-comics",
         "issueNumber": "962",
-        "title": "Deus Ex Machina Part 5",
-        "releaseDate": "2017-10-01",
+        "title": "Intelligence Part 5",
+        "releaseDate": "2017-08-09",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7730,28 +8492,8 @@
         "id": "det-reb-963",
         "seriesId": "detective-comics",
         "issueNumber": "963",
-        "title": "A Lonely Place of Living Part 1",
-        "releaseDate": "2017-10-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-27",
-        "seriesId": "batman-vol3",
-        "issueNumber": "27",
-        "title": "Rules of Engagement Part 1",
-        "releaseDate": "2017-11-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-29",
-        "seriesId": "batman-vol3",
-        "issueNumber": "29",
-        "title": "Rules of Engagement Part 3",
-        "releaseDate": "2017-11-01",
+        "title": "Utopia",
+        "releaseDate": "2017-08-23",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7760,8 +8502,8 @@
         "id": "det-reb-964",
         "seriesId": "detective-comics",
         "issueNumber": "964",
-        "title": "A Lonely Place of Living Part 2",
-        "releaseDate": "2017-11-01",
+        "title": "Dystopia",
+        "releaseDate": "2017-09-13",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7770,28 +8512,8 @@
         "id": "det-reb-965",
         "seriesId": "detective-comics",
         "issueNumber": "965",
-        "title": "A Lonely Place of Living Part 3",
-        "releaseDate": "2017-11-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-30",
-        "seriesId": "batman-vol3",
-        "issueNumber": "30",
-        "title": "Rules of Engagement Part 4",
-        "releaseDate": "2017-12-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-31",
-        "seriesId": "batman-vol3",
-        "issueNumber": "31",
-        "title": "Rules of Engagement Part 5",
-        "releaseDate": "2017-12-01",
+        "title": "A Lonely Place of Living Part 1",
+        "releaseDate": "2017-09-27",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7800,8 +8522,8 @@
         "id": "det-reb-966",
         "seriesId": "detective-comics",
         "issueNumber": "966",
-        "title": "A Lonely Place of Living Part 4",
-        "releaseDate": "2017-12-01",
+        "title": "A Lonely Place of Living Part 2",
+        "releaseDate": "2017-10-11",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7810,28 +8532,8 @@
         "id": "det-reb-967",
         "seriesId": "detective-comics",
         "issueNumber": "967",
-        "title": "A Lonely Place of Living Part 5",
-        "releaseDate": "2017-12-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-28",
-        "seriesId": "batman-vol3",
-        "issueNumber": "28",
-        "title": "Superfriends",
-        "releaseDate": "2018-01-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-32",
-        "seriesId": "batman-vol3",
-        "issueNumber": "32",
-        "title": "Rules of Engagement Part 6",
-        "releaseDate": "2018-01-01",
+        "title": "A Lonely Place of Living Part 3",
+        "releaseDate": "2017-10-25",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7840,28 +8542,8 @@
         "id": "det-reb-968",
         "seriesId": "detective-comics",
         "issueNumber": "968",
-        "title": "A Lonely Place of Living Part 6",
-        "releaseDate": "2018-01-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-33",
-        "seriesId": "batman-vol3",
-        "issueNumber": "33",
-        "title": "Bride or Burglar Part 1",
-        "releaseDate": "2018-02-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-34",
-        "seriesId": "batman-vol3",
-        "issueNumber": "34",
-        "title": "Bride or Burglar Part 2",
-        "releaseDate": "2018-02-01",
+        "title": "A Lonely Place of Living Part 4",
+        "releaseDate": "2017-11-08",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7870,8 +8552,8 @@
         "id": "det-reb-970",
         "seriesId": "detective-comics",
         "issueNumber": "970",
-        "title": "Fall of the Batmen Part 1",
-        "releaseDate": "2018-02-01",
+        "title": "Fall of the Batmen Part 2",
+        "releaseDate": "2017-12-13",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7880,28 +8562,8 @@
         "id": "det-reb-971",
         "seriesId": "detective-comics",
         "issueNumber": "971",
-        "title": "Fall of the Batmen Part 2",
-        "releaseDate": "2018-02-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-35",
-        "seriesId": "batman-vol3",
-        "issueNumber": "35",
-        "title": "Bride or Burglar Part 3",
-        "releaseDate": "2018-03-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-36",
-        "seriesId": "batman-vol3",
-        "issueNumber": "36",
-        "title": "Bride or Burglar Part 4",
-        "releaseDate": "2018-03-01",
+        "title": "Fall of the Batmen Part 3",
+        "releaseDate": "2017-12-27",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7910,8 +8572,8 @@
         "id": "det-reb-972",
         "seriesId": "detective-comics",
         "issueNumber": "972",
-        "title": "Fall of the Batmen Part 3",
-        "releaseDate": "2018-03-01",
+        "title": "Fall of the Batmen Part 4",
+        "releaseDate": "2018-01-10",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7920,28 +8582,8 @@
         "id": "det-reb-973",
         "seriesId": "detective-comics",
         "issueNumber": "973",
-        "title": "Fall of the Batmen Part 4",
-        "releaseDate": "2018-03-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-37",
-        "seriesId": "batman-vol3",
-        "issueNumber": "37",
-        "title": "Bride or Burglar Part 5",
-        "releaseDate": "2018-04-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-38",
-        "seriesId": "batman-vol3",
-        "issueNumber": "38",
-        "title": "Bride or Burglar Part 6",
-        "releaseDate": "2018-04-01",
+        "title": "Fall of the Batmen Part 5",
+        "releaseDate": "2018-01-24",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7950,8 +8592,8 @@
         "id": "det-reb-974",
         "seriesId": "detective-comics",
         "issueNumber": "974",
-        "title": "Fall of the Batmen Part 5",
-        "releaseDate": "2018-04-01",
+        "title": "Knights Fall",
+        "releaseDate": "2018-02-14",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7960,18 +8602,8 @@
         "id": "det-reb-975",
         "seriesId": "detective-comics",
         "issueNumber": "975",
-        "title": "Fall of the Batmen Part 6",
-        "releaseDate": "2018-04-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-39",
-        "seriesId": "batman-vol3",
-        "issueNumber": "39",
-        "title": "The Wedding: I Do",
-        "releaseDate": "2018-05-01",
+        "title": "The Trial of Batwoman",
+        "releaseDate": "2018-02-28",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7981,7 +8613,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "976",
         "title": "Batmen Eternal Part 1",
-        "releaseDate": "2018-05-01",
+        "releaseDate": "2018-03-14",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -7991,17 +8623,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "977",
         "title": "Batmen Eternal Part 2",
-        "releaseDate": "2018-05-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-40",
-        "seriesId": "batman-vol3",
-        "issueNumber": "40",
-        "title": "The Wedding: She Said No",
-        "releaseDate": "2018-06-01",
+        "releaseDate": "2018-03-28",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8011,7 +8633,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "978",
         "title": "Batmen Eternal Part 3",
-        "releaseDate": "2018-06-01",
+        "releaseDate": "2018-04-11",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8021,27 +8643,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "979",
         "title": "Batmen Eternal Part 4",
-        "releaseDate": "2018-06-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-41",
-        "seriesId": "batman-vol3",
-        "issueNumber": "41",
-        "title": "Superfriends Chapter 2",
-        "releaseDate": "2018-07-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-42",
-        "seriesId": "batman-vol3",
-        "issueNumber": "42",
-        "title": "Superfriends Chapter 3",
-        "releaseDate": "2018-07-01",
+        "releaseDate": "2018-04-25",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8051,7 +8653,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "980",
         "title": "Batmen Eternal Part 5",
-        "releaseDate": "2018-07-01",
+        "releaseDate": "2018-05-09",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8061,47 +8663,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "981",
         "title": "Batmen Eternal Part 6",
-        "releaseDate": "2018-07-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-43",
-        "seriesId": "batman-vol3",
-        "issueNumber": "43",
-        "title": "Everyone Loves Ivy Part 1",
-        "releaseDate": "2018-08-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-44",
-        "seriesId": "batman-vol3",
-        "issueNumber": "44",
-        "title": "Everyone Loves Ivy Part 2",
-        "releaseDate": "2018-08-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-45",
-        "seriesId": "batman-vol3",
-        "issueNumber": "45",
-        "title": "The Travelers",
-        "releaseDate": "2018-09-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-46",
-        "seriesId": "batman-vol3",
-        "issueNumber": "46",
-        "title": "The Gift Part 1",
-        "releaseDate": "2018-09-01",
+        "releaseDate": "2018-05-23",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8111,7 +8673,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "983",
         "title": "On the Outside Part 1",
-        "releaseDate": "2018-09-01",
+        "releaseDate": "2018-06-27",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8121,27 +8683,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "984",
         "title": "On the Outside Part 2",
-        "releaseDate": "2018-09-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-47",
-        "seriesId": "batman-vol3",
-        "issueNumber": "47",
-        "title": "The Gift Part 2",
-        "releaseDate": "2018-10-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-48",
-        "seriesId": "batman-vol3",
-        "issueNumber": "48",
-        "title": "The Gift Part 3",
-        "releaseDate": "2018-10-01",
+        "releaseDate": "2018-07-11",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8151,7 +8693,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "985",
         "title": "On the Outside Part 3",
-        "releaseDate": "2018-10-01",
+        "releaseDate": "2018-07-25",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8161,27 +8703,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "986",
         "title": "On the Outside Part 4",
-        "releaseDate": "2018-10-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-49",
-        "seriesId": "batman-vol3",
-        "issueNumber": "49",
-        "title": "The Best Man Part 1",
-        "releaseDate": "2018-11-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-50",
-        "seriesId": "batman-vol3",
-        "issueNumber": "50",
-        "title": "The Best Man Part 2",
-        "releaseDate": "2018-11-01",
+        "releaseDate": "2018-08-08",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8191,127 +8713,7 @@
         "seriesId": "detective-comics",
         "issueNumber": "987",
         "title": "On the Outside Part 5",
-        "releaseDate": "2018-11-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-51",
-        "seriesId": "batman-vol3",
-        "issueNumber": "51",
-        "title": "Cold Days Part 1",
-        "releaseDate": "2018-12-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-52",
-        "seriesId": "batman-vol3",
-        "issueNumber": "52",
-        "title": "Cold Days Part 2",
-        "releaseDate": "2019-01-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-53",
-        "seriesId": "batman-vol3",
-        "issueNumber": "53",
-        "title": "Cold Days Part 3",
-        "releaseDate": "2019-01-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-54",
-        "seriesId": "batman-vol3",
-        "issueNumber": "54",
-        "title": "Cold Days Part 4",
-        "releaseDate": "2019-02-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-55",
-        "seriesId": "batman-vol3",
-        "issueNumber": "55",
-        "title": "The Tyrant Wing Part 1",
-        "releaseDate": "2019-02-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-56",
-        "seriesId": "batman-vol3",
-        "issueNumber": "56",
-        "title": "The Tyrant Wing Part 2",
-        "releaseDate": "2019-03-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-57",
-        "seriesId": "batman-vol3",
-        "issueNumber": "57",
-        "title": "The Tyrant Wing Part 3",
-        "releaseDate": "2019-03-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "det-reb-1000",
-        "seriesId": "detective-comics",
-        "issueNumber": "1000",
-        "title": "Detective Comics #1000",
-        "releaseDate": "2019-03-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-58",
-        "seriesId": "batman-vol3",
-        "issueNumber": "58",
-        "title": "Knightmares Part 1",
-        "releaseDate": "2019-04-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-59",
-        "seriesId": "batman-vol3",
-        "issueNumber": "59",
-        "title": "Knightmares Part 2",
-        "releaseDate": "2019-04-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-60",
-        "seriesId": "batman-vol3",
-        "issueNumber": "60",
-        "title": "Knightmares Part 3",
-        "releaseDate": "2019-05-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-61",
-        "seriesId": "batman-vol3",
-        "issueNumber": "61",
-        "title": "Knightmares Part 4",
-        "releaseDate": "2019-05-01",
+        "releaseDate": "2018-08-22",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8320,8 +8722,8 @@
         "id": "det-reb-994",
         "seriesId": "detective-comics",
         "issueNumber": "994",
-        "title": "Deface the Face Part 1",
-        "releaseDate": "2019-05-01",
+        "title": "Mythology Part 1",
+        "releaseDate": "2018-12-12",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8330,28 +8732,8 @@
         "id": "det-reb-995",
         "seriesId": "detective-comics",
         "issueNumber": "995",
-        "title": "Deface the Face Part 2",
-        "releaseDate": "2019-05-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-62",
-        "seriesId": "batman-vol3",
-        "issueNumber": "62",
-        "title": "Knightmares Part 5",
-        "releaseDate": "2019-06-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-63",
-        "seriesId": "batman-vol3",
-        "issueNumber": "63",
-        "title": "Knightmares Part 6",
-        "releaseDate": "2019-06-01",
+        "title": "Mythology Part 2",
+        "releaseDate": "2019-01-02",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8360,8 +8742,8 @@
         "id": "det-reb-996",
         "seriesId": "detective-comics",
         "issueNumber": "996",
-        "title": "Deface the Face Part 3",
-        "releaseDate": "2019-06-01",
+        "title": "Mythology Part 3",
+        "releaseDate": "2019-01-16",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8370,28 +8752,8 @@
         "id": "det-reb-997",
         "seriesId": "detective-comics",
         "issueNumber": "997",
-        "title": "Deface the Face Part 4",
-        "releaseDate": "2019-06-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-64",
-        "seriesId": "batman-vol3",
-        "issueNumber": "64",
-        "title": "The Fall and the Fallen Part 1",
-        "releaseDate": "2019-07-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-65",
-        "seriesId": "batman-vol3",
-        "issueNumber": "65",
-        "title": "The Fall and the Fallen Part 2",
-        "releaseDate": "2019-07-01",
+        "title": "Mythology Part 4",
+        "releaseDate": "2019-01-30",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8400,8 +8762,8 @@
         "id": "det-reb-998",
         "seriesId": "detective-comics",
         "issueNumber": "998",
-        "title": "Deface the Face Part 5",
-        "releaseDate": "2019-07-01",
+        "title": "Mythology Part 5",
+        "releaseDate": "2019-02-13",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8410,218 +8772,30 @@
         "id": "det-reb-999",
         "seriesId": "detective-comics",
         "issueNumber": "999",
-        "title": "Deface the Face Part 6",
-        "releaseDate": "2019-07-01",
+        "title": "Mythology Part 6",
+        "releaseDate": "2019-02-27",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
     },
     {
-        "id": "bat3-66",
-        "seriesId": "batman-vol3",
-        "issueNumber": "66",
-        "title": "Knightmares Part 7",
-        "releaseDate": "2019-08-01",
+        "id": "det-reb-1000",
+        "seriesId": "detective-comics",
+        "issueNumber": "1000",
+        "title": "Batman's Longest Case",
+        "releaseDate": "2019-03-27",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
     },
-    {
-        "id": "bat3-67",
-        "seriesId": "batman-vol3",
-        "issueNumber": "67",
-        "title": "Knightmares Part 8",
-        "releaseDate": "2019-08-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-68",
-        "seriesId": "batman-vol3",
-        "issueNumber": "68",
-        "title": "Knightmares Part 9",
-        "releaseDate": "2019-09-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-69",
-        "seriesId": "batman-vol3",
-        "issueNumber": "69",
-        "title": "Knightmares Part 10",
-        "releaseDate": "2019-09-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-70",
-        "seriesId": "batman-vol3",
-        "issueNumber": "70",
-        "title": "The Fall and the Fallen Part 4",
-        "releaseDate": "2019-10-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-71",
-        "seriesId": "batman-vol3",
-        "issueNumber": "71",
-        "title": "The Fall and the Fallen Part 5",
-        "releaseDate": "2019-10-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-72",
-        "seriesId": "batman-vol3",
-        "issueNumber": "72",
-        "title": "City of Bane Part 1",
-        "releaseDate": "2019-11-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-73",
-        "seriesId": "batman-vol3",
-        "issueNumber": "73",
-        "title": "City of Bane Part 2",
-        "releaseDate": "2019-11-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-74",
-        "seriesId": "batman-vol3",
-        "issueNumber": "74",
-        "title": "City of Bane Part 3",
-        "releaseDate": "2019-12-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-75",
-        "seriesId": "batman-vol3",
-        "issueNumber": "75",
-        "title": "City of Bane Part 4",
-        "releaseDate": "2019-12-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-76",
-        "seriesId": "batman-vol3",
-        "issueNumber": "76",
-        "title": "City of Bane Part 5",
-        "releaseDate": "2020-01-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-77",
-        "seriesId": "batman-vol3",
-        "issueNumber": "77",
-        "title": "City of Bane Part 6",
-        "releaseDate": "2020-01-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-78",
-        "seriesId": "batman-vol3",
-        "issueNumber": "78",
-        "title": "City of Bane Part 7",
-        "releaseDate": "2020-02-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-79",
-        "seriesId": "batman-vol3",
-        "issueNumber": "79",
-        "title": "City of Bane Part 8",
-        "releaseDate": "2020-02-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-80",
-        "seriesId": "batman-vol3",
-        "issueNumber": "80",
-        "title": "City of Bane Part 9",
-        "releaseDate": "2020-03-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-81",
-        "seriesId": "batman-vol3",
-        "issueNumber": "81",
-        "title": "City of Bane Part 10",
-        "releaseDate": "2020-03-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-82",
-        "seriesId": "batman-vol3",
-        "issueNumber": "82",
-        "title": "City of Bane Part 11",
-        "releaseDate": "2020-04-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-83",
-        "seriesId": "batman-vol3",
-        "issueNumber": "83",
-        "title": "City of Bane Part 12",
-        "releaseDate": "2020-04-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-84",
-        "seriesId": "batman-vol3",
-        "issueNumber": "84",
-        "title": "City of Bane Part 13",
-        "releaseDate": "2020-05-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
-    {
-        "id": "bat3-85",
-        "seriesId": "batman-vol3",
-        "issueNumber": "85",
-        "title": "City of Bane Epilogue",
-        "releaseDate": "2020-05-01",
-        "universe": "Prime Earth",
-        "isMajorCrossover": false,
-        "isKeyIssue": true
-    },
+    
+
     {
         "id": "bat3-86",
         "seriesId": "batman-vol3",
         "issueNumber": "86",
         "title": "Their Dark Designs Part 1",
-        "releaseDate": "2020-06-01",
+        "releaseDate": "2020-01-08",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8631,7 +8805,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "87",
         "title": "Their Dark Designs Part 2",
-        "releaseDate": "2020-07-01",
+        "releaseDate": "2020-01-22",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8641,7 +8815,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "88",
         "title": "Their Dark Designs Part 3",
-        "releaseDate": "2020-07-01",
+        "releaseDate": "2020-02-05",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8651,7 +8825,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "89",
         "title": "Their Dark Designs Part 4",
-        "releaseDate": "2020-08-01",
+        "releaseDate": "2020-02-19",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8661,7 +8835,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "90",
         "title": "Their Dark Designs Part 5",
-        "releaseDate": "2020-08-01",
+        "releaseDate": "2020-03-04",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8671,7 +8845,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "91",
         "title": "Their Dark Designs Part 6",
-        "releaseDate": "2020-09-01",
+        "releaseDate": "2020-03-18",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8681,7 +8855,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "92",
         "title": "Their Dark Designs Part 7",
-        "releaseDate": "2020-09-01",
+        "releaseDate": "2020-06-09",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8691,7 +8865,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "93",
         "title": "Their Dark Designs Part 8",
-        "releaseDate": "2020-10-01",
+        "releaseDate": "2020-06-23",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8701,7 +8875,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "94",
         "title": "Their Dark Designs Part 9",
-        "releaseDate": "2020-10-01",
+        "releaseDate": "2020-07-07",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8711,9 +8885,9 @@
         "seriesId": "batman-vol3",
         "issueNumber": "95",
         "title": "The Joker War Part 1",
-        "releaseDate": "2020-11-01",
+        "releaseDate": "2020-07-21",
         "universe": "Prime Earth",
-        "isMajorCrossover": false,
+        "isMajorCrossover": true,
         "isKeyIssue": true
     },
     {
@@ -8721,9 +8895,9 @@
         "seriesId": "batman-vol3",
         "issueNumber": "96",
         "title": "The Joker War Part 2",
-        "releaseDate": "2020-11-01",
+        "releaseDate": "2020-08-04",
         "universe": "Prime Earth",
-        "isMajorCrossover": false,
+        "isMajorCrossover": true,
         "isKeyIssue": true
     },
     {
@@ -8731,9 +8905,9 @@
         "seriesId": "batman-vol3",
         "issueNumber": "97",
         "title": "The Joker War Part 3",
-        "releaseDate": "2020-12-01",
+        "releaseDate": "2020-08-18",
         "universe": "Prime Earth",
-        "isMajorCrossover": false,
+        "isMajorCrossover": true,
         "isKeyIssue": true
     },
     {
@@ -8741,9 +8915,9 @@
         "seriesId": "batman-vol3",
         "issueNumber": "98",
         "title": "The Joker War Part 4",
-        "releaseDate": "2020-12-01",
+        "releaseDate": "2020-09-01",
         "universe": "Prime Earth",
-        "isMajorCrossover": false,
+        "isMajorCrossover": true,
         "isKeyIssue": true
     },
     {
@@ -8751,27 +8925,57 @@
         "seriesId": "batman-vol3",
         "issueNumber": "99",
         "title": "The Joker War Part 5",
-        "releaseDate": "2021-01-01",
+        "releaseDate": "2020-09-15",
         "universe": "Prime Earth",
-        "isMajorCrossover": false,
+        "isMajorCrossover": true,
         "isKeyIssue": true
     },
     {
         "id": "bat3-100",
         "seriesId": "batman-vol3",
         "issueNumber": "100",
-        "title": "The Joker War Conclusion",
-        "releaseDate": "2021-01-01",
+        "title": "The Joker War Part 6",
+        "releaseDate": "2020-10-06",
         "universe": "Prime Earth",
-        "isMajorCrossover": false,
+        "isMajorCrossover": true,
         "isKeyIssue": true
     },
     {
         "id": "bat3-101",
         "seriesId": "batman-vol3",
         "issueNumber": "101",
+        "title": "After the Laughter",
+        "releaseDate": "2020-10-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-102",
+        "seriesId": "batman-vol3",
+        "issueNumber": "102",
         "title": "Ghost Stories Part 1",
-        "releaseDate": "2021-02-01",
+        "releaseDate": "2020-11-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-103",
+        "seriesId": "batman-vol3",
+        "issueNumber": "103",
+        "title": "Ghost Stories Part 2",
+        "releaseDate": "2020-11-17",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-104",
+        "seriesId": "batman-vol3",
+        "issueNumber": "104",
+        "title": "Ghost Stories Part 3",
+        "releaseDate": "2020-12-01",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8780,8 +8984,8 @@
         "id": "bat3-105",
         "seriesId": "batman-vol3",
         "issueNumber": "105",
-        "title": "Fear State Part 1",
-        "releaseDate": "2021-10-01",
+        "title": "Ghost Stories Part 4",
+        "releaseDate": "2020-12-15",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8790,8 +8994,8 @@
         "id": "bat3-106",
         "seriesId": "batman-vol3",
         "issueNumber": "106",
-        "title": "Fear State Part 2",
-        "releaseDate": "2021-11-01",
+        "title": "The Cowardly Lot Part 1",
+        "releaseDate": "2021-03-02",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8800,8 +9004,8 @@
         "id": "bat3-107",
         "seriesId": "batman-vol3",
         "issueNumber": "107",
-        "title": "Fear State Part 3",
-        "releaseDate": "2021-11-01",
+        "title": "The Cowardly Lot Part 2",
+        "releaseDate": "2021-04-06",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8810,8 +9014,8 @@
         "id": "bat3-108",
         "seriesId": "batman-vol3",
         "issueNumber": "108",
-        "title": "Fear State Part 4",
-        "releaseDate": "2021-12-01",
+        "title": "The Cowardly Lot Part 3",
+        "releaseDate": "2021-05-04",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8820,8 +9024,8 @@
         "id": "bat3-109",
         "seriesId": "batman-vol3",
         "issueNumber": "109",
-        "title": "Fear State Part 5",
-        "releaseDate": "2021-12-01",
+        "title": "The Cowardly Lot Part 4",
+        "releaseDate": "2021-06-01",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8830,8 +9034,8 @@
         "id": "bat3-110",
         "seriesId": "batman-vol3",
         "issueNumber": "110",
-        "title": "Fear State Part 6",
-        "releaseDate": "2022-01-01",
+        "title": "The Cowardly Lot Part 5",
+        "releaseDate": "2021-07-06",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8840,8 +9044,138 @@
         "id": "bat3-111",
         "seriesId": "batman-vol3",
         "issueNumber": "111",
+        "title": "The Cowardly Lot Part 6",
+        "releaseDate": "2021-08-10",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-112",
+        "seriesId": "batman-vol3",
+        "issueNumber": "112",
+        "title": "Fear State Part 1",
+        "releaseDate": "2021-09-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-113",
+        "seriesId": "batman-vol3",
+        "issueNumber": "113",
+        "title": "Fear State Part 2",
+        "releaseDate": "2021-09-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-114",
+        "seriesId": "batman-vol3",
+        "issueNumber": "114",
+        "title": "Fear State Part 3",
+        "releaseDate": "2021-10-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-115",
+        "seriesId": "batman-vol3",
+        "issueNumber": "115",
+        "title": "Fear State Part 4",
+        "releaseDate": "2021-10-19",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-116",
+        "seriesId": "batman-vol3",
+        "issueNumber": "116",
+        "title": "Fear State Part 5",
+        "releaseDate": "2021-11-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-117",
+        "seriesId": "batman-vol3",
+        "issueNumber": "117",
+        "title": "Fear State Part 6",
+        "releaseDate": "2021-11-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-118",
+        "seriesId": "batman-vol3",
+        "issueNumber": "118",
         "title": "Abyss Part 1",
+        "releaseDate": "2021-12-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-119",
+        "seriesId": "batman-vol3",
+        "issueNumber": "119",
+        "title": "Abyss Part 2",
+        "releaseDate": "2022-01-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-120",
+        "seriesId": "batman-vol3",
+        "issueNumber": "120",
+        "title": "Abyss Part 3",
         "releaseDate": "2022-02-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-121",
+        "seriesId": "batman-vol3",
+        "issueNumber": "121",
+        "title": "Abyss Part 4",
+        "releaseDate": "2022-03-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-122",
+        "seriesId": "batman-vol3",
+        "issueNumber": "122",
+        "title": "Shadow War Part 2",
+        "releaseDate": "2022-04-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-123",
+        "seriesId": "batman-vol3",
+        "issueNumber": "123",
+        "title": "Shadow War Part 5",
+        "releaseDate": "2022-05-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-124",
+        "seriesId": "batman-vol3",
+        "issueNumber": "124",
+        "title": "Abyss Part 5",
+        "releaseDate": "2022-06-07",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8851,7 +9185,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "125",
         "title": "Failsafe Part 1",
-        "releaseDate": "2023-01-01",
+        "releaseDate": "2022-07-05",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8861,7 +9195,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "126",
         "title": "Failsafe Part 2",
-        "releaseDate": "2023-01-01",
+        "releaseDate": "2022-08-02",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8871,7 +9205,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "127",
         "title": "Failsafe Part 3",
-        "releaseDate": "2023-01-01",
+        "releaseDate": "2022-09-06",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8881,7 +9215,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "128",
         "title": "Failsafe Part 4",
-        "releaseDate": "2023-01-01",
+        "releaseDate": "2022-10-04",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8891,7 +9225,7 @@
         "seriesId": "batman-vol3",
         "issueNumber": "129",
         "title": "Failsafe Part 5",
-        "releaseDate": "2023-01-01",
+        "releaseDate": "2022-11-01",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8900,8 +9234,48 @@
         "id": "bat3-130",
         "seriesId": "batman-vol3",
         "issueNumber": "130",
+        "title": "Failsafe Part 6",
+        "releaseDate": "2022-12-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-131",
+        "seriesId": "batman-vol3",
+        "issueNumber": "131",
         "title": "The Bat-Man of Gotham Part 1",
-        "releaseDate": "2023-06-01",
+        "releaseDate": "2023-01-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-132",
+        "seriesId": "batman-vol3",
+        "issueNumber": "132",
+        "title": "The Bat-Man of Gotham Part 2",
+        "releaseDate": "2023-02-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-133",
+        "seriesId": "batman-vol3",
+        "issueNumber": "133",
+        "title": "The Bat-Man of Gotham Part 3",
+        "releaseDate": "2023-03-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-134",
+        "seriesId": "batman-vol3",
+        "issueNumber": "134",
+        "title": "The Bat-Man of Gotham Part 4",
+        "releaseDate": "2023-04-04",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8910,8 +9284,48 @@
         "id": "bat3-135",
         "seriesId": "batman-vol3",
         "issueNumber": "135",
-        "title": "The Joker: Year One Part 1",
-        "releaseDate": "2024-01-01",
+        "title": "The Bat-Man of Gotham Part 5",
+        "releaseDate": "2023-05-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-136",
+        "seriesId": "batman-vol3",
+        "issueNumber": "136",
+        "title": "Dusk to Dawn",
+        "releaseDate": "2023-06-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": false
+    },
+    {
+        "id": "bat3-137",
+        "seriesId": "batman-vol3",
+        "issueNumber": "137",
+        "title": "The Gotham War Part 2",
+        "releaseDate": "2023-09-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-138",
+        "seriesId": "batman-vol3",
+        "issueNumber": "138",
+        "title": "The Gotham War Part 4",
+        "releaseDate": "2023-10-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-139",
+        "seriesId": "batman-vol3",
+        "issueNumber": "139",
+        "title": "Mind Bomb Part 1",
+        "releaseDate": "2023-11-07",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8920,8 +9334,48 @@
         "id": "bat3-140",
         "seriesId": "batman-vol3",
         "issueNumber": "140",
-        "title": "Dark Prisons Part 1",
-        "releaseDate": "2024-06-01",
+        "title": "Mind Bomb Part 2",
+        "releaseDate": "2023-12-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-141",
+        "seriesId": "batman-vol3",
+        "issueNumber": "141",
+        "title": "Mind Bomb Part 3",
+        "releaseDate": "2024-01-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-142",
+        "seriesId": "batman-vol3",
+        "issueNumber": "142",
+        "title": "The Joker Year One Part 1",
+        "releaseDate": "2024-02-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-143",
+        "seriesId": "batman-vol3",
+        "issueNumber": "143",
+        "title": "The Joker Year One Part 2",
+        "releaseDate": "2024-02-13",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-144",
+        "seriesId": "batman-vol3",
+        "issueNumber": "144",
+        "title": "The Joker Year One Part 3",
+        "releaseDate": "2024-02-20",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
@@ -8930,10 +9384,1507 @@
         "id": "bat3-145",
         "seriesId": "batman-vol3",
         "issueNumber": "145",
+        "title": "Dark Prisons Part 1",
+        "releaseDate": "2024-03-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-146",
+        "seriesId": "batman-vol3",
+        "issueNumber": "146",
+        "title": "Dark Prisons Part 2",
+        "releaseDate": "2024-04-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-147",
+        "seriesId": "batman-vol3",
+        "issueNumber": "147",
+        "title": "Dark Prisons Part 3",
+        "releaseDate": "2024-05-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-148",
+        "seriesId": "batman-vol3",
+        "issueNumber": "148",
+        "title": "The Storm",
+        "releaseDate": "2024-06-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": false
+    },
+    {
+        "id": "bat3-149",
+        "seriesId": "batman-vol3",
+        "issueNumber": "149",
+        "title": "A Good Fantasy",
+        "releaseDate": "2024-06-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": false
+    },
+    {
+        "id": "bat3-150",
+        "seriesId": "batman-vol3",
+        "issueNumber": "150",
+        "title": "Be Better",
+        "releaseDate": "2024-07-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": false
+    },
+    {
+        "id": "bat3-151",
+        "seriesId": "batman-vol3",
+        "issueNumber": "151",
+        "title": "Into the Unknown",
+        "releaseDate": "2024-08-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-152",
+        "seriesId": "batman-vol3",
+        "issueNumber": "152",
+        "title": "Happy Endings",
+        "releaseDate": "2024-09-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-153",
+        "seriesId": "batman-vol3",
+        "issueNumber": "153",
         "title": "The Dying City Part 1",
+        "releaseDate": "2024-10-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-154",
+        "seriesId": "batman-vol3",
+        "issueNumber": "154",
+        "title": "The Dying City Part 2",
+        "releaseDate": "2024-11-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-155",
+        "seriesId": "batman-vol3",
+        "issueNumber": "155",
+        "title": "The Dying City Part 3",
+        "releaseDate": "2024-12-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-156",
+        "seriesId": "batman-vol3",
+        "issueNumber": "156",
+        "title": "The Dying City Part 4",
         "releaseDate": "2025-01-01",
         "universe": "Prime Earth",
         "isMajorCrossover": false,
         "isKeyIssue": true
-    }    
+    },
+    {
+        "id": "bat3-157",
+        "seriesId": "batman-vol3",
+        "issueNumber": "157",
+        "title": "The Dying City Part 5",
+        "releaseDate": "2025-02-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-158",
+        "seriesId": "batman-vol3",
+        "issueNumber": "158",
+        "title": "H2SH Part 1",
+        "releaseDate": "2025-03-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-159",
+        "seriesId": "batman-vol3",
+        "issueNumber": "159",
+        "title": "H2SH Part 2",
+        "releaseDate": "2025-04-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-160",
+        "seriesId": "batman-vol3",
+        "issueNumber": "160",
+        "title": "H2SH Part 3",
+        "releaseDate": "2025-05-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-161",
+        "seriesId": "batman-vol3",
+        "issueNumber": "161",
+        "title": "H2SH Part 4",
+        "releaseDate": "2025-07-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-162",
+        "seriesId": "batman-vol3",
+        "issueNumber": "162",
+        "title": "H2SH Part 5",
+        "releaseDate": "2025-11-12",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat3-163",
+        "seriesId": "batman-vol3",
+        "issueNumber": "163",
+        "title": "H2SH Part 6",
+        "releaseDate": "2026-05-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    
+
+    {
+        "id": "det-reb-1001",
+        "seriesId": "detective-comics",
+        "issueNumber": "1001",
+        "title": "Medieval Part 1",
+        "releaseDate": "2019-04-10",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1002",
+        "seriesId": "detective-comics",
+        "issueNumber": "1002",
+        "title": "Medieval Part 2",
+        "releaseDate": "2019-04-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1003",
+        "seriesId": "detective-comics",
+        "issueNumber": "1003",
+        "title": "Medieval Part 3",
+        "releaseDate": "2019-05-08",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1004",
+        "seriesId": "detective-comics",
+        "issueNumber": "1004",
+        "title": "Medieval Part 4",
+        "releaseDate": "2019-05-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1005",
+        "seriesId": "detective-comics",
+        "issueNumber": "1005",
+        "title": "Medieval Part 5",
+        "releaseDate": "2019-06-12",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1006",
+        "seriesId": "detective-comics",
+        "issueNumber": "1006",
+        "title": "There Will Be Blood",
+        "releaseDate": "2019-06-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1007",
+        "seriesId": "detective-comics",
+        "issueNumber": "1007",
+        "title": "Let It Bleed",
+        "releaseDate": "2019-07-10",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1008",
+        "seriesId": "detective-comics",
+        "issueNumber": "1008",
+        "title": "Greetings from Gotham",
+        "releaseDate": "2019-07-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1009",
+        "seriesId": "detective-comics",
+        "issueNumber": "1009",
+        "title": "Survivor",
+        "releaseDate": "2019-08-14",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1010",
+        "seriesId": "detective-comics",
+        "issueNumber": "1010",
+        "title": "The Brave and the Old",
+        "releaseDate": "2019-08-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1011",
+        "seriesId": "detective-comics",
+        "issueNumber": "1011",
+        "title": "The Rising Sun",
+        "releaseDate": "2019-09-11",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1012",
+        "seriesId": "detective-comics",
+        "issueNumber": "1012",
+        "title": "Freeze Frame",
+        "releaseDate": "2019-09-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1013",
+        "seriesId": "detective-comics",
+        "issueNumber": "1013",
+        "title": "Cold Dark World Part 1",
+        "releaseDate": "2019-10-09",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1014",
+        "seriesId": "detective-comics",
+        "issueNumber": "1014",
+        "title": "Cold Dark World Part 2",
+        "releaseDate": "2019-10-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1015",
+        "seriesId": "detective-comics",
+        "issueNumber": "1015",
+        "title": "Cold Dark World Part 3",
+        "releaseDate": "2019-11-13",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1016",
+        "seriesId": "detective-comics",
+        "issueNumber": "1016",
+        "title": "Cold Dark World Part 4",
+        "releaseDate": "2019-11-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1017",
+        "seriesId": "detective-comics",
+        "issueNumber": "1017",
+        "title": "Orphans",
+        "releaseDate": "2019-12-11",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": false
+    },
+    {
+        "id": "det-reb-1018",
+        "seriesId": "detective-comics",
+        "issueNumber": "1018",
+        "title": "Dead of Winter Part 1",
+        "releaseDate": "2020-01-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1019",
+        "seriesId": "detective-comics",
+        "issueNumber": "1019",
+        "title": "Dead of Winter Part 2",
+        "releaseDate": "2020-01-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1020",
+        "seriesId": "detective-comics",
+        "issueNumber": "1020",
+        "title": "Ugly Heart Part 1",
+        "releaseDate": "2020-02-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1021",
+        "seriesId": "detective-comics",
+        "issueNumber": "1021",
+        "title": "Ugly Heart Part 2",
+        "releaseDate": "2020-03-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1022",
+        "seriesId": "detective-comics",
+        "issueNumber": "1022",
+        "title": "Ugly Heart Part 3",
+        "releaseDate": "2020-06-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1023",
+        "seriesId": "detective-comics",
+        "issueNumber": "1023",
+        "title": "Joker Hears a Who",
+        "releaseDate": "2020-07-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1024",
+        "seriesId": "detective-comics",
+        "issueNumber": "1024",
+        "title": "Prelude to the Joker War: Fearful Symmetry",
+        "releaseDate": "2020-07-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1025",
+        "seriesId": "detective-comics",
+        "issueNumber": "1025",
+        "title": "Tales from the Joker War: Attack on Wayne Enterprises",
+        "releaseDate": "2020-08-11",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1026",
+        "seriesId": "detective-comics",
+        "issueNumber": "1026",
+        "title": "Monsters of Men",
+        "releaseDate": "2020-08-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1027",
+        "seriesId": "detective-comics",
+        "issueNumber": "1027",
+        "title": "Blowback",
+        "releaseDate": "2020-09-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1028",
+        "seriesId": "detective-comics",
+        "issueNumber": "1028",
+        "title": "New Blood",
+        "releaseDate": "2020-10-13",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": false
+    },
+    {
+        "id": "det-reb-1029",
+        "seriesId": "detective-comics",
+        "issueNumber": "1029",
+        "title": "Who Are You?",
+        "releaseDate": "2020-10-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1030",
+        "seriesId": "detective-comics",
+        "issueNumber": "1030",
+        "title": "Give Blood",
+        "releaseDate": "2020-11-10",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1031",
+        "seriesId": "detective-comics",
+        "issueNumber": "1031",
+        "title": "Smash the Mirror",
+        "releaseDate": "2020-11-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1032",
+        "seriesId": "detective-comics",
+        "issueNumber": "1032",
+        "title": "Head Wounds",
+        "releaseDate": "2020-12-08",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-reb-1033",
+        "seriesId": "detective-comics",
+        "issueNumber": "1033",
+        "title": "Shut Out the Light",
+        "releaseDate": "2020-12-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1034",
+        "seriesId": "detective-comics",
+        "issueNumber": "1034",
+        "title": "The Neighborhood Part 1",
+        "releaseDate": "2021-03-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1035",
+        "seriesId": "detective-comics",
+        "issueNumber": "1035",
+        "title": "The Neighborhood Part 2",
+        "releaseDate": "2021-04-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1036",
+        "seriesId": "detective-comics",
+        "issueNumber": "1036",
+        "title": "The Neighborhood Part 3",
+        "releaseDate": "2021-05-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1037",
+        "seriesId": "detective-comics",
+        "issueNumber": "1037",
+        "title": "The Neighborhood Part 4",
+        "releaseDate": "2021-06-08",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1038",
+        "seriesId": "detective-comics",
+        "issueNumber": "1038",
+        "title": "The Neighborhood Part 5",
+        "releaseDate": "2021-06-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1039",
+        "seriesId": "detective-comics",
+        "issueNumber": "1039",
+        "title": "The Neighborhood Part 6",
+        "releaseDate": "2021-07-13",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1040",
+        "seriesId": "detective-comics",
+        "issueNumber": "1040",
+        "title": "The Weekender",
+        "releaseDate": "2021-07-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": false
+    },
+    {
+        "id": "det-if-1041",
+        "seriesId": "detective-comics",
+        "issueNumber": "1041",
+        "title": "The Jury Part 1",
+        "releaseDate": "2021-08-10",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1042",
+        "seriesId": "detective-comics",
+        "issueNumber": "1042",
+        "title": "The Jury Part 2",
+        "releaseDate": "2021-08-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1043",
+        "seriesId": "detective-comics",
+        "issueNumber": "1043",
+        "title": "Fear State: Nakano's Nightmare Part 1",
+        "releaseDate": "2021-09-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1044",
+        "seriesId": "detective-comics",
+        "issueNumber": "1044",
+        "title": "Fear State: Nakano's Nightmare Part 2",
+        "releaseDate": "2021-10-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1045",
+        "seriesId": "detective-comics",
+        "issueNumber": "1045",
+        "title": "Fear State: Nakano's Nightmare Part 3",
+        "releaseDate": "2021-11-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1046",
+        "seriesId": "detective-comics",
+        "issueNumber": "1046",
+        "title": "Out and Gone",
+        "releaseDate": "2021-12-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": false
+    },
+    {
+        "id": "det-if-1047",
+        "seriesId": "detective-comics",
+        "issueNumber": "1047",
+        "title": "The Tower Part 1",
+        "releaseDate": "2022-01-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1048",
+        "seriesId": "detective-comics",
+        "issueNumber": "1048",
+        "title": "The Tower Part 2",
+        "releaseDate": "2022-01-11",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1049",
+        "seriesId": "detective-comics",
+        "issueNumber": "1049",
+        "title": "The Tower Part 3",
+        "releaseDate": "2022-01-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1050",
+        "seriesId": "detective-comics",
+        "issueNumber": "1050",
+        "title": "The Tower Part 4",
+        "releaseDate": "2022-01-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1051",
+        "seriesId": "detective-comics",
+        "issueNumber": "1051",
+        "title": "The Tower Part 5",
+        "releaseDate": "2022-02-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1052",
+        "seriesId": "detective-comics",
+        "issueNumber": "1052",
+        "title": "The Tower Part 6",
+        "releaseDate": "2022-02-08",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1053",
+        "seriesId": "detective-comics",
+        "issueNumber": "1053",
+        "title": "The Tower Part 7",
+        "releaseDate": "2022-02-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1054",
+        "seriesId": "detective-comics",
+        "issueNumber": "1054",
+        "title": "The Tower Part 8",
+        "releaseDate": "2022-02-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1055",
+        "seriesId": "detective-comics",
+        "issueNumber": "1055",
+        "title": "The Tower Part 9",
+        "releaseDate": "2022-03-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1056",
+        "seriesId": "detective-comics",
+        "issueNumber": "1056",
+        "title": "The Tower Part 10",
+        "releaseDate": "2022-03-08",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1057",
+        "seriesId": "detective-comics",
+        "issueNumber": "1057",
+        "title": "The Tower Part 11",
+        "releaseDate": "2022-03-15",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1058",
+        "seriesId": "detective-comics",
+        "issueNumber": "1058",
+        "title": "The Tower Part 12",
+        "releaseDate": "2022-03-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1059",
+        "seriesId": "detective-comics",
+        "issueNumber": "1059",
+        "title": "The Seven Part 1",
+        "releaseDate": "2022-04-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1060",
+        "seriesId": "detective-comics",
+        "issueNumber": "1060",
+        "title": "The Seven Part 2",
+        "releaseDate": "2022-05-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-if-1061",
+        "seriesId": "detective-comics",
+        "issueNumber": "1061",
+        "title": "Riddle Me This Part 3",
+        "releaseDate": "2022-06-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1062",
+        "seriesId": "detective-comics",
+        "issueNumber": "1062",
+        "title": "Gotham Nocturne Overture Part 1",
+        "releaseDate": "2022-07-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1063",
+        "seriesId": "detective-comics",
+        "issueNumber": "1063",
+        "title": "Gotham Nocturne Overture Part 2",
+        "releaseDate": "2022-08-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1064",
+        "seriesId": "detective-comics",
+        "issueNumber": "1064",
+        "title": "Gotham Nocturne Overture Part 3",
+        "releaseDate": "2022-09-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1065",
+        "seriesId": "detective-comics",
+        "issueNumber": "1065",
+        "title": "Gotham Nocturne Overture Part 4",
+        "releaseDate": "2022-10-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1066",
+        "seriesId": "detective-comics",
+        "issueNumber": "1066",
+        "title": "Gotham Nocturne Act I Part 1",
+        "releaseDate": "2022-11-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1067",
+        "seriesId": "detective-comics",
+        "issueNumber": "1067",
+        "title": "Gotham Nocturne Act I Part 2",
+        "releaseDate": "2022-12-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1068",
+        "seriesId": "detective-comics",
+        "issueNumber": "1068",
+        "title": "Gotham Nocturne Act I Part 3",
+        "releaseDate": "2023-01-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1069",
+        "seriesId": "detective-comics",
+        "issueNumber": "1069",
+        "title": "Gotham Nocturne Act I Part 4",
+        "releaseDate": "2023-02-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1070",
+        "seriesId": "detective-comics",
+        "issueNumber": "1070",
+        "title": "Gotham Nocturne Act I Part 5",
+        "releaseDate": "2023-03-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1071",
+        "seriesId": "detective-comics",
+        "issueNumber": "1071",
+        "title": "Gotham Nocturne Act II Part 1",
+        "releaseDate": "2023-04-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1072",
+        "seriesId": "detective-comics",
+        "issueNumber": "1072",
+        "title": "Gotham Nocturne Act II Part 2",
+        "releaseDate": "2023-05-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1073",
+        "seriesId": "detective-comics",
+        "issueNumber": "1073",
+        "title": "Gotham Nocturne Act II Part 3",
+        "releaseDate": "2023-06-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1074",
+        "seriesId": "detective-comics",
+        "issueNumber": "1074",
+        "title": "Gotham Nocturne Act II Part 4",
+        "releaseDate": "2023-09-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1075",
+        "seriesId": "detective-comics",
+        "issueNumber": "1075",
+        "title": "Gotham Nocturne Act II Part 5",
+        "releaseDate": "2023-10-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1076",
+        "seriesId": "detective-comics",
+        "issueNumber": "1076",
+        "title": "Gotham Nocturne Intermezzo: Batman Outlaw Part 1",
+        "releaseDate": "2023-10-31",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1077",
+        "seriesId": "detective-comics",
+        "issueNumber": "1077",
+        "title": "Gotham Nocturne Intermezzo: Batman Outlaw Part 2",
+        "releaseDate": "2023-11-14",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1078",
+        "seriesId": "detective-comics",
+        "issueNumber": "1078",
+        "title": "Gotham Nocturne Intermezzo: Batman Outlaw Part 3",
+        "releaseDate": "2023-11-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1079",
+        "seriesId": "detective-comics",
+        "issueNumber": "1079",
+        "title": "Gotham Nocturne Intermezzo: Batman Outlaw Part 4",
+        "releaseDate": "2023-12-12",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1080",
+        "seriesId": "detective-comics",
+        "issueNumber": "1080",
+        "title": "Gotham Nocturne Intermezzo: Batman Outlaw Part 5",
+        "releaseDate": "2023-12-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1081",
+        "seriesId": "detective-comics",
+        "issueNumber": "1081",
+        "title": "Gotham Nocturne Act III: An Elegy of Sand Part 1",
+        "releaseDate": "2024-01-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1082",
+        "seriesId": "detective-comics",
+        "issueNumber": "1082",
+        "title": "Gotham Nocturne Act III: An Elegy of Sand Part 2",
+        "releaseDate": "2024-02-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1083",
+        "seriesId": "detective-comics",
+        "issueNumber": "1083",
+        "title": "Gotham Nocturne Act III: An Elegy of Sand Part 3",
+        "releaseDate": "2024-03-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1084",
+        "seriesId": "detective-comics",
+        "issueNumber": "1084",
+        "title": "Gotham Nocturne Act III: Crescendo Part 1",
+        "releaseDate": "2024-04-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1085",
+        "seriesId": "detective-comics",
+        "issueNumber": "1085",
+        "title": "Gotham Nocturne Act III: Crescendo Part 2",
+        "releaseDate": "2024-05-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1086",
+        "seriesId": "detective-comics",
+        "issueNumber": "1086",
+        "title": "Gotham Nocturne Act III: Crescendo Part 3",
+        "releaseDate": "2024-06-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1087",
+        "seriesId": "detective-comics",
+        "issueNumber": "1087",
+        "title": "Gotham Nocturne Act III: Crescendo Part 4",
+        "releaseDate": "2024-07-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1088",
+        "seriesId": "detective-comics",
+        "issueNumber": "1088",
+        "title": "Gotham Nocturne Act III: Finale Part 1",
+        "releaseDate": "2024-08-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-dawn-1089",
+        "seriesId": "detective-comics",
+        "issueNumber": "1089",
+        "title": "Gotham Nocturne Act III: Finale Part 2",
+        "releaseDate": "2024-09-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1090",
+        "seriesId": "detective-comics",
+        "issueNumber": "1090",
+        "title": "Mercy of the Father Part 1",
+        "releaseDate": "2024-10-23",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1091",
+        "seriesId": "detective-comics",
+        "issueNumber": "1091",
+        "title": "Mercy of the Father Part 2",
+        "releaseDate": "2024-11-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1092",
+        "seriesId": "detective-comics",
+        "issueNumber": "1092",
+        "title": "Mercy of the Father Part 3",
+        "releaseDate": "2024-12-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1093",
+        "seriesId": "detective-comics",
+        "issueNumber": "1093",
+        "title": "Mercy of the Father Part 4",
+        "releaseDate": "2025-01-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1094",
+        "seriesId": "detective-comics",
+        "issueNumber": "1094",
+        "title": "Mercy of the Father Part 5",
+        "releaseDate": "2025-02-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1095",
+        "seriesId": "detective-comics",
+        "issueNumber": "1095",
+        "title": "Mercy of the Father Part 6",
+        "releaseDate": "2025-03-19",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1096",
+        "seriesId": "detective-comics",
+        "issueNumber": "1096",
+        "title": "Mercy of the Father Part 7",
+        "releaseDate": "2025-04-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1097",
+        "seriesId": "detective-comics",
+        "issueNumber": "1097",
+        "title": "Elixir Part 1",
+        "releaseDate": "2025-05-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1098",
+        "seriesId": "detective-comics",
+        "issueNumber": "1098",
+        "title": "Elixir Part 2",
+        "releaseDate": "2025-06-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1099",
+        "seriesId": "detective-comics",
+        "issueNumber": "1099",
+        "title": "Elixir Part 3",
+        "releaseDate": "2025-07-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1100",
+        "seriesId": "detective-comics",
+        "issueNumber": "1100",
+        "title": "Lost and Found",
+        "releaseDate": "2025-08-20",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": false
+    },
+    {
+        "id": "det-allin-1101",
+        "seriesId": "detective-comics",
+        "issueNumber": "1101",
+        "title": "The Courage That Kills Part 1",
+        "releaseDate": "2025-09-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1102",
+        "seriesId": "detective-comics",
+        "issueNumber": "1102",
+        "title": "The Courage That Kills Part 2",
+        "releaseDate": "2025-10-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1103",
+        "seriesId": "detective-comics",
+        "issueNumber": "1103",
+        "title": "The Courage That Kills Part 3",
+        "releaseDate": "2025-11-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1104",
+        "seriesId": "detective-comics",
+        "issueNumber": "1104",
+        "title": "The Courage That Kills Part 4",
+        "releaseDate": "2025-12-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1105",
+        "seriesId": "detective-comics",
+        "issueNumber": "1105",
+        "title": "The Courage That Kills Part 5",
+        "releaseDate": "2026-01-28",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1106",
+        "seriesId": "detective-comics",
+        "issueNumber": "1106",
+        "title": "The Courage That Kills Part 6",
+        "releaseDate": "2026-02-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1107",
+        "seriesId": "detective-comics",
+        "issueNumber": "1107",
+        "title": "Flight Part 1",
+        "releaseDate": "2026-03-25",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1108",
+        "seriesId": "detective-comics",
+        "issueNumber": "1108",
+        "title": "Flight Part 2",
+        "releaseDate": "2026-04-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1109",
+        "seriesId": "detective-comics",
+        "issueNumber": "1109",
+        "title": "Flight Part 3",
+        "releaseDate": "2026-05-27",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1110",
+        "seriesId": "detective-comics",
+        "issueNumber": "1110",
+        "title": "Flight Part 4",
+        "releaseDate": "2026-06-24",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1111",
+        "seriesId": "detective-comics",
+        "issueNumber": "1111",
+        "title": "Flight Part 5",
+        "releaseDate": "2026-07-22",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1112",
+        "seriesId": "detective-comics",
+        "issueNumber": "1112",
+        "title": "Flight Part 6",
+        "releaseDate": "2026-08-26",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1113",
+        "seriesId": "detective-comics",
+        "issueNumber": "1113",
+        "title": "Bad Seeds",
+        "releaseDate": "2026-09-16",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1114",
+        "seriesId": "detective-comics",
+        "issueNumber": "1114",
+        "title": "Bad Seeds",
+        "releaseDate": "2026-10-21",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "det-allin-1115",
+        "seriesId": "detective-comics",
+        "issueNumber": "1115",
+        "title": "Clark Kent: Murderer Part 1",
+        "releaseDate": "2026-11-18",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+
+
+    
+    {
+        "id": "bat4-1",
+        "seriesId": "batman-vol4",
+        "issueNumber": "1",
+        "title": "Vast Colors in the Dark",
+        "releaseDate": "2025-09-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-2",
+        "seriesId": "batman-vol4",
+        "issueNumber": "2",
+        "title": "Robin Rides the Black Mariah",
+        "releaseDate": "2025-10-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-3",
+        "seriesId": "batman-vol4",
+        "issueNumber": "3",
+        "title": "Crown of Storms",
+        "releaseDate": "2025-11-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-4",
+        "seriesId": "batman-vol4",
+        "issueNumber": "4",
+        "title": "Drop the Smoke",
+        "releaseDate": "2025-12-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-5",
+        "seriesId": "batman-vol4",
+        "issueNumber": "5",
+        "title": "Date Night",
+        "releaseDate": "2026-01-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-6",
+        "seriesId": "batman-vol4",
+        "issueNumber": "6",
+        "title": "Long Night",
+        "releaseDate": "2026-02-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-7",
+        "seriesId": "batman-vol4",
+        "issueNumber": "7",
+        "title": "Kill Switch",
+        "releaseDate": "2026-03-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-8",
+        "seriesId": "batman-vol4",
+        "issueNumber": "8",
+        "title": "Three Old Men One Night in Gotham",
+        "releaseDate": "2026-04-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-9",
+        "seriesId": "batman-vol4",
+        "issueNumber": "9",
+        "title": "Operation Peregrine",
+        "releaseDate": "2026-05-06",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-10",
+        "seriesId": "batman-vol4",
+        "issueNumber": "10",
+        "title": "Money and Blood",
+        "releaseDate": "2026-06-03",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-11",
+        "seriesId": "batman-vol4",
+        "issueNumber": "11",
+        "title": "Mutineers",
+        "releaseDate": "2026-07-01",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-12",
+        "seriesId": "batman-vol4",
+        "issueNumber": "12",
+        "title": "Verity",
+        "releaseDate": "2026-08-05",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-13",
+        "seriesId": "batman-vol4",
+        "issueNumber": "13",
+        "title": "Siege Tactics",
+        "releaseDate": "2026-09-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-14",
+        "seriesId": "batman-vol4",
+        "issueNumber": "14",
+        "title": "Bad Seeds",
+        "releaseDate": "2026-10-07",
+        "universe": "Prime Earth",
+        "isMajorCrossover": true,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-15",
+        "seriesId": "batman-vol4",
+        "issueNumber": "15",
+        "title": "Batman #15",
+        "releaseDate": "2026-11-04",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    },
+    {
+        "id": "bat4-16",
+        "seriesId": "batman-vol4",
+        "issueNumber": "16",
+        "title": "Batman #16",
+        "releaseDate": "2026-12-02",
+        "universe": "Prime Earth",
+        "isMajorCrossover": false,
+        "isKeyIssue": true
+    }
+
+
 ]

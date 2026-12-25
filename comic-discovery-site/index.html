@@ -6,7 +6,7 @@
 <title>ComicDisc — Comic Discovery</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Bangers&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -388,6 +388,71 @@
   }
   .char-detail-sub { font-size: 14px; color: var(--ink-muted); margin-top: 6px; }
 
+  /* ── TIMELINE ── */
+  .timeline-wrap {
+    border: var(--border);
+    border-radius: var(--r-lg);
+    background: var(--paper-warm);
+    padding: 1.75rem 1.5rem 1.25rem;
+    margin: 1.5rem 0 2rem;
+    overflow-x: auto;
+  }
+  .timeline-title {
+    font-family: var(--font-display);
+    font-size: 13px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--red); margin-bottom: 1.75rem;
+  }
+  .timeline-track {
+    position: relative;
+    min-width: max-content;
+    height: 110px;
+    padding: 0 40px;
+  }
+  .timeline-line {
+    position: absolute; left: 0; right: 0; top: 55px;
+    height: 2.5px; background: var(--ink);
+  }
+  .timeline-decade {
+    position: absolute; top: 55px;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+  }
+  .timeline-decade-dot {
+    background: var(--ink);
+    border: 2.5px solid var(--ink);
+    border-radius: 50%;
+    margin: 0 auto;
+    transition: background 0.12s, transform 0.12s;
+  }
+  .timeline-decade:hover .timeline-decade-dot,
+  .timeline-decade.open .timeline-decade-dot {
+    background: var(--red); border-color: var(--red);
+    transform: scale(1.15);
+  }
+  .timeline-decade-label {
+    position: absolute;
+    width: 90px;
+    left: 50%; transform: translateX(-50%);
+    text-align: center;
+    font-size: 11px; line-height: 1.3;
+  }
+  .timeline-decade-label.above { bottom: 20px; }
+  .timeline-decade-label.below { top: 20px; }
+  .timeline-decade-year { font-weight: 700; color: var(--ink); }
+  .timeline-decade-count { color: var(--ink-faint); font-size: 10px; margin-top: 1px; }
+  .timeline-dropdown {
+    display: none;
+    margin-top: 1.5rem;
+    border-top: 2px solid var(--rule);
+    padding-top: 1.25rem;
+  }
+  .timeline-dropdown.open { display: block; }
+  .timeline-dropdown-title {
+    font-family: var(--font-display);
+    font-size: 15px; letter-spacing: 1px;
+    margin-bottom: 10px; color: var(--ink);
+  }
+
   /* ── TABS ── */
   .tabs {
     display: flex; gap: 0;
@@ -553,6 +618,184 @@
   .footer-links { display: flex; gap: 20px; list-style: none; }
   .footer-links a { font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--ink-faint); text-decoration: none; }
   .footer-links a:hover { color: var(--red); }
+
+  /* ── LONGBOX (Arc Detail) ── */
+  .lb-font-display { font-family: 'Bangers', cursive; }
+  .lb-font-mono { font-family: var(--font-mono); }
+  .lb-wrap {
+    background: #d4c9b8;
+    color: #080808;
+    border-radius: var(--r-lg);
+    padding: 1.5rem;
+    display: flex; flex-direction: column; gap: 1rem;
+  }
+  .lb-header {
+    border-bottom: 1px solid #1a1408;
+    padding-bottom: 1rem;
+    display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .lb-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+    color: #3a2a18; margin-bottom: 4px;
+  }
+  .lb-title {
+    font-family: 'Bangers', cursive;
+    font-size: 44px; letter-spacing: 1.5px; line-height: 1;
+    color: #0a0a0a;
+  }
+  .lb-stats { display: flex; gap: 1.5rem; }
+  .lb-stat-num {
+    font-family: 'Bangers', cursive;
+    font-size: 26px; letter-spacing: 1px; color: #0a0a0a;
+    text-align: right;
+  }
+  .lb-stat-label {
+    font-family: var(--font-mono);
+    font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase;
+    color: #100e0b; text-align: right;
+  }
+  .lb-filters { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+  .lb-filter-chip {
+    font-family: var(--font-mono);
+    font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase;
+    padding: 6px 12px; border-radius: 3px;
+    border: 1px solid #1e1a10; color: #4a3a28;
+    background: none; cursor: pointer; transition: all 0.15s;
+    display: inline-flex; align-items: center; gap: 6px;
+  }
+  .lb-filter-chip:hover { border-color: #3a2e1e; color: #7a6a58; }
+  .lb-filter-chip.active { border-color: #0a0a0a; color: #322e28; background: rgba(212,201,184,0.08); }
+  .lb-filter-dot { width: 6px; height: 6px; border-radius: 50%; }
+  .lb-filter-count { margin-left: auto; font-family: var(--font-mono); font-size: 11px; color: #2a2018; }
+  .lb-main {
+    display: grid; grid-template-columns: 1fr 320px; gap: 1.25rem;
+  }
+  @media (max-width: 800px) { .lb-main { grid-template-columns: 1fr; } }
+  .lb-box { display: flex; flex-direction: column; min-height: 0; }
+  .lb-box-rim {
+    height: 18px; border-radius: 6px 6px 0 0;
+    border-left: 8px solid #1a1208; border-right: 8px solid #1a1208; border-top: 2px solid #1a1208;
+    background:
+      repeating-linear-gradient(90deg, transparent, transparent 2px, rgba(0,0,0,0.25) 2px, rgba(0,0,0,0.25) 4px),
+      linear-gradient(180deg, #2e2416 0%, #231c10 100%);
+  }
+  .lb-box-body { display: flex; flex: 1; min-height: 0; }
+  .lb-box-side { width: 8px; flex-shrink: 0; background: linear-gradient(90deg, #1a1208 0%, #231c10 40%, #1a1208 100%); }
+  .lb-box-interior {
+    flex: 1; background: #d4c9b8;
+    max-height: 560px; overflow-y: auto;
+    scrollbar-width: thin;
+  }
+  .lb-divider { position: relative; height: 36px; display: flex; align-items: stretch; }
+  .lb-divider-tab {
+    position: absolute; top: -18px;
+    height: 18px; width: 84px;
+    background: #1a1208; border-radius: 3px 3px 0 0;
+    display: flex; align-items: center; padding: 0 8px;
+  }
+  .lb-divider-tab.left { left: 20px; }
+  .lb-divider-tab.right { right: 20px; justify-content: flex-end; }
+  .lb-divider-tab span {
+    font-family: 'Bangers', cursive;
+    font-size: 11px; letter-spacing: 0.15em; color: #d4c9b8;
+  }
+  .lb-divider-body {
+    flex: 1; background: #1a1208;
+    display: flex; align-items: center; gap: 10px; padding: 0 14px;
+    border-bottom: 1px solid #3a2e1e;
+  }
+  .lb-divider-name { font-family: 'Bangers', cursive; font-size: 16px; letter-spacing: 0.1em; color: #d4c9b8; }
+  .lb-divider-rule { flex: 1; height: 1px; background: #3a2e1e; }
+  .lb-divider-count { font-family: var(--font-mono); font-size: 10px; color: #8a7a68; letter-spacing: 0.1em; }
+  .lb-spine {
+    display: flex; align-items: stretch; height: 42px;
+    cursor: pointer; border-bottom: 1px solid #b8ad9e;
+    transition: background 0.1s, transform 0.1s;
+  }
+  .lb-spine:hover { background: #c9bca4; transform: translateX(2px); }
+  .lb-spine.selected { background: #beb094; }
+  .lb-spine-stripe { width: 6px; flex-shrink: 0; }
+  .lb-spine-body { display: flex; align-items: center; flex: 1; min-width: 0; padding: 0 12px; gap: 10px; }
+  .lb-spine-selected-mark { width: 4px; height: 12px; border-radius: 2px; background: #1a1208; flex-shrink: 0; }
+  .lb-spine-title {
+    font-family: 'Bangers', cursive;
+    font-size: 15px; letter-spacing: 0.5px; line-height: 1;
+    flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    color: #5a4c38;
+  }
+  .lb-spine.selected .lb-spine-title, .lb-spine:hover .lb-spine-title { color: #1a1208; }
+  .lb-spine-num { font-family: var(--font-mono); font-size: 11px; color: #6a5a48; flex-shrink: 0; }
+  .lb-spine-year { font-family: var(--font-mono); font-size: 10px; color: #7a6a58; flex-shrink: 0; }
+  .lb-spine-tag {
+    font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.1em;
+    padding: 2px 6px; border-radius: 3px; flex-shrink: 0;
+  }
+  .lb-box-bottom {
+    height: 26px; border-radius: 0 0 6px 6px;
+    border-left: 8px solid #0a0600; border-right: 8px solid #0a0600; border-bottom: 2px solid #0a0600;
+    background: linear-gradient(180deg, #1e1810 0%, #120e06 100%);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.6);
+  }
+  .lb-box-shadow { height: 6px; margin: 0 12px; background: rgba(0,0,0,0.4); border-radius: 0 0 50% 50%; filter: blur(3px); }
+
+  /* Detail panel */
+  .lb-panel {
+    border: 1px solid #1a1408; border-radius: 3px;
+    background: #d4c9b8; padding: 1.1rem;
+    max-height: 560px; overflow-y: auto;
+  }
+  .lb-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; height: 100%; padding: 2.5rem 0; text-align: center; }
+  .lb-empty-title { font-family: 'Bangers', cursive; font-size: 20px; letter-spacing: 0.1em; color: #3a3028; text-transform: uppercase; }
+  .lb-empty-sub { font-family: var(--font-mono); font-size: 10px; color: #2a2018; letter-spacing: 0.1em; }
+  .lb-cover {
+    position: relative; width: 100%; aspect-ratio: 2/3;
+    border-radius: 2px; overflow: hidden; margin-bottom: 1.25rem;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+  }
+  .lb-cover::after {
+    content: ''; position: absolute; inset: 0; opacity: 0.1; pointer-events: none;
+    background-image: radial-gradient(circle, #fff 1px, transparent 1px);
+    background-size: 6px 6px;
+  }
+  .lb-cover-inner { position: absolute; inset: 0; padding: 14px; display: flex; flex-direction: column; }
+  .lb-cover-banner {
+    align-self: flex-start; padding: 3px 8px; color: #fff;
+    font-family: 'Bangers', cursive; font-size: 15px; letter-spacing: 0.15em;
+  }
+  .lb-cover-title {
+    margin-top: auto; font-family: 'Bangers', cursive; font-size: 32px; line-height: 1; letter-spacing: 0.5px;
+    text-shadow: 2px 3px 0 rgba(0,0,0,0.6);
+  }
+  .lb-cover-issue { font-family: 'Bangers', cursive; font-size: 18px; margin-top: 4px; opacity: 0.75; }
+  .lb-cover-year {
+    position: absolute; top: 10px; right: 10px;
+    font-family: var(--font-mono); font-size: 10px; color: rgba(1, 1, 1, 0.6);
+    background: rgba(0,0,0,0.5); padding: 3px 7px; border-radius: 2px;
+  }
+  .lb-panel-titlerow { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
+  .lb-panel-title { font-family: 'Bangers', cursive; font-size: 22px; letter-spacing: 0.5px; color: #050505; line-height: 1.1; }
+  .lb-panel-sub { font-family: 'Bangers', cursive; font-size: 15px; color: #7a6a58; letter-spacing: 0.5px; margin-top: 2px; }
+  .lb-panel-close {
+    flex-shrink: 0; width: 26px; height: 26px; border-radius: 3px;
+    border: 1px solid #2e2418; background: none; color: #5a4a38;
+    font-family: var(--font-mono); font-size: 13px; cursor: pointer;
+  }
+  .lb-panel-close:hover { color: #d4c9b8; border-color: #5a4a38; }
+  .lb-pill {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-family: var(--font-mono); font-size: 10px; font-weight: 500;
+    padding: 5px 10px; border-radius: 3px; margin-bottom: 10px;
+  }
+  .lb-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 8px; }
+  .lb-grid-cell { background: #0e0b08; border: 1px solid #1e1a10; border-radius: 2px; padding: 8px 10px; }
+  .lb-grid-label { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #4a3a28; margin-bottom: 3px; }
+  .lb-grid-value { font-family: 'Bangers', cursive; font-size: 15px; letter-spacing: 0.5px; color: #d4c9b8; }
+  .lb-grid-value.small { font-family: var(--font-sans, var(--font-body)); font-size: 12px; font-weight: 500; color: #a09080; }
+  .lb-notes { background: #0e0b08; border: 1px solid #1e1a10; border-radius: 2px; padding: 8px 10px; }
+  .lb-notes-label { font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.2em; text-transform: uppercase; color: #4a3a28; margin-bottom: 5px; }
+  .lb-notes-body { font-size: 12px; color: #8a7a68; line-height: 1.6; }
 
   /* ── BACK LINK ── */
   .back-link {
@@ -1052,12 +1295,13 @@ async function openCharacter(id) {
   const container = document.getElementById('char-detail-content');
   container.innerHTML = '<div class="loading">Loading…</div>';
   try {
-    const [char, jumpingPoints, supportingCast, issues, storyArcs] = await Promise.all([
+    const [char, jumpingPoints, supportingCast, issues, storyArcs, timeline] = await Promise.all([
       api(`/api/characters/${id}`),
       api(`/api/characters/${id}/jumping-points`).catch(() => []),
       api(`/api/characters/${id}/supporting-cast`).catch(() => []),
       api(`/api/characters/${id}/issues`).catch(() => []),
       api(`/api/characters/${id}/story-arcs`).catch(() => []),
+      api(`/api/characters/${id}/timeline`).catch(() => ({ events: [] })),
     ]);
     const pub = char.publisher || {};
     const c = pubColor(pub.id || char.publisherId);
@@ -1100,11 +1344,60 @@ async function openCharacter(id) {
     const arcsHTML = storyArcs.length
       ? storyArcs.map(arc => `<div class="jp-card" onclick="openArc('${arc.id}')" style="cursor:pointer"><div class="jp-tier">Story Arc</div><div class="jp-title">${arc.title}</div>${arc.description?`<div class="jp-blurb">${arc.description}</div>`:''}</div>`).join('')
       : '<p class="empty">No story arcs linked yet.</p>';
+
+    const timelineEvents = (timeline.events || []).filter(e => e.earliestDate)
+      .sort((a, b) => new Date(a.earliestDate) - new Date(b.earliestDate));
+    let timelineHTML = '';
+    if (timelineEvents.length) {
+      const decadeMap = new Map();
+      timelineEvents.forEach(e => {
+        const year = new Date(e.earliestDate).getFullYear();
+        const decade = Math.floor(year / 10) * 10;
+        if (!decadeMap.has(decade)) decadeMap.set(decade, []);
+        decadeMap.get(decade).push(e);
+      });
+      const decades = [...decadeMap.entries()].sort((a, b) => a[0] - b[0]);
+      const maxCount = Math.max(...decades.map(([, arcs]) => arcs.length));
+
+      const dotsHTML = decades.map(([decade, arcs], i) => {
+        const pct = decades.length > 1 ? (i / (decades.length - 1)) * 100 : 50;
+        const size = 10 + (arcs.length / maxCount) * 18;
+        const above = i % 2 === 0;
+        return `
+          <div class="timeline-decade" id="decade-dot-${id}-${decade}" style="left:${pct}%" onclick="toggleDecade('${id}', ${decade})">
+            <div class="timeline-decade-dot" style="width:${size}px;height:${size}px"></div>
+            <div class="timeline-decade-label ${above ? 'above' : 'below'}">
+              <div class="timeline-decade-year">${decade}s</div>
+              <div class="timeline-decade-count">${arcs.length} arc${arcs.length !== 1 ? 's' : ''}</div>
+            </div>
+          </div>`;
+      }).join('');
+
+      const dropdownsHTML = decades.map(([decade, arcs]) => `
+        <div class="timeline-dropdown" id="decade-dropdown-${id}-${decade}">
+          <div class="timeline-dropdown-title">${decade}s</div>
+          ${arcs.map(a => `<div class="jp-card" onclick="event.stopPropagation();openArc('${a.id}')" style="cursor:pointer">
+            <div class="jp-tier">${new Date(a.earliestDate).getFullYear()}</div>
+            <div class="jp-title">${a.title}</div>
+            <div class="jp-blurb">${a.issueCount} issue${a.issueCount !== 1 ? 's' : ''}</div>
+          </div>`).join('')}
+        </div>`).join('');
+
+      timelineHTML = `
+        <div class="timeline-wrap">
+          <div class="timeline-title">Timeline</div>
+          <div class="timeline-track" style="width:${Math.max(500, decades.length * 110)}px">
+            <div class="timeline-line"></div>
+            ${dotsHTML}
+          </div>
+          ${dropdownsHTML}
+        </div>`;
+    }
     const tabs = [
       ...(jumpingPoints.length ? [{ id: 'start', label: 'Where to Start', content: jpHTML }] : []),
-      { id: 'issues', label: 'Issues', content: allIssuesHTML },
       ...(storyArcs.length ? [{ id: 'arcs', label: 'Story Arcs', content: arcsHTML }] : []),
       ...(supportingCast.length ? [{ id: 'cast', label: 'Supporting Cast', content: castHTML }] : []),
+      { id: 'issues', label: 'Issues', content: allIssuesHTML },
     ];
     container.innerHTML = `
       <div class="char-detail-header">
@@ -1114,10 +1407,11 @@ async function openCharacter(id) {
           <div class="char-detail-sub">${pub.name||char.publisherId||''} · ${char.description||''}</div>
         </div>
       </div>
+      ${timelineHTML}
       <div class="tabs" id="tabs-${id}">
-        ${tabs.map((t,i)=>`<button class="tab ${i===0?'active':''}" onclick="switchTab('${id}','${t.id}',this)">${t.label}</button>`).join('')}
+        ${tabs.map((t)=>`<button class="tab" onclick="switchTab('${id}','${t.id}',this)">${t.label}</button>`).join('')}
       </div>
-      ${tabs.map((t,i)=>`<div class="tab-panel ${i===0?'active':''}" id="tp-${id}-${t.id}">${t.content}</div>`).join('')}`;
+      ${tabs.map((t)=>`<div class="tab-panel" id="tp-${id}-${t.id}">${t.content}</div>`).join('')}`;
   } catch (e) {
     container.innerHTML = errBanner(e.message);
   }
@@ -1162,48 +1456,195 @@ async function openTeam(id) {
   } catch (e) { container.innerHTML = errBanner(e.message); }
 }
 
+const SERIES_COLORS = ['#c91b1b','#1a3f8f','#2a7a2a','#7a3a00','#6b1a7a','#0a5c1a','#8b1a00','#1a1a6b','#8b1a1a','#3a7a7a'];
+
 async function openArc(id) {
   showView('arc');
   const container = document.getElementById('arc-detail-content');
   container.innerHTML = '<div class="loading">Loading…</div>';
   try {
     const arc = await api(`/api/story-arcs/${id}`);
-    const pub = arc.publisher || {};
-    const c = pubColor(pub.id || arc.publisherId);
-    const issues = arc.issues || [];
-    const issuesHTML = issues.length
-      ? `<div class="ro-list">${issues.map((link, i) => {
-          const iss = link.issue || {};
-          const series = iss.series || {};
-          const date = iss.releaseDate ? new Date(iss.releaseDate).getFullYear() : '';
-          const firstApps = (iss.characterLinks || []).filter(l => l.isFirstAppearance);
-          const firstAppNames = firstApps.map(l => l.character.name).join(', ');
-          return `<div class="ro-item">
-            <div class="ro-n">${String(i+1).padStart(2,'0')}</div>
-            <div class="ro-info">
-              <div class="ro-title">${iss.title||'Untitled'}</div>
-              <div class="ro-sub">${series.title||''} #${iss.issueNumber||'?'} · ${date}</div>
-              ${iss.isKeyIssue?`<span class="badge badge-key" style="margin-top:5px">Key Issue</span>`:''}
-              ${iss.isMajorCrossover?`<span class="badge badge-cross" style="margin-top:5px">Crossover</span>`:''}
+    const issues = (arc.issues || []).map(link => link.issue || {});
+
+    window.__lbIssues = {};
+    issues.forEach((iss, i) => { window.__lbIssues[iss.id || i] = iss; });
+
+    window.__lbSeriesColors = window.__lbSeriesColors || {};
+    let colorIdx = 0;
+    function colorForSeries(name) {
+      if (!window.__lbSeriesColors[name]) {
+        window.__lbSeriesColors[name] = SERIES_COLORS[colorIdx % SERIES_COLORS.length];
+        colorIdx++;
+      }
+      return window.__lbSeriesColors[name];
+    }
+
+    const seriesList = [];
+    issues.forEach(iss => {
+      const s = (iss.series && iss.series.title) || 'Unknown';
+      if (!seriesList.includes(s)) seriesList.push(s);
+      colorForSeries(s);
+    });
+
+    const keyCount = issues.filter(i => i.isKeyIssue).length;
+
+    function tagBadges(iss) {
+      const tags = [];
+      if (iss.isKeyIssue) tags.push('<span class="lb-spine-tag" style="color:#f5c518;background:rgba(245,197,24,0.12)">KEY</span>');
+      if (iss.isMajorCrossover) tags.push('<span class="lb-spine-tag" style="color:#e63329;background:rgba(230,51,41,0.12)">X-OVER</span>');
+      const firstApps = (iss.characterLinks || []).filter(l => l.isFirstAppearance);
+      if (firstApps.length) tags.push('<span class="lb-spine-tag" style="color:#7fc47f;background:rgba(127,196,127,0.12)">1ST</span>');
+      return tags.join('');
+    }
+
+    function renderSpines(filterSeries) {
+      let html = '';
+      let lastSeries = null;
+      let dividerIdx = 0;
+      issues.forEach((iss) => {
+        const seriesName = (iss.series && iss.series.title) || 'Unknown';
+        if (filterSeries !== 'All' && seriesName !== filterSeries) return;
+        if (seriesName !== lastSeries) {
+          const countInSeries = issues.filter(x => ((x.series && x.series.title) || 'Unknown') === seriesName).length;
+          const side = dividerIdx % 2 === 0 ? 'left' : 'right';
+          html += `
+            <div class="lb-divider">
+              <div class="lb-divider-tab ${side}"><span>${seriesName}</span></div>
+              <div class="lb-divider-body">
+                <span class="lb-divider-name">${seriesName}</span>
+                <div class="lb-divider-rule"></div>
+                <span class="lb-divider-count">${countInSeries} issue${countInSeries !== 1 ? 's' : ''}</span>
+              </div>
+            </div>`;
+          lastSeries = seriesName;
+          dividerIdx++;
+        }
+        const year = iss.releaseDate ? new Date(iss.releaseDate).getFullYear() : '';
+        html += `
+          <div class="lb-spine" id="lb-spine-${iss.id}" onclick="selectSpine('${iss.id}', this)">
+            <div class="lb-spine-stripe" style="background:${colorForSeries(seriesName)}"></div>
+            <div class="lb-spine-body">
+              <span class="lb-spine-title">${iss.title || 'Untitled'}</span>
+              <span class="lb-spine-num">#${iss.issueNumber || '?'}</span>
+              <span class="lb-spine-year">${year}</span>
+              ${tagBadges(iss)}
             </div>
-            ${firstAppNames?`<div style="position:relative;flex-shrink:0" class="fa-dot-wrap">
-              <div onclick="this.nextElementSibling.classList.toggle('show')" style="width:8px;height:8px;border-radius:50%;background:var(--success);cursor:pointer;margin-top:4px;"></div>
-              <div class="fa-tooltip" style="display:none;position:absolute;right:0;top:16px;background:var(--ink);color:white;font-size:11px;padding:6px 10px;border-radius:var(--r-md);white-space:nowrap;z-index:10;font-weight:500;">1st: ${firstAppNames}</div>
-            </div>`:''}
           </div>`;
-        }).join('')}</div>`
-      : '<p class="empty">No issues linked yet.</p>';
+      });
+      return html || '<div style="padding:2rem;text-align:center;font-family:var(--font-mono);font-size:11px;color:#2a2018">No issues found</div>';
+    }
+
+    const filterChipsHTML = ['All', ...seriesList].map(s => {
+      const count = s === 'All' ? issues.length : issues.filter(i => ((i.series && i.series.title) || 'Unknown') === s).length;
+      const dot = s === 'All' ? '' : `<span class="lb-filter-dot" style="background:${colorForSeries(s)}"></span>`;
+      return `<button class="lb-filter-chip ${s === 'All' ? 'active' : ''}" onclick="filterLongbox('${id}', '${s.replace(/'/g, "\\'")}', this)">${dot}${s} · ${count}</button>`;
+    }).join('');
+
     container.innerHTML = `
-      <div class="char-detail-header">
-        <div class="char-detail-avatar" style="background:${c.bg};color:${c.text};font-size:11px">ARC</div>
-        <div>
-          <div class="char-detail-name">${arc.title}</div>
-          <div class="char-detail-sub">${pub.name||''} · ${arc.description||''}</div>
+      <div class="lb-wrap">
+        <div class="lb-header">
+          <div>
+            <div class="lb-eyebrow">Story Arc</div>
+            <div class="lb-title">${arc.title}</div>
+          </div>
+          <div class="lb-stats">
+            <div><div class="lb-stat-num">${issues.length}</div><div class="lb-stat-label">Issues</div></div>
+            <div><div class="lb-stat-num">${keyCount}</div><div class="lb-stat-label">Key Issues</div></div>
+          </div>
         </div>
-      </div>
-      <div style="margin-bottom:1rem;font-size:13px;color:var(--ink-muted);font-weight:700;letter-spacing:1px;text-transform:uppercase">${issues.length} issue${issues.length!==1?'s':''}</div>
-      ${issuesHTML}`;
+        <div class="lb-filters">${filterChipsHTML}</div>
+        <div class="lb-main">
+          <div class="lb-box">
+            <div class="lb-box-rim"></div>
+            <div class="lb-box-body">
+              <div class="lb-box-side"></div>
+              <div class="lb-box-interior" id="lb-interior-${id}">${renderSpines('All')}</div>
+              <div class="lb-box-side"></div>
+            </div>
+            <div class="lb-box-bottom"></div>
+            <div class="lb-box-shadow"></div>
+          </div>
+          <div class="lb-panel" id="lb-panel-${id}">
+            <div class="lb-empty">
+              <div class="lb-empty-title">Select an Issue</div>
+              <div class="lb-empty-sub">Click any spine to view details</div>
+            </div>
+          </div>
+        </div>
+      </div>`;
+
+    window.__lbRenderSpines = window.__lbRenderSpines || {};
+    window.__lbRenderSpines[id] = renderSpines;
   } catch (e) { container.innerHTML = errBanner(e.message); }
+}
+
+function filterLongbox(arcId, series, btn) {
+  document.querySelectorAll('.lb-filter-chip').forEach(c => c.classList.remove('active'));
+  btn.classList.add('active');
+  const interior = document.getElementById(`lb-interior-${arcId}`);
+  if (interior && window.__lbRenderSpines && window.__lbRenderSpines[arcId]) {
+    interior.innerHTML = window.__lbRenderSpines[arcId](series);
+  }
+}
+
+function selectSpine(issueId, rowEl) {
+  document.querySelectorAll('.lb-spine.selected').forEach(r => r.classList.remove('selected'));
+  rowEl.classList.add('selected');
+  const iss = window.__lbIssues[issueId];
+  if (!iss) return;
+  const panel = rowEl.closest('.lb-main').querySelector('.lb-panel');
+  if (!panel) return;
+  const year = iss.releaseDate ? new Date(iss.releaseDate).getFullYear() : '';
+  const series = (iss.series && iss.series.title) || '';
+  const stripeColor = (window.__lbSeriesColors && window.__lbSeriesColors[series]) || '#3a2e1e';
+  const writers = (iss.creatorLinks || []).filter(l => l.role === 'writer').map(l => l.creator.name).join(', ');
+  const pencilers = (iss.creatorLinks || []).filter(l => l.role === 'penciler').map(l => l.creator.name).join(', ');
+  const firstApps = (iss.characterLinks || []).filter(l => l.isFirstAppearance).map(l => l.character.name).join(', ');
+  const highlights = [
+    iss.isKeyIssue ? 'Key Issue' : '',
+    iss.isMajorCrossover ? 'Major Crossover' : '',
+    firstApps ? `First appearance: ${firstApps}` : '',
+  ].filter(Boolean).join(' · ') || 'No additional highlights recorded.';
+
+  panel.innerHTML = `
+    <div class="lb-cover" style="background:linear-gradient(135deg, ${stripeColor} 0%, #1a1208 100%)">
+      <div class="lb-cover-inner">
+        <div class="lb-cover-banner" style="background:${stripeColor}">${series.toUpperCase()}</div>
+        <div class="lb-cover-title">${(iss.title || 'UNTITLED').toUpperCase()}</div>
+        <div class="lb-cover-issue">#${iss.issueNumber || '?'}</div>
+      </div>
+      <div class="lb-cover-year">© ${year || '—'}</div>
+    </div>
+    <div class="lb-panel-titlerow">
+      <div>
+        <div class="lb-panel-title">${iss.title || 'Untitled'}</div>
+        <div class="lb-panel-sub">#${iss.issueNumber || '?'} · ${year}</div>
+      </div>
+      <button class="lb-panel-close" onclick="clearSpineSelection(this)">×</button>
+    </div>
+    <div class="lb-pill" style="background:rgba(212,201,184,0.1);color:#d4c9b8">${series}</div>
+    <div class="lb-grid">
+      <div class="lb-grid-cell"><div class="lb-grid-label">Year</div><div class="lb-grid-value">${year || '—'}</div></div>
+      <div class="lb-grid-cell"><div class="lb-grid-label">Issue</div><div class="lb-grid-value">#${iss.issueNumber || '?'}</div></div>
+      ${writers ? `<div class="lb-grid-cell"><div class="lb-grid-label">Writer</div><div class="lb-grid-value small">${writers}</div></div>` : ''}
+      ${pencilers ? `<div class="lb-grid-cell"><div class="lb-grid-label">Artist</div><div class="lb-grid-value small">${pencilers}</div></div>` : ''}
+    </div>
+    <div class="lb-notes">
+      <div class="lb-notes-label">Highlights</div>
+      <div class="lb-notes-body">${highlights}</div>
+    </div>`;
+}
+
+function clearSpineSelection(btn) {
+  const panel = btn.closest('.lb-panel');
+  document.querySelectorAll('.lb-spine.selected').forEach(r => r.classList.remove('selected'));
+  if (panel) {
+    panel.innerHTML = `
+      <div class="lb-empty">
+        <div class="lb-empty-title">Select an Issue</div>
+        <div class="lb-empty-sub">Click any spine to view details</div>
+      </div>`;
+  }
 }
 
 function switchTab(charId, tabId, btn) {
@@ -1212,6 +1653,19 @@ function switchTab(charId, tabId, btn) {
   document.querySelectorAll(`[id^="tp-${charId}-"]`).forEach(p => p.classList.remove('active'));
   const panel = document.getElementById(`tp-${charId}-${tabId}`);
   if (panel) panel.classList.add('active');
+}
+
+function toggleDecade(charId, decade) {
+  const targetDot = document.getElementById(`decade-dot-${charId}-${decade}`);
+  const targetDropdown = document.getElementById(`decade-dropdown-${charId}-${decade}`);
+  if (!targetDot || !targetDropdown) return;
+  const wasOpen = targetDropdown.classList.contains('open');
+  document.querySelectorAll('.timeline-decade.open').forEach(d => d.classList.remove('open'));
+  document.querySelectorAll('.timeline-dropdown.open').forEach(d => d.classList.remove('open'));
+  if (!wasOpen) {
+    targetDot.classList.add('open');
+    targetDropdown.classList.add('open');
+  }
 }
 
 document.addEventListener('click', e => {
