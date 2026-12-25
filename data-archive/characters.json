@@ -1543,8 +1543,7 @@
     },
     {
         "id": "terry-mcginnis",
-        "name": "Batman (Terry McGinnis)",
-        "alterEgoOf": "terry-mcginnis",
+        "name": "Terry McGinnis",
         "description": "Terry McGinnis is the future Batman, originally from the Batman Beyond series.",
         "publisherId": "dc"
     },
