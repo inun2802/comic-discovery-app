@@ -1,24 +1,24 @@
 [
   {
-    "id": "superman-birthright",
-    "name": "Birthright",
+    "id": "superman-for-all-seasons",
+    "name": "Superman For All Seasons",
     "publisherId": "dc",
     "heroes": ["superman"],
     "supporting": ["lois-lane", 
                     "jimmy-olsen", 
                     "perry-white", 
+                    "lana-lang", 
+                    "pete-ross", 
                     "jonathan-kent", 
-                    "martha-kent", 
-                    "jor-el", 
-                    "lara"],
+                    "martha-kent"],
     "villains": ["lex-luthor"],
     "minorVillains": [],
     "teams": [],
-    "creators": {"writers": ["mark-waid"], "artists": ["leinil-francis-yu"]},
-    "issues": ["superman-birthright:1-12"],
+    "creators": {"writers": ["jeph-loeb"], "artists": ["tim-sale"]},
+    "issues": ["superman-for-all-seasons:1-4"],
     "order": 1,
     "tier": "start-here",
-    "why": "A modern take on the origin that needs no background reading (One of many retellings and retcons of Superman's Origin). Just don't read the Post Crisis version."
+    "why": "A short look into Clark's early years in Smallville and Metropolis. A modern coming-of-age story."
   },
 
   {
@@ -45,30 +45,30 @@
     "creators": {"writers": ["grant-morrison"], "artists": ["frank-quitely"]},
     "issues": ["all-star-superman:1-12"],
     "order": 2,
-    "tier": "essential",
+    "tier": "start-here",
     "why": "Superman is dying and has work to finish. It stands alone outside the main timeline, so read it any time."
   },
 
   {
-    "id": "superman-for-all-seasons",
-    "name": "Superman For All Seasons",
+    "id": "superman-birthright",
+    "name": "Birthright",
     "publisherId": "dc",
     "heroes": ["superman"],
     "supporting": ["lois-lane", 
                     "jimmy-olsen", 
                     "perry-white", 
-                    "lana-lang", 
-                    "pete-ross", 
                     "jonathan-kent", 
-                    "martha-kent"],
+                    "martha-kent", 
+                    "jor-el", 
+                    "lara"],
     "villains": ["lex-luthor"],
     "minorVillains": [],
     "teams": [],
-    "creators": {"writers": ["jeph-loeb"], "artists": ["tim-sale"]},
-    "issues": ["superman-for-all-seasons:1-4"],
+    "creators": {"writers": ["mark-waid"], "artists": ["leinil-francis-yu"]},
+    "issues": ["superman-birthright:1-12"],
     "order": 3,
-    "tier": "essential",
-    "why": "A short, quiet look at Clark's early years in Smallville and Metropolis, told by the people around him."
+    "tier": "start-here",
+    "why": "A modern take on the origin that needs no background reading (One of many retellings and retcons of Superman's Origin). Just don't read the Post Crisis version."
   },
 
   {
@@ -287,6 +287,28 @@
     "order": 12,
     "tier": "deeper-cut",
     "why": "A recent fresh start: Lex hands Superman his company. Good if you want to follow newer comics."
-  }
+  },
   
+  {
+    "id": "for-the-man-who-has-everything",
+    "name": "For the Man Who Has Everything",
+    "publisherId": "dc",
+    "heroes": ["superman"],
+    "supporting": ["lois-lane", 
+                    "jimmy-olsen", 
+                    "perry-white", 
+                    "lex-luthor", 
+                    "mercy-graves", 
+                    "marilyn-moonlight"],
+    "villains": ["parasite"],
+    "minorVillains": ["dr-pharm", 
+                      "mr-graft", 
+                      "silver-banshee"],
+    "teams": [],
+    "creators": {"writers": ["alan-moore"], "artists": ["dave-gibbons"]},
+    "issues": ["superman-vol6:1-5"],
+    "order": 13,
+    "tier": "deeper-cut",
+    "why": "A recent fresh start: Lex hands Superman his company. Good if you want to follow newer comics."
+  }
 ]

@@ -7,6 +7,7 @@ import seriesRoutes from "./routes/series.routes.js";
 import teamsRoutes from "./routes/teams.routes.js";
 import storyArcsRoutes from "./routes/storyArcs.routes.js";
 import creatorsRoutes from "./routes/creators.routes.js";
+import coversRouter from "./routes/covers.routes.js";
 import cors from "cors";
 
 const app = express();
@@ -32,6 +33,7 @@ app.use("/api/series", seriesRoutes);
 app.use("/api/teams", teamsRoutes);
 app.use("/api/story-arcs", storyArcsRoutes);
 app.use("/api/creators", creatorsRoutes);
+app.use("/api/covers", coversRouter);
 
 app.listen(PORT, () => {
   console.log(`API listening on http://localhost:${PORT}`);
