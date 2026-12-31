@@ -1,4 +1,5 @@
 import { prisma } from "../prisma.js";
+import { compareIssueNumbers, findArcs } from "../services/storyArcs.service.js";
 
 export async function createIssue(req, res) {
   try {
@@ -36,12 +37,15 @@ export async function getAllIssues(req, res) {
     const { universe, isFirstAppearance, isMajorCrossover, isKeyIssue } = req.query;
 
     const where = {};
-    
+
     if (universe) {
       where.universe = universe;
     }
-    if (isFirstAppearance !== undefined) {
-      where.isFirstAppearance = isFirstAppearance === "true";
+    if (isFirstAppearance === "true") {
+      where.OR = [{ isFirstAppearance: true }, { firstAppearances: { some: {} } }];
+    } else if (isFirstAppearance !== undefined) {
+      where.isFirstAppearance = false;
+      where.firstAppearances = { none: {} };
     }
     if (isMajorCrossover !== undefined) {
       where.isMajorCrossover = isMajorCrossover === "true";
@@ -55,10 +59,14 @@ export async function getAllIssues(req, res) {
       include: {
         series: true,
       },
-      orderBy: {
-        releaseDate: "asc",
-      }
     });
+
+    // Dated issues first, then everything else by series and number.
+    issues.sort((a, b) =>
+      (a.releaseDate ?? Infinity) - (b.releaseDate ?? Infinity) ||
+      a.series.title.localeCompare(b.series.title) ||
+      compareIssueNumbers(a, b)
+    );
 
     res.json(issues);
   } catch (error) {
@@ -79,11 +87,23 @@ export async function getIssueById(req, res) {
         creatorLinks: {
           include: { creator: true },
         },
+        firstAppearances: {
+          include: { character: true },
+        },
       },
     });
 
     if (!issue) return res.status(404).json({ error: "Issue not found" });
-    res.json(issue);
+
+    const { firstAppearances, ...rest } = issue;
+    const arcs = await findArcs({ issues: { some: { issueId: issue.id } } });
+
+    res.json({
+      ...rest,
+      firstAppearances: firstAppearances.map((first) => first.character),
+      // The cast and creators here belong to the whole arc, not just this issue.
+      storyArcs: arcs.map(({ issues, ...arc }) => arc),
+    });
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: error.message });

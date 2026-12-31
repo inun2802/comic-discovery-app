@@ -1,4 +1,5 @@
 import { prisma } from "../prisma.js";
+import { findArcs } from "../services/storyArcs.service.js";
 
 export async function getAllTeams(req, res) {
   try {
@@ -29,7 +30,9 @@ export async function getTeamById(req, res) {
       },
     });
     if (!team) return res.status(404).json({ error: "Team not found" });
-    res.json(team);
+
+    const arcs = await findArcs({ teams: { some: { teamId: team.id } } });
+    res.json({ ...team, storyArcs: arcs.map(({ issues, ...arc }) => arc) });
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: error.message });

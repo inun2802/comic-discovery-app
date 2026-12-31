@@ -1,4 +1,5 @@
 import { prisma } from "../prisma.js";
+import { findArcs } from "../services/storyArcs.service.js";
 
 export async function getAllCreators(req, res) {
   try {
@@ -9,13 +10,17 @@ export async function getAllCreators(req, res) {
           select: { role: true },
           distinct: ["role"],
         },
+        arcLinks: {
+          select: { role: true, storyArcId: true },
+        },
       },
     });
 
-    // Tag each creator with their roles
-    const tagged = creators.map(cr => ({
+    // Tag each creator with their roles, from both issue and arc credits
+    const tagged = creators.map(({ arcLinks, ...cr }) => ({
       ...cr,
-      roles: [...new Set(cr.issueLinks.map(l => l.role))],
+      roles: [...new Set([...arcLinks, ...cr.issueLinks].map(l => l.role))],
+      arcCount: new Set(arcLinks.map(l => l.storyArcId)).size,
     }));
 
     res.json(tagged);
@@ -55,7 +60,17 @@ export async function getCreatorById(req, res) {
       byRole[role][seriesTitle].push(link.issue?.issueNumber);
     }
 
-    res.json({ ...creator, byRole });
+    // Arcs they worked on, with what they did on each one
+    const arcs = await findArcs({ creators: { some: { creatorId: creator.id } } });
+    const storyArcs = arcs.map(({ issues, ...arc }) => ({
+      ...arc,
+      roles: [
+        ...(arc.creators.writers.some(c => c.id === creator.id) ? ["writer"] : []),
+        ...(arc.creators.artists.some(c => c.id === creator.id) ? ["artist"] : []),
+      ],
+    }));
+
+    res.json({ ...creator, byRole, storyArcs });
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: error.message });

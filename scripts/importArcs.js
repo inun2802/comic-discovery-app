@@ -13,19 +13,21 @@ const ROLES = {
   villains: "villain",
   minorVillains: "minorVillain",
 };
+const CREATOR_ROLES = { writers: "writer", artists: "artist" };
 const TIERS = ["start-here", "essential", "deeper-cut"];
 
-export function planArcs({ arcs, firstAppearances, characters, series, issues, teams, storyArcs }) {
+export function planArcs({ arcs, firstAppearances, characters, series, issues, teams, creators, storyArcs }) {
   const errors = [];
   const characterIds = new Set(characters.map(c => c.id));
   const teamIds = new Set(teams.map(t => t.id));
+  const creatorIds = new Set(creators.map(c => c.id));
   const seriesById = new Map(series.map(s => [s.id, s]));
   const issueIds = new Set(issues.map(i => i.id));
   const issueByNumber = new Map(issues.map(i => [`${i.seriesId}:${i.issueNumber}`, i.id]));
   const newIssues = [];
 
-  // Same name under two ids breaks the unique (publisherId, name) rule.
-  for (const [label, rows, key] of [["character", characters, "name"], ["team", teams, "name"]]) {
+  // The same name under two ids is a duplicate.
+  for (const [label, rows, key] of [["character", characters, "name"], ["team", teams, "name"], ["creator", creators, "name"]]) {
     const names = new Map();
     for (const row of rows) {
       const name = `${row.publisherId}|${row[key]}`;
@@ -112,6 +114,19 @@ export function planArcs({ arcs, firstAppearances, characters, series, issues, t
       return { storyArcId: arc.id, teamId };
     });
 
+    const credits = [];
+    for (const [field, role] of Object.entries(CREATOR_ROLES)) {
+      const list = arc.creators?.[field] ?? [];
+      if (new Set(list).size !== list.length) errors.push(`${where} lists the same creator twice in ${field}`);
+      for (const creatorId of list) {
+        if (!creatorIds.has(creatorId)) errors.push(`${where}: creator "${creatorId}" is not in creators.json`);
+        credits.push({ storyArcId: arc.id, creatorId, role, order: credits.length + 1 });
+      }
+    }
+    for (const field of Object.keys(arc.creators ?? {})) {
+      if (!CREATOR_ROLES[field]) errors.push(`${where}: creators can only have writers and artists, not "${field}"`);
+    }
+
     const ids = (arc.issues ?? []).flatMap(ref => resolve(ref, where));
     if (!ids.length) errors.push(`${where} has no issues`);
     if (new Set(ids).size !== ids.length) errors.push(`${where} lists the same issue twice`);
@@ -127,6 +142,7 @@ export function planArcs({ arcs, firstAppearances, characters, series, issues, t
       },
       cast,
       teamLinks,
+      credits,
       issueLinks: ids.map((issueId, i) => ({ storyArcId: arc.id, issueId, order: i + 1 })),
     };
   });
@@ -170,9 +186,11 @@ export async function importArcs(prisma, plan) {
       prisma.storyArcIssue.deleteMany({ where: { storyArcId } }),
       prisma.storyArcCharacter.deleteMany({ where: { storyArcId } }),
       prisma.storyArcTeam.deleteMany({ where: { storyArcId } }),
+      prisma.storyArcCreator.deleteMany({ where: { storyArcId } }),
       prisma.storyArcIssue.createMany({ data: arc.issueLinks }),
       prisma.storyArcCharacter.createMany({ data: arc.cast }),
       prisma.storyArcTeam.createMany({ data: arc.teamLinks }),
+      prisma.storyArcCreator.createMany({ data: arc.credits }),
     ]);
   }
 

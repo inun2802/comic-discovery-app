@@ -1,11 +1,10 @@
-import { prisma } from "../prisma.js";
+import { findArcById, findArcs } from "../services/storyArcs.service.js";
 
 export async function getAllStoryArcs(req, res) {
   try {
-    const arcs = await prisma.storyArc.findMany({
-      include: { publisher: true },
-    });
-    res.json(arcs);
+    const arcs = await findArcs();
+    // The full issue list is only sent for a single arc.
+    res.json(arcs.map(({ issues, ...arc }) => arc));
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: error.message });
@@ -14,28 +13,9 @@ export async function getAllStoryArcs(req, res) {
 
 export async function getStoryArcById(req, res) {
   try {
-    const arc = await prisma.storyArc.findUnique({
-      where: { id: req.params.id },
-      include: {
-        publisher: true,
-        issues: {
-          orderBy: { order: "asc" },
-          include: {
-            issue: {
-              include: {
-                series: true,
-                characterLinks: {
-                  where: { isFirstAppearance: true },
-                  include: { character: true },
-                },
-              },
-            },
-          },
-        },
-      },
-    });
-    if (!arc) return res.status(404).json({ error: "Story arc not found" });
-    res.json(arc);
+    const result = await findArcById(req.params.id);
+    if (!result) return res.status(404).json({ error: "Story arc not found" });
+    res.json(result);
   } catch (error) {
     console.error(error);
     res.status(500).json({ error: error.message });

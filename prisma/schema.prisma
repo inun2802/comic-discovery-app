@@ -25,7 +25,8 @@ model Creator {
   birthYear   Int?
   createdAt   DateTime       @default(now())
   updatedAt   DateTime       @updatedAt
-  issueLinks  IssueCreator[]
+  issueLinks   IssueCreator[]
+  arcLinks     StoryArcCreator[]
 
   @@index([name])
 }
@@ -181,6 +182,7 @@ model StoryArc {
   issues      StoryArcIssue[]
   characters  StoryArcCharacter[]
   teams       StoryArcTeam[]
+  creators    StoryArcCreator[]
 
   @@unique([publisherId, title])
   @@index([title])
@@ -218,6 +220,19 @@ model StoryArcTeam {
   team       Team     @relation(fields: [teamId], references: [id])
 
   @@id([storyArcId, teamId])
+}
+
+model StoryArcCreator {
+  storyArcId String
+  creatorId  String
+  role       String    // "writer", "artist"
+  order      Int       @default(0)
+
+  storyArc   StoryArc @relation(fields: [storyArcId], references: [id])
+  creator    Creator  @relation(fields: [creatorId], references: [id])
+
+  @@id([storyArcId, creatorId, role])
+  @@index([creatorId])
 }
 
 // One row per character, loaded from firstAppearances.json

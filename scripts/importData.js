@@ -96,7 +96,7 @@ async function main() {
   const characters      = uniqueById(await readJsonFromDirs("characters.json"));
   const series          = uniqueById(await readJsonFromDirs("series.json"));
   const issues           = await readJsonFromDirs("issues.json");
-  const creators        = await readJsonFromDirs("creators.json");
+  const creators        = uniqueById(await readJsonFromDirs("creators.json"));
   const creatorRuns = await readJsonFromDirs("creatorRuns.json");
   const jumpingOffPoints = await readJsonFromDirs("jumpingOffPoints.json");
   const issueCharacters  = await readJsonFromDirs("issueCharacters.json");
@@ -109,7 +109,7 @@ async function main() {
   const firstAppearances = await readJsonFromDirs("firstAppearances.json");
 
   // Check the arc files before touching the database.
-  const plan = planArcs({ arcs, firstAppearances, characters, series, issues, teams, storyArcs });
+  const plan = planArcs({ arcs, firstAppearances, characters, series, issues, teams, creators, storyArcs });
   console.log(`Arcs: ${plan.arcs.length}, new issues: ${plan.newIssues.length}, first appearances: ${plan.firstAppearances.length}`);
   if (plan.missingFirst.length) {
     console.log(`No first appearance yet (${plan.missingFirst.length}): ${plan.missingFirst.join(", ")}`);
@@ -312,9 +312,6 @@ async function main() {
     }
   }
 
-  // ── ARCS + FIRST APPEARANCES ──
-  await importArcs(prisma, plan);
-
   // ── CREATORS ──
   for (const creator of creators) {
     await prisma.creator.upsert({
@@ -334,6 +331,9 @@ async function main() {
       },
     });
   }
+
+  // ── ARCS + FIRST APPEARANCES ──
+  await importArcs(prisma, plan);
 
   // ── CREATOR RUNS ──
 const expandedRuns = await expandCreatorRuns(creatorRuns);
